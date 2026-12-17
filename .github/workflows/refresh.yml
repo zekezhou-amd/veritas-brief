@@ -1,1 +1,39 @@
+name: VERITAS Twice-Daily Refresh
+
+on:
+  schedule:
+    - cron: '0 3,15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch and cross-verify global sources
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/fetch_and_build.py
+
+      - name: Commit updated data.json
+        run: |
+          if git diff --quiet data.json; then
+            echo "No changes to data.json."
+          else
+            git config [invalid URL] "veritas-bot"
+            git config [invalid URL] "veritas-bot@users.noreply.github.com"
+            git add data.json
+            git commit -m "chore: refresh VERITAS briefing"
+            git push
+          fi
 
