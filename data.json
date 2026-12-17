@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17 07:46",
+  "updatedAt": "2026-12-17 07:52",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "rss-clustered",
-  "scannedArticles": 106,
+  "scannedArticles": 107,
   "stories": [
     {
       "id": "auto-2026-12-17-1",
@@ -54,7 +54,7 @@
           "type": "国际财经",
           "date": "2026-12-17",
           "framing": "一手报道对照",
-          "claim": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+          "claim": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
           "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
         },
         {
@@ -371,6 +371,44 @@
       "date": "2026-12-17",
       "divergenceLevel": "high",
       "divergenceScore": 85,
+      "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+      "consensus": "该事件已获 Al Jazeera、CNBC World、TechCrunch 等 3 家独立信源交叉报道。核心动态：Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-17",
+          "framing": "一手报道对照",
+          "claim": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-17",
+          "framing": "一手报道对照",
+          "claim": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
+          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-17",
+          "framing": "一手报道对照",
+          "claim": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-17-10",
+      "domain": "tech",
+      "date": "2026-12-17",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "consensus": "该事件已获 The Guardian World、DW World、TechCrunch 等 3 家独立信源交叉报道。核心动态：Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study p",
       "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
@@ -400,36 +438,6 @@
           "framing": "一手报道对照",
           "claim": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
           "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-17-10",
-      "domain": "tech",
-      "date": "2026-12-17",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "consensus": "该事件已获 BBC World、Al Jazeera 等 2 家独立信源交叉报道。核心动态：New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal.",
-          "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss"
         }
       ]
     }
