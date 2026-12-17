@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="VERITAS 情报" />
+  <meta name="theme-color" content="#faf9f5" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)" />
+  <title>VERITAS // 全球信源对比情报台</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans SC"', 'system-ui', 'sans-serif'],
+            serif: ['"Noto Serif SC"', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .reader-lg p, .reader-lg .claim-text { font-size: 1.0625rem; line-height: 1.85; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(120, 113, 108, 0.3); border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-[#faf9f5] text-stone-900 dark:bg-[#0d1117] dark:text-stone-100 min-h-screen transition-colors duration-200">
+  <!-- Minimalist Masthead -->
+  <header class="bg-[#faf9f5]/95 dark:bg-[#0d1117]/95 backdrop-blur border-b border-stone-200 dark:border-stone-800 sticky top-0 z-30">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-md bg-stone-900 dark:bg-emerald-500 text-white dark:text-stone-950 flex items-center justify-center font-serif font-bold text-base shrink-0">
+          V
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="font-serif text-lg sm:text-xl font-bold tracking-tight truncate">VERITAS 全球情报</h1>
+            <span id="edition-badge" class="hidden sm:inline-flex items-center gap-1 text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              加载中...
+            </span>
+          </div>
+          <div id="update-meta" class="text-[11px] text-stone-500 dark:text-stone-400 tabular-nums truncate">
+            每日 07:00 / 19:00 自动刷新
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+        <button id="btn-refresh" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium text-stone-700 dark:text-stone-200 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition" title="重新拉取最新数据">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5" id="refresh-icon"></i>
+          <span class="hidden sm:inline">刷新</span>
+        </button>
+        <button id="btn-toggle-stats" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition" title="信源概览">
+          <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+          <span class="hidden md:inline">信源概览</span>
+        </button>
+        <button id="btn-noise-policy" class="inline-flex items-center gap-1 px-2 py-1.5 rounded-lg text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition" title="过滤规则">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
+        </button>
+        <button id="btn-export-brief" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium bg-stone-900 text-white dark:bg-emerald-600 hover:opacity-90 transition">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+          <span>简报 (<span id="saved-count" class="tabular-nums">0</span>)</span>
+        </button>
+        <button id="btn-theme-toggle" class="p-1.5 rounded-lg text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 transition" aria-label="切换明暗主题">
+          <i data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation & Search -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <div id="domain-filters" class="flex items-center gap-1 overflow-x-auto pb-0.5 sm:pb-0">
+        <button data-domain="all" class="domain-btn px-3 py-1 rounded-full text-xs font-medium bg-stone-900 text-white dark:bg-emerald-600 whitespace-nowrap transition">全部领域</button>
+        <button data-domain="trade" class="domain-btn px-3 py-1 rounded-full text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 whitespace-nowrap transition">贸易与关税</button>
+        <button data-domain="macro" class="domain-btn px-3 py-1 rounded-full text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 whitespace-nowrap transition">宏观与央行</button>
+        <button data-domain="tech" class="domain-btn px-3 py-1 rounded-full text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 whitespace-nowrap transition">科技与算力</button>
+        <button data-domain="climate" class="domain-btn px-3 py-1 rounded-full text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 whitespace-nowrap transition">气候与能源</button>
+        <button data-domain="geopolitics" class="domain-btn px-3 py-1 rounded-full text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 whitespace-nowrap transition">地缘与安全</button>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-stone-200 dark:border-stone-700 text-xs font-medium text-stone-700 dark:text-stone-300 cursor-pointer select-none">
+          <input type="checkbox" id="toggle-divergent" class="rounded text-amber-600 w-3.5 h-3.5" />
+          <span>仅看高分歧</span>
+        </label>
+        <div class="relative flex-1 sm:w-44">
+          <i data-lucide="search" class="w-3.5 h-3.5 text-stone-400 absolute left-2.5 top-1/2 -translate-y-1/2"></i>
+          <input id="search-input" type="text" placeholder="搜索关键词..." class="w-full pl-8 pr-6 py-1 text-xs rounded-full border border-stone-200 dark:border-stone-700 bg-white dark:bg-stone-900 focus:outline-none focus:ring-1 focus:ring-stone-400 dark:focus:ring-emerald-500" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- Collapsible Stats -->
+    <section id="stats-panel" class="hidden bg-white dark:bg-stone-900/80 border border-stone-200 dark:border-stone-800 rounded-2xl p-5 space-y-4">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="p-3 rounded-xl bg-stone-50 dark:bg-stone-800/60">
+          <div class="text-[11px] text-stone-500 dark:text-stone-400">高价值事件</div>
+          <div id="kpi-stories" class="text-xl font-bold tabular-nums mt-0.5">0</div>
+        </div>
+        <div class="p-3 rounded-xl bg-stone-50 dark:bg-stone-800/60">
+          <div class="text-[11px] text-stone-500 dark:text-stone-400">关联独立信源</div>
+          <div id="kpi-sources" class="text-xl font-bold tabular-nums mt-0.5">0</div>
+        </div>
+        <div class="p-3 rounded-xl bg-stone-50 dark:bg-stone-800/60">
+          <div class="text-[11px] text-stone-500 dark:text-stone-400">高叙事分歧</div>
+          <div id="kpi-divergent" class="text-xl font-bold tabular-nums text-amber-600 dark:text-amber-400 mt-0.5">0</div>
+        </div>
+        <div class="p-3 rounded-xl bg-stone-50 dark:bg-stone-800/60">
+          <div class="text-[11px] text-stone-500 dark:text-stone-400">运行模式</div>
+          <div id="kpi-mode" class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mt-1.5">--</div>
+        </div>
+      </div>
+      <div class="relative h-52">
+        <canvas id="coverage-chart"></canvas>
+      </div>
+    </section>
+
+    <!-- Status Notice -->
+    <div id="error-banner" class="hidden rounded-xl border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/30 px-4 py-3 text-xs text-amber-800 dark:text-amber-300"></div>
+
+    <!-- Editorial Stream -->
+    <section id="stories-grid" class="space-y-6"></section>
+
+    <!-- Empty State -->
+    <section id="empty-state" class="hidden bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-2xl p-10 text-center">
+      <i data-lucide="filter-x" class="w-8 h-8 text-stone-400 mx-auto mb-2"></i>
+      <h3 class="text-sm font-semibold">没有匹配的情报条目</h3>
+      <button id="btn-reset-filters" class="mt-3 px-4 py-1.5 rounded-lg text-xs font-medium bg-stone-900 text-white dark:bg-emerald-600">重置筛选</button>
+    </section>
+
+    <footer class="pt-4 pb-8 text-center text-[11px] text-stone-400 dark:text-stone-500 space-y-1">
+      <div>VERITAS 全球情报 · 每日美西时间 07:00 与 19:00 自动交叉更新</div>
+      <div>已过滤娱乐八卦、皇室花边与单一未核实消息</div>
+    </footer>
+  </main>
+
+  <!-- Reader Modal -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-stone-950/70 backdrop-blur-sm flex items-center justify-center p-0 sm:p-5">
+    <div class="bg-[#faf9f5] dark:bg-[#0d1117] sm:border border-stone-200 dark:border-stone-800 sm:rounded-2xl max-w-4xl w-full h-full sm:h-auto sm:max-h-[92vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-stone-200 dark:border-stone-800 flex items-center justify-between gap-2 bg-white/80 dark:bg-stone-900/80 backdrop-blur">
+        <div id="modal-badges" class="flex items-center gap-2 flex-wrap"></div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btn-font-size" class="px-2.5 py-1 rounded-lg text-xs font-medium border border-stone-200 dark:border-stone-700">A+ 字号</button>
+          <button id="modal-bookmark-btn" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium border border-stone-200 dark:border-stone-700">
+            <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            <span id="modal-bookmark-text">加入简报</span>
+          </button>
+          <button id="modal-close-btn" class="p-1.5 rounded-lg text-stone-500 hover:bg-stone-100 dark:hover:bg-stone-800" aria-label="关闭">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="reader-body" class="px-5 sm:px-10 py-6 overflow-y-auto space-y-6">
+        <h2 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold leading-snug"></h2>
+        <div class="space-y-2">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">✓ 交叉验证共识事实</div>
+          <p id="modal-consensus" class="text-[15px] leading-[1.8] text-stone-800 dark:text-stone-200"></p>
+        </div>
+        <div class="pl-4 border-l-2 border-amber-500 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">⇄ 核心分歧与立场差异</div>
+          <p id="modal-divergence" class="text-[15px] leading-[1.8] text-stone-700 dark:text-stone-300"></p>
+        </div>
+        <div class="space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">多方一手信源并排对照</h3>
+          <div id="modal-sources-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </div>
+        <div class="pt-4 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between gap-3">
+          <button id="btn-prev-story" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-medium border border-stone-200 dark:border-stone-700 disabled:opacity-35">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i><span>上一条</span>
+          </button>
+          <button id="btn-next-story" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-medium border border-stone-200 dark:border-stone-700 disabled:opacity-35">
+            <span>下一条</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Noise Policy Modal -->
+  <div id="noise-modal" class="hidden fixed inset-0 z-50 bg-stone-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-2xl max-w-lg w-full p-6 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-base font-bold">反肥皂剧与信源准入规则</h3>
+        <button id="noise-close-btn" class="p-1 rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <ul class="list-disc pl-5 space-y-2 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
+        <li>仅抓取 BBC、Al Jazeera、The Guardian、DW、NPR、CNBC、TechCrunch 等独立国际信源。</li>
+        <li>必须有 <strong>2 家以上</strong> 不同机构同时报道的事件才会进入情报流。</li>
+        <li>自动屏蔽娱乐八卦、皇室花边、体育转会、星座美食及单一未核实消息。</li>
+        <li>若在 GitHub Secrets 中配置 <code>GEMINI_API_KEY</code>，每次刷新会自动生成中文共识事实与立场分歧对比。</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Export Modal -->
+  <div id="export-modal" class="hidden fixed inset-0 z-50 bg-stone-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800 rounded-2xl max-w-2xl w-full p-6 shadow-2xl flex flex-col max-h-[85vh]">
+      <div class="flex items-center justify-between mb-3">
+        <h3 class="text-base font-bold">导出个人信源对比简报 (Markdown)</h3>
+        <button id="export-close-btn" class="p-1 rounded-lg hover:bg-stone-100 dark:hover:bg-stone-800"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <textarea id="export-textarea" readonly class="w-full h-72 p-3 text-xs font-mono rounded-xl border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-950"></textarea>
+      <div class="mt-4 flex items-center justify-between">
+        <button id="btn-clear-bookmarks" class="text-xs text-rose-600 dark:text-rose-400 hover:underline">清空收藏</button>
+        <button id="btn-copy-markdown" class="px-4 py-2 rounded-lg text-xs font-medium bg-stone-900 text-white dark:bg-emerald-600">复制简报</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2 rounded-xl bg-stone-900 dark:bg-emerald-600 text-white text-xs font-medium shadow-lg">
+    <span id="toast-msg"></span>
+  </div>
+
+  <script>
+    const DOMAIN_META = {
+      trade: { label: '贸易与关税', text: 'text-indigo-700 dark:text-indigo-300' },
+      macro: { label: '宏观与央行', text: 'text-sky-700 dark:text-sky-300' },
+      tech: { label: '科技与算力', text: 'text-violet-700 dark:text-violet-300' },
+      climate: { label: '气候与能源', text: 'text-teal-700 dark:text-teal-300' },
+      geopolitics: { label: '地缘与安全', text: 'text-rose-700 dark:text-rose-300' },
+    };
+
+    let stories = [];
+    let metaInfo = {};
+    let activeDomain = 'all';
+    let onlyDivergent = false;
+    let searchQuery = '';
+    let selectedStoryId = null;
+    let savedIds = [];
+    let chartInstance = null;
+    let statsVisible = false;
+    let largeFont = false;
+
+    try {
+      const stored = localStorage.getItem('veritas_saved_ids');
+      if (stored) savedIds = JSON.parse(stored);
+      if (localStorage.getItem('veritas_dark') === '1') document.documentElement.classList.add('dark');
+    } catch (e) {}
+
+    function saveBookmarks() {
+      try { localStorage.setItem('veritas_saved_ids', JSON.stringify(savedIds)); } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2200);
+    }
+
+    async function loadData(isManual = false) {
+      const icon = document.getElementById('refresh-icon');
+      const errBanner = document.getElementById('error-banner');
+      if (icon) icon.classList.add('animate-spin');
+      errBanner.classList.add('hidden');
+
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const payload = await res.json();
+        metaInfo = payload;
+        stories = Array.isArray(payload.stories) ? payload.stories : [];
+
+        const badge = document.getElementById('edition-badge');
+        badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>${payload.edition || '已同步'}`;
+        document.getElementById('update-meta').textContent = `更新于 ${payload.updatedAt || '--'} ${payload.timezone || ''} · 已过滤扫描 ${payload.scannedArticles || 0} 篇`;
+        document.getElementById('kpi-mode').textContent = payload.mode === 'ai-synthesized' ? 'AI 深度对比' : '多源自动聚合';
+
+        renderStories();
+        if (isManual) showToast('已刷新到最新版本');
+      } catch (err) {
+        errBanner.textContent = '未能读取 data.json（若在本地直接双击打开，请通过 GitHub Pages 或本地 HTTP 服务访问）。';
+        errBanner.classList.remove('hidden');
+        renderStories();
+      } finally {
+        if (icon) icon.classList.remove('animate-spin');
+      }
+    }
+
+    function getFilteredStories() {
+      return stories.filter((s) => {
+        if (activeDomain !== 'all' && s.domain !== activeDomain) return false;
+        if (onlyDivergent && s.divergenceLevel !== 'high') return false;
+        if (searchQuery.trim()) {
+          const q = searchQuery.trim().toLowerCase();
+          const text = [s.title, s.consensus, s.divergence, ...(s.sources || []).map((x) => `${x.name} ${x.claim}`)].join(' ').toLowerCase();
+          if (!text.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderChart(filtered) {
+      if (!statsVisible) return;
+      const ctx = document.getElementById('coverage-chart').getContext('2d');
+      const isDark = document.documentElement.classList.contains('dark');
+      if (chartInstance) chartInstance.destroy();
+      chartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: filtered.map((s) => s.title.length > 14 ? s.title.slice(0, 14) + '…' : s.title),
+          datasets: [
+            { label: '分歧指数', data: filtered.map((s) => s.divergenceScore || 60), backgroundColor: isDark ? 'rgba(251,191,36,0.8)' : 'rgba(217,119,6,0.82)', borderRadius: 4 },
+            { label: '信源数×15', data: filtered.map((s) => (s.sources?.length || 0) * 15), backgroundColor: isDark ? 'rgba(52,211,153,0.75)' : 'rgba(28,25,23,0.82)', borderRadius: 4 },
+          ],
+        },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, scales: { x: { beginAtZero: true, max: 100 } } },
+      });
+    }
+
+    function renderStories() {
+      const grid = document.getElementById('stories-grid');
+      const emptyState = document.getElementById('empty-state');
+      const filtered = getFilteredStories();
+
+      document.getElementById('kpi-stories').textContent = filtered.length;
+      document.getElementById('kpi-sources').textContent = filtered.reduce((a, s) => a + (s.sources?.length || 0), 0);
+      document.getElementById('kpi-divergent').textContent = filtered.filter((s) => s.divergenceLevel === 'high').length;
+      document.getElementById('saved-count').textContent = savedIds.length;
+      renderChart(filtered);
+
+      if (!filtered.length) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        lucide.createIcons();
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map((s, idx) => {
+        const domain = DOMAIN_META[s.domain] || DOMAIN_META.geopolitics;
+        const isSaved = savedIds.includes(s.id);
+        const sources = s.sources || [];
+        return `
+          <article class="bg-white dark:bg-stone-900/90 border border-stone-200/90 dark:border-stone-800 rounded-2xl p-5 sm:p-7 transition hover:border-stone-400 dark:hover:border-stone-600">
+            <div class="flex items-center justify-between gap-2 mb-3 flex-wrap">
+              <div class="flex items-center gap-2 text-xs flex-wrap">
+                ${idx === 0 && activeDomain === 'all' ? '<span class="px-2 py-0.5 rounded bg-stone-900 text-white dark:bg-emerald-600 font-semibold text-[11px]">头条</span>' : ''}
+                <span class="font-semibold ${domain.text}">${domain.label}</span>
+                <span class="text-stone-300 dark:text-stone-700">·</span>
+                <span class="text-stone-500 dark:text-stone-400 tabular-nums">${s.date || ''}</span>
+                <span class="text-stone-300 dark:text-stone-700">·</span>
+                <span class="${s.divergenceLevel === 'high' ? 'text-amber-700 dark:text-amber-400 font-semibold' : 'text-stone-500'}">${s.divergenceLevel === 'high' ? '高分歧' : '中等分歧'} (${s.divergenceScore || 60})</span>
+              </div>
+              <button data-bookmark="${s.id}" class="p-1.5 rounded-lg border ${isSaved ? 'bg-stone-900 text-white border-stone-900 dark:bg-emerald-600 dark:border-emerald-600' : 'border-stone-200 dark:border-stone-700 text-stone-400'}" title="加入简报">
+                <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+            <h2 class="font-serif text-xl sm:text-2xl font-bold leading-snug mb-4 cursor-pointer hover:underline decoration-stone-400 underline-offset-4" data-open="${s.id}">${s.title}</h2>
+            <div class="space-y-3.5">
+              <p class="text-[15px] leading-[1.75] text-stone-700 dark:text-stone-300"><span class="font-semibold text-emerald-700 dark:text-emerald-400 mr-1">[共识事实]</span>${s.consensus}</p>
+              <div class="pl-3.5 border-l-2 border-amber-500/80 text-sm leading-[1.7] text-stone-600 dark:text-stone-400"><span class="font-semibold text-amber-700 dark:text-amber-400 mr-1">[信源分歧]</span>${s.divergence}</div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-100 dark:border-stone-800 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${sources.slice(0, 3).map((src) => `
+                <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="block p-3 rounded-xl bg-stone-50 dark:bg-stone-800/50 hover:bg-stone-100 dark:hover:bg-stone-800 border border-stone-200/70 dark:border-stone-700/60 transition">
+                  <div class="flex items-center justify-between gap-1 mb-1">
+                    <span class="text-xs font-bold truncate">${src.name}</span>
+                    <i data-lucide="external-link" class="w-3 h-3 text-stone-400 shrink-0"></i>
+                  </div>
+                  <div class="text-[11px] text-stone-500 dark:text-stone-400 mb-1">${src.framing || ''}</div>
+                  <p class="text-xs leading-relaxed text-stone-600 dark:text-stone-300">${src.claim || ''}</p>
+                </a>
+              `).join('')}
+            </div>
+            <div class="mt-4 flex items-center justify-between gap-2 text-xs">
+              <span class="text-stone-500 dark:text-stone-400">节点：<strong class="text-stone-700 dark:text-stone-300 font-medium">${s.nextDate || '持续跟踪'}</strong></span>
+              <button data-open="${s.id}" class="inline-flex items-center gap-1 font-semibold text-stone-900 dark:text-emerald-400 hover:underline">
+                <span>沉浸阅读全部 ${sources.length} 源</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function openDetailModal(id) {
+      const filtered = getFilteredStories();
+      const idx = filtered.findIndex((s) => s.id === id);
+      const s = stories.find((x) => x.id === id);
+      if (!s) return;
+      selectedStoryId = id;
+      const domain = DOMAIN_META[s.domain] || DOMAIN_META.geopolitics;
+      document.getElementById('modal-badges').innerHTML = `<span class="text-xs font-semibold ${domain.text}">${domain.label}</span><span class="text-xs text-stone-400">· ${s.date || ''} · 分歧 ${s.divergenceScore || 60}/100</span>`;
+      document.getElementById('modal-title').textContent = s.title;
+      document.getElementById('modal-consensus').textContent = s.consensus;
+      document.getElementById('modal-divergence').textContent = s.divergence;
+      document.getElementById('modal-bookmark-text').textContent = savedIds.includes(id) ? '已加入简报' : '加入简报';
+      document.getElementById('modal-sources-grid').innerHTML = (s.sources || []).map((src) => `
+        <div class="rounded-xl p-4 border border-stone-200 dark:border-stone-800 bg-white dark:bg-stone-900 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="font-bold text-sm">${src.name}</span>
+              <span class="text-[11px] px-2 py-0.5 rounded bg-stone-100 dark:bg-stone-800">${src.type || '信源'}</span>
+            </div>
+            <div class="text-[11px] text-sky-700 dark:text-emerald-400 mb-2">${src.framing || ''}</div>
+            <p class="claim-text text-xs sm:text-sm leading-relaxed text-stone-700 dark:text-stone-300">${src.claim || ''}</p>
+          </div>
+          <a href="${src.url}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center justify-center gap-1 w-full py-2 rounded-lg text-xs font-medium bg-stone-50 dark:bg-stone-800 border border-stone-200 dark:border-stone-700">阅读原文 <i data-lucide="external-link" class="w-3 h-3"></i></a>
+        </div>
+      `).join('');
+      const prevBtn = document.getElementById('btn-prev-story');
+      const nextBtn = document.getElementById('btn-next-story');
+      prevBtn.disabled = idx <= 0;
+      nextBtn.disabled = idx === -1 || idx >= filtered.length - 1;
+      prevBtn.onclick = () => idx > 0 && openDetailModal(filtered[idx - 1].id);
+      nextBtn.onclick = () => idx < filtered.length - 1 && openDetailModal(filtered[idx + 1].id);
+      document.getElementById('detail-modal').classList.remove('hidden');
+      document.getElementById('reader-body').scrollTop = 0;
+      lucide.createIcons();
+    }
+
+    function toggleBookmark(id) {
+      savedIds = savedIds.includes(id) ? savedIds.filter((x) => x !== id) : [...savedIds, id];
+      saveBookmarks();
+      renderStories();
+      if (selectedStoryId === id) document.getElementById('modal-bookmark-text').textContent = savedIds.includes(id) ? '已加入简报' : '加入简报';
+      showToast(savedIds.includes(id) ? '已加入简报' : '已移出简报');
+    }
+
+    function openExportModal() {
+      const list = savedIds.length ? stories.filter((s) => savedIds.includes(s.id)) : getFilteredStories();
+      const lines = [`# VERITAS 全球信源对比简报 (${metaInfo.updatedAt || ''})`, ''];
+      list.forEach((s, i) => {
+        lines.push(`## ${i + 1}. ${s.title}`);
+        lines.push(`- **共识事实**：${s.consensus}`);
+        lines.push(`- **信源分歧**：${s.divergence}`);
+        (s.sources || []).forEach((src) => lines.push(`  - [${src.name}](${src.url})：${src.claim}`));
+        lines.push('');
+      });
+      document.getElementById('export-textarea').value = lines.join('\n');
+      document.getElementById('export-modal').classList.remove('hidden');
+    }
+
+    document.getElementById('btn-refresh').addEventListener('click', () => loadData(true));
+    document.getElementById('btn-toggle-stats').addEventListener('click', () => {
+      statsVisible = !statsVisible;
+      document.getElementById('stats-panel').classList.toggle('hidden', !statsVisible);
+      if (statsVisible) renderChart(getFilteredStories());
+    });
+    document.getElementById('btn-font-size').addEventListener('click', () => {
+      largeFont = !largeFont;
+      document.getElementById('reader-body').classList.toggle('reader-lg', largeFont);
+      document.getElementById('btn-font-size').textContent = largeFont ? 'A- 标准' : 'A+ 字号';
+    });
+    document.getElementById('domain-filters').addEventListener('click', (e) => {
+      const btn = e.target.closest('.domain-btn');
+      if (!btn) return;
+      activeDomain = btn.dataset.domain;
+      document.querySelectorAll('.domain-btn').forEach((b) => {
+        b.className = b.dataset.domain === activeDomain
+          ? 'domain-btn px-3 py-1 rounded-full text-xs font-medium bg-stone-900 text-white dark:bg-emerald-600 whitespace-nowrap transition'
+          : 'domain-btn px-3 py-1 rounded-full text-xs font-medium text-stone-600 dark:text-stone-300 hover:bg-stone-200/70 dark:hover:bg-stone-800 whitespace-nowrap transition';
+      });
+      renderStories();
+    });
+    document.getElementById('toggle-divergent').addEventListener('change', (e) => { onlyDivergent = e.target.checked; renderStories(); });
+    document.getElementById('search-input').addEventListener('input', (e) => { searchQuery = e.target.value; renderStories(); });
+    document.getElementById('btn-reset-filters').addEventListener('click', () => {
+      activeDomain = 'all'; onlyDivergent = false; searchQuery = '';
+      document.getElementById('search-input').value = '';
+      document.getElementById('toggle-divergent').checked = false;
+      renderStories();
+    });
+    document.getElementById('stories-grid').addEventListener('click', (e) => {
+      const bm = e.target.closest('[data-bookmark]');
+      if (bm) return toggleBookmark(bm.dataset.bookmark);
+      const open = e.target.closest('[data-open]');
+      if (open) openDetailModal(open.dataset.open);
+    });
+    document.getElementById('modal-close-btn').addEventListener('click', () => { document.getElementById('detail-modal').classList.add('hidden'); selectedStoryId = null; });
+    document.getElementById('modal-bookmark-btn').addEventListener('click', () => selectedStoryId && toggleBookmark(selectedStoryId));
+    document.getElementById('btn-noise-policy').addEventListener('click', () => document.getElementById('noise-modal').classList.remove('hidden'));
+    document.getElementById('noise-close-btn').addEventListener('click', () => document.getElementById('noise-modal').classList.add('hidden'));
+    document.getElementById('btn-export-brief').addEventListener('click', openExportModal);
+    document.getElementById('export-close-btn').addEventListener('click', () => document.getElementById('export-modal').classList.add('hidden'));
+    document.getElementById('btn-clear-bookmarks').addEventListener('click', () => { savedIds = []; saveBookmarks(); renderStories(); openExportModal(); });
+    document.getElementById('btn-copy-markdown').addEventListener('click', async () => {
+      const text = document.getElementById('export-textarea').value;
+      try { await navigator.clipboard.writeText(text); } catch (e) { const ta = document.getElementById('export-textarea'); ta.select(); document.execCommand('copy'); }
+      showToast('已复制 Markdown 简报');
+    });
+    document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('veritas_dark', document.documentElement.classList.contains('dark') ? '1' : '0'); } catch (e) {}
+      if (statsVisible) renderChart(getFilteredStories());
+    });
+    ['detail-modal', 'noise-modal', 'export-modal'].forEach((id) => {
+      document.getElementById(id).addEventListener('click', (e) => { if (e.target.id === id) document.getElementById(id).classList.add('hidden'); });
+    });
+
+    loadData(false);
+    // 每 15 分钟在页面开着时静默检查一次新版本
+    setInterval(() => loadData(false), 15 * 60 * 1000);
+  </script>
+</body>
+</html>
