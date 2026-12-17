@@ -139,7 +139,7 @@ def cluster_articles(articles: list[dict]) -> list[list[dict]]:
 def synthesize_with_gemini(articles: list[dict], api_key: str) -> list[dict] | None:
     compact = [
         {"source": a["source"], "type": a["type"], "domain": a["domain"], "title": a["title"], "summary": a["summary"], "url": a["url"], "date": a["pubDate"]}
-        for a in articles[:70]
+        for a in articles[:40]
     ]
     prompt = (
         "你是 VERITAS 全球情报台的主编。请从下面的多源国际新闻候选中："
@@ -154,7 +154,7 @@ def synthesize_with_gemini(articles: list[dict], api_key: str) -> list[dict] | N
     payload = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode("utf-8")
     req = urllib.request.Request(endpoint, data=payload, headers={"Content-Type": "application/json"}, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
+        with urllib.request.urlopen(req, timeout=150) as resp:
             body = json.loads(resp.read().decode("utf-8"))
         parsed = json.loads(body["candidates"][0]["content"]["parts"][0]["text"].strip())
         if isinstance(parsed, list) and len(parsed) >= 2:
