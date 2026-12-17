@@ -150,7 +150,7 @@ def synthesize_with_gemini(articles: list[dict], api_key: str) -> list[dict] | N
         "divergence, watchlist, nextDate, sources([{name,type,date,framing,claim,url}]，url必须原样复制候选中的真实URL)。\n"
         f"候选新闻：{json.dumps(compact, ensure_ascii=False)}"
     )
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key={api_key}"
     payload = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode("utf-8")
     req = urllib.request.Request(endpoint, data=payload, headers={"Content-Type": "application/json"}, method="POST")
     try:
