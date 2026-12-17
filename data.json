@@ -1,443 +1,187 @@
 {
-  "updatedAt": "2026-12-17 07:58",
+  "updatedAt": "2026-12-17 08:09",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "rss-clustered",
+  "mode": "ai-synthesized",
   "scannedArticles": 107,
   "stories": [
     {
-      "id": "auto-2026-12-17-1",
-      "domain": "geopolitics",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Child safety department says ‘restrictive practices’ necessary as Office of the Public Guardian argues boy’s treatment amounts to ‘executive detention’ Get our breaking news email , free app or daily news podcast A Queensland tribunal has rejected a bid to end",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-17-2",
-      "domain": "tech",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misre",
-          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-17-3",
-      "domain": "tech",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "consensus": "该事件已获 BBC World、Al Jazeera、CNBC World、TechCrunch 等 4 家独立信源交叉报道。核心动态：The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-          "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
-          "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-17-4",
+      "id": "evt-20261217-001",
       "domain": "trade",
       "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "consensus": "该事件已获 BBC World、Al Jazeera、DW World、CNBC World 等 4 家独立信源交叉报道。核心动态：India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "印度与欧盟签署历史性自由贸易协定",
+      "consensus": "印度与欧盟正式签署被誉为“协定之母”的重大自由贸易协定，在全球关税壁垒上升的背景下互相开放市场。",
+      "divergence": "西方公共媒体强调该协定是对特朗普全球关税战的有力反击与重组全球供应链的战略举措；中东媒体则关注分析人士对该协定能否真正消除欧印深层贸易摩擦的质疑。",
+      "watchlist": "协定中关于市场准入细则的审批进度及双边关税减免的实施生效节点。",
+      "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "framing": "聚焦全球关税战背景下的重磅战略重组",
+          "claim": "欧印签署里程碑式贸易协定，互相开放市场以应对特朗普全球关税战带来的贸易格局重塑。",
           "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
+          "framing": "持批判性审视态度评估协定的实际效果",
+          "claim": "部分贸易分析师对该协定能否实质性解决欧盟与印度之间的深层紧张关系持怀疑态度。",
           "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
-          "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-17-5",
+      "id": "evt-20261217-002",
       "domain": "tech",
       "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "consensus": "该事件已获 BBC World、DW World、CNBC World、TechCrunch 等 4 家独立信源交叉报道。核心动态：It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "medium",
+      "divergenceScore": 40,
+      "title": "欧盟因“成瘾性设计”对TikTok开出19亿欧元巨额罚单",
+      "consensus": "欧盟委员会就TikTok平台的“成瘾性功能”及危害用户行为处以约19亿欧元的创纪录罚款，并要求其整改。",
+      "divergence": "英媒重点关注TikTok官方表达强烈反对并宣布将提起上诉的立场；中东媒体侧重强调欧盟官员宣称此举向所有网络平台释放了极其强烈的合规监管信号。",
+      "watchlist": "TikTok后续司法上诉进展及欧盟对其他大型科技平台的合规审查。",
+      "nextDate": "2027-02-01",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+          "framing": "关注受罚企业的反驳与诉讼回应",
+          "claim": "TikTok被罚19亿欧元并被要求停止成瘾功能，平台回应坚决不同意决议并将上诉。",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
-          "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+          "framing": "强调数字监管里程碑意义与监管机构警告",
+          "claim": "欧盟宣布对TikTok成瘾性设计处以创纪录的20亿美元罚款，称此决定向所有线上平台传达了极强信号。",
+          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "auto-2026-12-17-6",
-      "domain": "tech",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World 等 3 家独立信源交叉报道。核心动态：The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that ",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-17-7",
+      "id": "evt-20261217-003",
       "domain": "geopolitics",
       "date": "2026-12-17",
       "divergenceLevel": "high",
       "divergenceScore": 85,
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World 等 3 家独立信源交叉报道。核心动态：Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "title": "以色列新政府推进约旦河西岸3000套定居点住宅计划",
+      "consensus": "以色列新政府国防部长及内阁批准在约旦河西岸进一步扩建约3000套犹太人定居点住房。",
+      "divergence": "BBC报道了巴勒斯坦方面与以色列和平组织的谴责，并引述新防长强化定居点的表态；半岛电视台则严厉批评新政府违背遏制定居者暴力的承诺，“换汤不换药”地推行违法扩张。",
+      "watchlist": "阿拉伯国家联盟回应、联合国安理会外交动向以及定居点区域的冲突升级风险。",
+      "nextDate": "2026-12-25",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+          "framing": "平衡报道批评声音与新国防部长的官方立场",
+          "claim": "以色列新政府推进3000套定居点住房计划遭批评，新防长称政府致力于加强定居点建设。",
           "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
+          "framing": "谴责以色列政府的持续扩张与地缘政治延续性",
+          "claim": "新总理虽承诺遏制定居者暴力，但其政府仍在批准非法定居点扩建，政策本质并未改变。",
           "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step towar",
-          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
         }
       ]
     },
     {
-      "id": "auto-2026-12-17-8",
-      "domain": "tech",
+      "id": "evt-20261217-004",
+      "domain": "geopolitics",
       "date": "2026-12-17",
       "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Former fighter pilot extradited from Australia to face charges in US",
-      "consensus": "该事件已获 BBC World、The Guardian World、DW World 等 3 家独立信源交叉报道。核心动态：The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 75,
+      "title": "特朗普否决爱泼斯坦档案公开法案引发国会推翻否决表决",
+      "consensus": "美国总统特朗普在法案生效前最后时刻行使否决权阻止解密爱泼斯坦案档案，美国众议院随后发起推翻总统否决的投票。",
+      "divergence": "BBC侧重于法案否决信在国会读出的最后时刻现场过程；半岛电视台则实时跟踪众议院两党推翻否决的表决，并强调特朗普关于公开档案不利于公众透明度的争议性表态。",
+      "watchlist": "参议院后续推翻否决的表决票数以及该事件对美国国内政治的震荡。",
+      "nextDate": "2026-12-20",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss"
+          "framing": "直观呈现美国国会收到总统否决信的立法时节点",
+          "claim": "特朗普在法案即将生效前20分钟发出否决信，国会现场宣读了其否决爱泼斯坦法案的决定。",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sov",
-          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
-          "url": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-17-9",
-      "domain": "tech",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
-      "consensus": "该事件已获 Al Jazeera、CNBC World、TechCrunch 等 3 家独立信源交叉报道。核心动态：Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Follow Howard Lutnick’s Senate Banking testimony on Nvidia AI chips, U.S. export controls and what lawmakers want to know about shipments to China.",
-          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+          "framing": "聚焦国会与白宫在透明度法案上的激烈对抗",
+          "claim": "众议院投票推翻特朗普对爱泼斯坦法案的否决，特朗普坚持称该法案无法提高公众透明度。",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "auto-2026-12-17-10",
-      "domain": "tech",
+      "id": "evt-20261217-005",
+      "domain": "geopolitics",
       "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "consensus": "该事件已获 The Guardian World、DW World、TechCrunch 等 3 家独立信源交叉报道。核心动态：Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study p",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "英国解密布莱尔执政时期重要外交与军事决策档案",
+      "consensus": "英国内阁办公室公布了一批解密的解密政府文件，披露了托尼·布莱尔执政时期涉及俄罗斯与阿富汗战争的内部决策过程。",
+      "divergence": "BBC关注文件揭示的布莱尔在1999年希望与普京建立紧密私人与外交关系的政治细节；半岛电视台则侧重报道法律顾问曾明确警告布莱尔9/11后对阿富汗塔利班发动战争可能合法的法律风险。",
+      "watchlist": "英国国家档案馆后续解密批次及学者对该时期地缘历史的重新评估。",
+      "nextDate": "2027-01-10",
       "sources": [
         {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
+          "name": "BBC World",
+          "type": "国际公共媒体",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study p",
-          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services"
+          "framing": "披露大国领导人早期外交互动的历史细节",
+          "claim": "新解密文件展示了1999年通话记录，揭示布莱尔当年热衷于与普京建立良好关系。",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
-          "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf"
+          "framing": "聚焦西方干预主义军事行动合法性的历史复盘",
+          "claim": "官方解密文件显示，英国政府律师在9/11后曾提醒布莱尔打击塔利班的战争可能非法。",
+          "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "evt-20261217-006",
+      "domain": "geopolitics",
+      "date": "2026-12-17",
+      "divergenceLevel": "high",
+      "divergenceScore": 80,
+      "title": "俄乌局势持续紧张：空袭加剧、EU拟加码制裁与和平方案论战",
+      "consensus": "俄乌冲突持续演变，俄罗斯对乌克兰多地发动空袭造成平民伤亡，欧盟正准备回应新一轮制裁；同时各方就和平协议谈判立场陷入激烈言词对峙。",
+      "divergence": "BBC重点报道泽连斯基强力驳斥特朗普关于“乌克兰不想达成和平协议”的言论，指责特朗普在G20上偏袒俄方；半岛电视台则重点报道哈尔科夫等地的空袭死伤及欧盟对此发起的最新制裁回应。",
+      "watchlist": "欧盟新一轮制裁措施的具体通过时间及美乌高层后续外交表态。",
+      "nextDate": "2026-12-22",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-17",
+          "framing": "关注美乌领导人之间的公开外交言辞冲突",
+          "claim": "泽连斯基回应特朗普在G20上的言论，称特朗普断言乌克兰拒绝和平协议是“胡说八道”且是在站队俄罗斯。",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "TechCrunch",
-          "type": "科技与产业",
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
           "date": "2026-12-17",
-          "framing": "一手报道对照",
-          "claim": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+          "framing": "关注战场平民伤亡事实与欧盟的制裁反制行动",
+          "claim": "俄军空袭哈尔科夫和扎波罗热等地区导致平民死伤，欧盟做出回应拟实施新一轮制裁。",
+          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
         }
       ]
     }
