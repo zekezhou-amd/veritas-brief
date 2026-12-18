@@ -1,187 +1,211 @@
 {
-  "updatedAt": "2026-12-17 08:09",
+  "updatedAt": "2026-12-18 01:03",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 107,
+  "scannedArticles": 105,
   "stories": [
     {
-      "id": "evt-20261217-001",
-      "domain": "trade",
-      "date": "2026-12-17",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "印度与欧盟签署历史性自由贸易协定",
-      "consensus": "印度与欧盟正式签署被誉为“协定之母”的重大自由贸易协定，在全球关税壁垒上升的背景下互相开放市场。",
-      "divergence": "西方公共媒体强调该协定是对特朗普全球关税战的有力反击与重组全球供应链的战略举措；中东媒体则关注分析人士对该协定能否真正消除欧印深层贸易摩擦的质疑。",
-      "watchlist": "协定中关于市场准入细则的审批进度及双边关税减免的实施生效节点。",
+      "id": "EVT-20261218-001",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "美国国会强行推翻总统解密爱泼斯坦案文件否决权",
+      "consensus": "国际主流媒体一致确认，美国国会在爱泼斯坦案关键文件解密法案上展现了罕见的跨党派一致性，在特朗普总统行使否决权后仅数小时便成功予以推翻，强行推动法案生效。",
+      "divergence": "白宫方面坚称否决是出于保护受害者隐私和防范官员遭受政治攻击的合法防卫；而法律专家与国会反对派则认为行政部门试图掩盖核心真相，凸显出行政与立法两权对立的进一步激化。",
+      "watchlist": [
+        "解密文件的具体发布时间表与司法部执行力度",
+        "美国众议院监管委员会后续质询及听证会进展",
+        "该事件对即将到来的国会新会期政党力量对比的影响"
+      ],
       "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "聚焦全球关税战背景下的重磅战略重组",
-          "claim": "欧印签署里程碑式贸易协定，互相开放市场以应对特朗普全球关税战带来的贸易格局重塑。",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+          "date": "Fri, 18 Dec 2026",
+          "framing": "聚焦美国行政与立法权力的激烈博弈以及国会对总统行政权的罕见反制",
+          "claim": "特朗普强硬辩解称否决法案旨在保护受害者隐私并防范针对官员的法律攻击，但国会迅速推翻了其否决权。",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "持批判性审视态度评估协定的实际效果",
-          "claim": "部分贸易分析师对该协定能否实质性解决欧盟与印度之间的深层紧张关系持怀疑态度。",
-          "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
+          "date": "Fri, 18 Dec 2026",
+          "framing": "侧重分析白宫法律辩解的脆弱性及该丑闻对行政权威的深远冲击",
+          "claim": "法律专家逐条拆解了特朗普否决爱泼斯坦文件法案的理由，指出其面临的政治与监管审查正急剧升温。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "evt-20261217-002",
-      "domain": "tech",
-      "date": "2026-12-17",
+      "id": "EVT-20261218-002",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
       "divergenceLevel": "medium",
-      "divergenceScore": 40,
-      "title": "欧盟因“成瘾性设计”对TikTok开出19亿欧元巨额罚单",
-      "consensus": "欧盟委员会就TikTok平台的“成瘾性功能”及危害用户行为处以约19亿欧元的创纪录罚款，并要求其整改。",
-      "divergence": "英媒重点关注TikTok官方表达强烈反对并宣布将提起上诉的立场；中东媒体侧重强调欧盟官员宣称此举向所有网络平台释放了极其强烈的合规监管信号。",
-      "watchlist": "TikTok后续司法上诉进展及欧盟对其他大型科技平台的合规审查。",
-      "nextDate": "2027-02-01",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "关注受罚企业的反驳与诉讼回应",
-          "claim": "TikTok被罚19亿欧元并被要求停止成瘾功能，平台回应坚决不同意决议并将上诉。",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "强调数字监管里程碑意义与监管机构警告",
-          "claim": "欧盟宣布对TikTok成瘾性设计处以创纪录的20亿美元罚款，称此决定向所有线上平台传达了极强信号。",
-          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261217-003",
-      "domain": "geopolitics",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "以色列新政府推进约旦河西岸3000套定居点住宅计划",
-      "consensus": "以色列新政府国防部长及内阁批准在约旦河西岸进一步扩建约3000套犹太人定居点住房。",
-      "divergence": "BBC报道了巴勒斯坦方面与以色列和平组织的谴责，并引述新防长强化定居点的表态；半岛电视台则严厉批评新政府违背遏制定居者暴力的承诺，“换汤不换药”地推行违法扩张。",
-      "watchlist": "阿拉伯国家联盟回应、联合国安理会外交动向以及定居点区域的冲突升级风险。",
-      "nextDate": "2026-12-25",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "平衡报道批评声音与新国防部长的官方立场",
-          "claim": "以色列新政府推进3000套定居点住房计划遭批评，新防长称政府致力于加强定居点建设。",
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "谴责以色列政府的持续扩张与地缘政治延续性",
-          "claim": "新总理虽承诺遏制定居者暴力，但其政府仍在批准非法定居点扩建，政策本质并未改变。",
-          "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261217-004",
-      "domain": "geopolitics",
-      "date": "2026-12-17",
-      "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "特朗普否决爱泼斯坦档案公开法案引发国会推翻否决表决",
-      "consensus": "美国总统特朗普在法案生效前最后时刻行使否决权阻止解密爱泼斯坦案档案，美国众议院随后发起推翻总统否决的投票。",
-      "divergence": "BBC侧重于法案否决信在国会读出的最后时刻现场过程；半岛电视台则实时跟踪众议院两党推翻否决的表决，并强调特朗普关于公开档案不利于公众透明度的争议性表态。",
-      "watchlist": "参议院后续推翻否决的表决票数以及该事件对美国国内政治的震荡。",
-      "nextDate": "2026-12-20",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "直观呈现美国国会收到总统否决信的立法时节点",
-          "claim": "特朗普在法案即将生效前20分钟发出否决信，国会现场宣读了其否决爱泼斯坦法案的决定。",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "聚焦国会与白宫在透明度法案上的激烈对抗",
-          "claim": "众议院投票推翻特朗普对爱泼斯坦法案的否决，特朗普坚持称该法案无法提高公众透明度。",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "evt-20261217-005",
-      "domain": "geopolitics",
-      "date": "2026-12-17",
-      "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "英国解密布莱尔执政时期重要外交与军事决策档案",
-      "consensus": "英国内阁办公室公布了一批解密的解密政府文件，披露了托尼·布莱尔执政时期涉及俄罗斯与阿富汗战争的内部决策过程。",
-      "divergence": "BBC关注文件揭示的布莱尔在1999年希望与普京建立紧密私人与外交关系的政治细节；半岛电视台则侧重报道法律顾问曾明确警告布莱尔9/11后对阿富汗塔利班发动战争可能合法的法律风险。",
-      "watchlist": "英国国家档案馆后续解密批次及学者对该时期地缘历史的重新评估。",
+      "divergenceScore": 65,
+      "title": "美主导“和平委员会”与埃及签署协议 组建并培训加沙新警察部队",
+      "consensus": "多国报道确认，由美国推动的“和平委员会”与埃及在开罗签署突破性协议，将由埃及负责培训一支新型文职警察部队，作为替代哈马斯管辖加沙、实施战后治理的关键步骤。",
+      "divergence": "西方媒体强调该举措是加沙文职安全重建与和平过渡的实质进展；中东观察家则密切关注以色列新内阁对此类跨国过渡安排的真实接纳度及巴勒斯坦内部各派系的反应。",
+      "watchlist": [
+        "首批加沙文职警察在埃及受训的启动时间与规模",
+        "以色列国防部与和平委员会高级会谈的成果",
+        "巴勒斯坦内部文官政府在加沙实地接管秩序的进度"
+      ],
       "nextDate": "2027-01-10",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "披露大国领导人早期外交互动的历史细节",
-          "claim": "新解密文件展示了1999年通话记录，揭示布莱尔当年热衷于与普京建立良好关系。",
-          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+          "date": "Fri, 18 Dec 2026",
+          "framing": "突出加沙战后安全治理框架构建与过渡治安力量的逐步落地",
+          "claim": "和平委员会与开罗签署协议，由埃及训练新型文职警察部队，帮助实现加沙治理权从哈马斯的转移。",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "聚焦西方干预主义军事行动合法性的历史复盘",
-          "claim": "官方解密文件显示，英国政府律师在9/11后曾提醒布莱尔打击塔利班的战争可能非法。",
-          "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss"
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Thu, 17 Dec 2026",
+          "framing": "强调美国主导战后秩序安排对中东地缘政局的重塑及多边合作",
+          "claim": "在特朗普主导的和平委员会框架下，美国支持的巴勒斯坦管理机构与埃及签约，迈出了接替哈马斯掌控加沙安全实权的突破性一步。",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
         }
       ]
     },
     {
-      "id": "evt-20261217-006",
-      "domain": "geopolitics",
-      "date": "2026-12-17",
+      "id": "EVT-20261218-003",
+      "domain": "tech",
+      "date": "2026-12-18",
       "divergenceLevel": "high",
-      "divergenceScore": 80,
-      "title": "俄乌局势持续紧张：空袭加剧、EU拟加码制裁与和平方案论战",
-      "consensus": "俄乌冲突持续演变，俄罗斯对乌克兰多地发动空袭造成平民伤亡，欧盟正准备回应新一轮制裁；同时各方就和平协议谈判立场陷入激烈言词对峙。",
-      "divergence": "BBC重点报道泽连斯基强力驳斥特朗普关于“乌克兰不想达成和平协议”的言论，指责特朗普在G20上偏袒俄方；半岛电视台则重点报道哈尔科夫等地的空袭死伤及欧盟对此发起的最新制裁回应。",
-      "watchlist": "欧盟新一轮制裁措施的具体通过时间及美乌高层后续外交表态。",
-      "nextDate": "2026-12-22",
+      "divergenceScore": 78,
+      "title": "人工智能技术加剧网络安全威胁：新型AI攻防突破传统数据加密防线",
+      "consensus": "网络安全专家与AI研究实验室一致警告，先进AI工具在过去数月内已被大规模用于自动化攻防，大幅降低了高级网络攻击的门槛，传统网络安全防御机制正在遭受前所未有的冲击。",
+      "divergence": "部分业界分析侧重于黑客利用AI发起的即时性网络攻击与基础设施瘫痪风险；而前沿研究则更担忧AI可能从底层破解支撑现代互联网身份与数据安全的现代密码学协议。",
+      "watchlist": [
+        "全球网络安全监管机构对AI辅助攻防工具的合规限制政策",
+        "国际顶级AI实验室关于后量子与抗AI密码学标准研究的进展",
+        "各大科技巨头针对自动化黑客工具的紧急安全补丁发布"
+      ],
+      "nextDate": "2027-01-20",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-17",
-          "framing": "关注美乌领导人之间的公开外交言辞冲突",
-          "claim": "泽连斯基回应特朗普在G20上的言论，称特朗普断言乌克兰拒绝和平协议是“胡说八道”且是在站队俄罗斯。",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+          "date": "Fri, 18 Dec 2026",
+          "framing": "警示黑客利用生成式AI工具引发的网络安全“混沌期”及对关键基础设施的威胁",
+          "claim": "近两个月网络攻击呈爆发式增长，黑客借助新型AI工具显著提升攻击效能，严重打击公共服务及知名企业。",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
-          "date": "2026-12-17",
-          "framing": "关注战场平民伤亡事实与欧盟的制裁反制行动",
-          "claim": "俄军空袭哈尔科夫和扎波罗热等地区导致平民死伤，欧盟做出回应拟实施新一轮制裁。",
-          "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+          "date": "Fri, 18 Dec 2026",
+          "framing": "评估AI破解核心网络加密技术的潜在系统性风险与底层基础设施脆弱性",
+          "claim": "顶级AI实验室证实已发现保护互联网安全的传统密码学协议缺陷，数字加密防线面临被AI打破的风险。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "EVT-20261218-004",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "high",
+      "divergenceScore": 82,
+      "title": "加勒比海与拉美局势动荡：美军海上单边打击与国际刑事法院对委审判",
+      "consensus": "媒体报道显示，美国在加勒比海域的单边军事行动持续升级，同时国际司法机构正在追究委内瑞拉高官在政权更迭前后的历史人权罪责。",
+      "divergence": "美方行动被其塑造为高压打击非法海上活动与跨国威胁，但国际观察家与人权组织对致命武力的频繁使用提出严厉质询；国际刑事法院则侧重于通过解封逮捕令确立国际法的长臂管辖效力。",
+      "watchlist": [
+        "国际刑事法院（ICC）对委内瑞拉被通缉前安全官员的抓捕与引渡进展",
+        "美军加勒比海强硬执法引发的拉美国家外交抗议与区域反弹",
+        "美拉关系在后马杜罗时代的演变轨迹"
+      ],
+      "nextDate": "2027-02-01",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Fri, 18 Dec 2026",
+          "framing": "披露美军单边海上强力执法行动造成的致命伤亡与法律争议",
+          "claim": "美军在加勒比海再次对船只发动军事打击造成3人死亡，特朗普政府近期已在该类海上行动中杀死超250人。",
+          "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Thu, 17 Dec 2026",
+          "framing": "关注美军推翻马杜罗政权后国际司法机构对委前高官危害人类罪的追责",
+          "claim": "在美军行动推翻马杜罗政权后，国际刑事法院解封了对委内瑞拉两名顶级安全官员涉嫌危害人类罪的逮捕令。",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+        }
+      ]
+    },
+    {
+      "id": "EVT-20261218-005",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "medium",
+      "divergenceScore": 58,
+      "title": "中东外交多轨推进：摩洛哥首次向以色列派驻大使与卡塔尔深化美伊斡旋",
+      "consensus": "多源报道证实，尽管中东区域安全局势复杂，中东外交管道仍保持活跃，摩洛哥正跨出与以色列关系正常化的关键实质步骤，而卡塔尔则继续充当美伊之间的关键沟通桥梁。",
+      "divergence": "部分视角看好摩以双边大使任命对《亚伯拉罕协议》成果的巩固；中东本土视角则更看重卡塔尔等海湾斡旋国在遏制大国直接冲突与区域升级中的安全防线作用。",
+      "watchlist": [
+        "摩洛哥首任驻以大使在特拉维夫履职后的双边经贸与安全合作项目",
+        "卡塔尔在美伊核议题与间接安全对话方面的突破性倡议",
+        "海湾国家在区域新安全架构中的协同动向"
+      ],
+      "nextDate": "2027-01-25",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Mon, 14 Dec 2026",
+          "framing": "聚焦摩以外交关系正常化深化及外交代表级别的全面提升",
+          "claim": "摩洛哥国王正式任命首任驻以色列大使，标志着在中东新政府就职背景下两国关系迈出实质性巩固的一步。",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Fri, 18 Dec 2026",
+          "framing": "强调多哈在防止美伊误判与冲突升级中的独特中立斡旋价值",
+          "claim": "卡塔尔首相证实多哈正在持续推进美伊之间的关键斡旋，致力于保持沟通渠道开放以避免局势升级。",
+          "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "EVT-20261218-006",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "high",
+      "divergenceScore": 74,
+      "title": "联合国及国际社会对区域冲突与维和人员遇袭事件强化问责监督",
+      "consensus": "国际外交界对地缘冲突中违反国际法、袭击联合国维和设施以及非法武装干涉第三方内战的行为展现出更强的集体监督与问责诉求。",
+      "divergence": "中东与发展中国家代表强烈要求以色列为在叙利亚杀死联合国维和人员承担法律和刑事责任；英国等西方外交官则将焦点放在推动公开联合国机密报告、遏制区域大国违反武器禁运干涉苏丹内战。",
+      "watchlist": [
+        "联合国安理会关于维和人员遭袭事件的调查报告与表决决议",
+        "联合国专家组关于阿联酋违反苏丹武器禁运报告的公开发布动向",
+        "国际法院及相关机构对违规武装干涉行为的后续裁决"
+      ],
+      "nextDate": "2027-01-18",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Fri, 18 Dec 2026",
+          "framing": "严厉谴责针对联合国维和设施的军力打击并坚决要求追究法律责任",
+          "claim": "以色列在叙利亚打击联合国设施致4名尼泊尔籍维和人员死亡，联合国多国代表联合要求必须对此强力追责。",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Wed, 16 Dec 2026",
+          "framing": "曝光西方大国推动公开违规武装干涉苏丹内战机密调查报告的外交努力",
+          "claim": "英国驻联合国外交官强力呼吁紧急发布被拖延的联合国专家报告，该报告指控阿联酋违反武器禁运向苏丹交战方提供武装。",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
         }
       ]
     }
