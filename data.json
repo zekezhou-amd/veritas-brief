@@ -1,187 +1,207 @@
 {
-  "updatedAt": "2026-12-19 07:18",
+  "updatedAt": "2026-12-19 07:45",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
   "scannedArticles": 105,
   "stories": [
     {
-      "id": "EVT-20261219-001",
-      "domain": "geopolitics",
-      "date": "2026-12-19",
+      "id": "veritas-2026-1219-01",
+      "domain": "macro",
+      "date": "2026-12-18",
       "divergenceLevel": "medium",
       "divergenceScore": 45,
-      "title": "美军士兵因在预测市场下注马杜罗政权变动被判电讯诈骗罪",
-      "consensus": "美军现役士兵甘农·范戴克（Gannon Van Dyke）因在加密预测市场 Polymarket 上就委内瑞拉总统马杜罗下台下注 40 万美元，被联邦法院裁定电讯诈骗罪名成立。",
-      "divergence": "西方主流媒体侧重于法律判决结果与军事人员违规利用预测博彩盈利的司法定罪；中东与全球视角媒体则强调预测市场交易对国家安全情报泄露的潜在监管盲区，并关注 2027 年 6 月的最终量刑结果。",
-      "watchlist": "预测平台在敏感政治事件中的情报合规审查机制；2027年6月25日联邦法院对该案的最终量刑裁决。",
-      "nextDate": "2027-06-25",
+      "title": "Anthropic 完成重磅 IPO 并突破 2 万亿美元市值，华尔街与安全研究员在发展速度上产生深刻分歧",
+      "consensus": "Anthropic 近期完成了创纪录的 IPO 并在纳斯达克交易中市值首次收于 2 万亿美元上方，显示出资本市场对其强劲的 AI 商业化前景与未来万亿级营收的狂热追捧。",
+      "divergence": "Anthropic 自身及安全研究员、部分立法者呼吁放慢 AI 开发节奏并建立限制，而华尔街与投资者则全面押注加速发展，双方在技术治理与扩张速度上存在明显张力。",
+      "watchlist": "Anthropic 后续财报表现、AI 安全监管政策的立法进展以及技术迭代带来的安全争议。",
+      "nextDate": "2027-03-31",
       "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "聚焦于法律审判细节与军人利用机密情报进行非法预测博彩的司法定罪。",
-          "claim": "美军士兵甘农·范戴克因就马杜罗下台下注40万美元被裁定电讯诈骗罪成立，但免于非法使用机密情报等其他四项指控。",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 18 Dec 2026",
+          "framing": "聚焦市场财务表现",
+          "claim": "Anthropic soars 12% to close above $2 trillion market cap for the first time following its record IPO in November.",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
         },
         {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "关注量刑后续与 Polymarket 预测平台在敏感机密交易中的合规风险。",
-          "claim": "范戴克因电讯诈骗面临最高20年监禁，联邦法官已将其量刑听证会定于2027年6月25日举行。",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "Fri, 18 Dec 2026",
+          "framing": "剖析产业内部矛盾",
+          "claim": "Anthropic wants to pace AI development. Wall Street is betting on acceleration, projecting trillion-dollar revenues despite push for restrictions.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-want-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
         }
       ]
     },
     {
-      "id": "EVT-20261219-002",
-      "domain": "climate",
-      "date": "2026-12-19",
-      "divergenceLevel": "low",
-      "divergenceScore": 25,
-      "title": "厄尔尼诺现象持续恶化 加剧全球极端干旱与洪涝灾害",
-      "consensus": "强厄尔尼诺现象正对全球多地造成严重气候灾难，从太平洋岛国的水资源匮乏到南美洲的致命山体滑坡与洪涝，多国已进入紧急或灾难状态。",
-      "divergence": "英美主流媒体着重报道南美洲（秘鲁、巴拉圭、厄瓜多尔）暴雨导致的致命地质灾害与人口流离失所；欧洲/国际公共媒体则聚焦于太平洋岛国斐济淡水水源枯竭所引发的国家生存与灾难状态延长。",
-      "watchlist": "联合国气象组织对厄尔尼诺峰值周期的评估；拉美及南太平洋国家的国际人道主义援助响应进度。",
-      "nextDate": "2026-12-31",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "强调太平洋岛国因干旱导致的淡水危机与国家安全警报。",
-          "claim": "斐济因厄尔尼诺加剧严重干旱而延长国家灾难状态，全国超过65%的监测水源已达危急水位。",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "关注极端天气对南美洲造成的致命山体滑坡与大规模人口流离失所。",
-          "claim": "厄尔尼诺引发的强降雨在秘鲁造成山体滑坡致21人死亡，并在厄瓜多尔和巴拉圭导致超3万户家庭受灾迫迁。",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
-        }
-      ]
-    },
-    {
-      "id": "EVT-20261219-003",
-      "domain": "geopolitics",
-      "date": "2026-12-19",
+      "id": "veritas-2026-1219-02",
+      "domain": "trade",
+      "date": "2026-12-18",
       "divergenceLevel": "high",
       "divergenceScore": 75,
-      "title": "联合国驻黎巴嫩维和部队（UNIFIL）调整撤离安排与人员安全追责危机",
-      "consensus": "联合国安理会已通过决议，开始规划联合国驻黎巴嫩临时部队（UNIFIL）的逐步撤离流程，但当地维和人员的安全形势仍处于极度危险之中。",
-      "divergence": "国际公共媒体侧重报道联合国安理会通过的决议条文及未来一年维和任务的法律与阶段性过渡安排；中东媒体与当事国则强烈指责以色列军方袭击维和人员导致尼泊尔籍维和士兵死亡，要求国际社会实施严肃司法追责。",
-      "watchlist": "安理会后续撤离阶段的时间表落地；尼泊尔与叙利亚在国际法庭或联合国对袭击事件发起的追责程序。",
+      "title": "中国警告日本切勿在台湾问题上“越线”，双边地缘经贸摩擦持续升温",
+      "consensus": "自 2025 年 11 月日本首相高市早苗警告中国攻击台湾的潜在危险以来，中日两国持续通过外交口水战和政策警告进行交锋。",
+      "divergence": "中方强调日方触碰红线并要求停止挑衅，而日本则在安全和对台政策上维持其战略牵制立场，区域地缘政治对双边正常经贸和外交互信的负面溢出效应正在加剧。",
+      "watchlist": "中日高层外交接触、日本后续防务与涉台表态以及对双边贸易的实际反制措施。",
       "nextDate": "2027-01-15",
       "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Fri, 18 Dec 2026",
-          "framing": "重点关注安理会决议授权及 UNIFIL 任务过渡与逐步撤离的制度框架。",
-          "claim": "联合国安理会表决通过决议，允许维和部队在授权结束后的一年内分阶段逐步完成从黎巴嫩的撤离。",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "强调维和人员伤亡事实及中东国家与出兵国对以色列袭击行为的强烈司法追责诉求。",
-          "claim": "尼泊尔和叙利亚外长发表声明，要求对袭击联合国维和部队并造成4名尼泊尔籍维和人员死亡的以色列实施正义追责。",
-          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss"
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-18T14:51",
+          "framing": "评估区域安全与双边摩擦",
+          "claim": "China warns Japan to 'stop crossing the line' on Taiwan, following months of verbal sparring sparked by PM Sanae Takaichi's warnings.",
+          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
         }
       ]
     },
     {
-      "id": "EVT-20261219-004",
-      "domain": "geopolitics",
-      "date": "2026-12-19",
-      "divergenceLevel": "high",
-      "divergenceScore": 70,
-      "title": "俄乌冲突基础设施交火升级与黑海/北约周边水域安全警报",
-      "consensus": "俄乌战事持续在多条战线白热化，涉及前线能源设施打击、平民伤亡以及对黑海和北约邻近水域航运安全的波及。",
-      "divergence": "西方媒体强烈关注俄罗斯在北约成员国（罗马尼亚）领海袭击商船的“混合战争”扩张倾向；中东媒体则详细记录扎波罗热地区的平民伤亡以及乌克兰无人机对俄境内罗斯托夫州电力基础设施的反击。",
-      "watchlist": "北约对罗马尼亚领海商船遭袭击事件的集体安全评估；乌克兰前线能源网在冬季临近时的修复能力。",
-      "nextDate": "2026-12-25",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "关注俄罗斯跨国混合攻击向北约成员国领海扩展的军事安全威胁。",
-          "claim": "罗马尼亚指责俄罗斯在其领海内袭击了三艘货船，引发欧洲对俄罗斯针对支持乌克兰国家发起混合攻击的强烈担忧。",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "聚焦前线平民伤亡细节以及乌克兰跨境无人机反击造成的俄罗斯电网损伤。",
-          "claim": "俄军袭击扎波罗热造成平民死伤，同时乌克兰无人机袭击了俄罗斯罗斯托夫地区并损坏当地供电线路。",
-          "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "EVT-20261219-005",
-      "domain": "geopolitics",
+      "id": "veritas-2026-1219-03",
+      "domain": "climate",
       "date": "2026-12-19",
       "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "美难民驱逐政策收紧及第三方国家遣返引发人权争议",
-      "consensus": "美国政府正在进一步收紧移民与难民庇护政策，大规模遣返行动及其延伸的第三方国家转移机制引发国际人权组织和联合国的警惕。",
-      "divergence": "美英公共媒体引述美国官方口径，将驱逐索马里等国难民归因于“持续的安全与反恐威胁”；欧洲主流媒体则揭露美国将庇护申请者遣返至第三国（如赤道几内亚）后，可能导致受害者被二次强制送回原籍国面临迫害的制度性漏洞。",
-      "watchlist": "美国国土安全部与国务院后续具体遣返名单公布；联合国人权事务高级专员办公室对第三国遣返协议的合规审查。",
-      "nextDate": "2027-01-10",
+      "divergenceScore": 55,
+      "title": "小型模块化核反应堆（SMR）迎来全球建设热潮，各国在资金分摊与成本承担上分歧明显",
+      "consensus": "面对能源转型与低碳需求，核能重新受到各国青睐，政府正转向更便宜、更快速部署的小型模块化核反应堆（SMR）。",
+      "divergence": "尽管技术路线受到推崇，但各主权国家和产业界在谁应承担巨额初始研发及建设成本的问题上缺乏共识，融资与补贴机制亟待理顺。",
+      "watchlist": "主要国家 SMR 项目的财政补贴政策、私营资本参与度及商业化落地时间表。",
+      "nextDate": "2027-02-28",
       "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
+          "name": "CNBC World",
+          "type": "国际财经",
           "date": "Sat, 19 Dec 2026",
-          "framing": "基于国家安全与行政反恐立场解读美国政府的难民驱逐预告。",
-          "claim": "美国国务院声称索马里难民对美国构成“持续的恐怖主义威胁”，数千名索马里难民可能面临被驱逐出境。",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "Fri, 18 Dec 2026",
-          "framing": "立足国际人权法视角，指责美方政策导致庇护申请者遭遇危险的二次遣返。",
-          "claim": "联合国发出警告，一名在美寻求庇护但被驱逐至赤道几内亚的厄立特里亚男子即将被二次遣返回原籍国，违反不推回原则。",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+          "framing": "聚焦能源投资与财政博弈",
+          "claim": "Countries are racing to build small nuclear reactors, but they disagree on who should pay for the rollout of small modular reactors (SMRs).",
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
         }
       ]
     },
     {
-      "id": "EVT-20261219-006",
+      "id": "veritas-2026-1219-04",
       "domain": "geopolitics",
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "divergenceLevel": "high",
       "divergenceScore": 80,
-      "title": "加沙与约旦河西岸战后安全重组及代理武装力量争议",
-      "consensus": "巴以冲突后续的安全战术与治理架构正在发生深度重组，多国正参与构建替代哈马斯的治安力量，但现场安全局势依然极度复杂。",
-      "divergence": "西方主流媒体积极报道美国“和平委员会”、埃及与巴勒斯坦新管理机构合作培训新型平民警察部队的官方过渡方案；中东媒体则披露以色列军方秘密向五支非官方巴勒斯坦武装组织提供资金、情报与装备以打击哈马斯，指责此举可能引发严重战时法外暴行与战争罪行。",
-      "watchlist": "埃及训练的第一批加沙平民警察部队部署时间表；国际人权机构对以色列资助代理武装的调查报告。",
+      "title": "美国国会历史性推翻总统否决令使《爱泼斯坦档案透明度法案 II》生效，行政与立法部门面临法律战",
+      "consensus": "美国国会通过历史性投票推翻了总统对《爱泼斯坦档案透明度法案 II》的否决，该法案现已正式生效。",
+      "divergence": "特朗普政府威胁将发起法律诉讼进行阻击，法律专家指出这可能导致新档案的实际披露和解密过程遭到长期延宕，府会权力博弈进入白热化。",
+      "watchlist": "相关行政诉讼的法院裁决进展以及档案最终公开的具体时间表。",
       "nextDate": "2027-01-30",
       "sources": [
         {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "Thu, 17 Dec 2026",
-          "framing": "关注美埃合作框架下建构替代治理机构与平民治安重建的制度化努力。",
-          "claim": "特朗普和平委员会及巴勒斯坦管理机构与埃及达成协议，将由埃及培训一支新型平民警察部队以替代加沙的哈马斯统治。",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-18T19:17",
+          "framing": "聚焦国会立宪权力与法案生效",
+          "claim": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect.",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
         },
         {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
+          "name": "BBC World",
+          "type": "国际公共媒体",
           "date": "Sat, 19 Dec 2026",
-          "framing": "揭露以色列在加沙地带扶植代理武装的隐蔽军事行动及其潜在法律风险。",
-          "claim": "以色列被指向在加沙对抗哈马斯的五支巴勒斯坦民兵组织提供资金、战术装备、无人机及情报支持，相关行为被质疑触犯战争罪。",
-          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss"
+          "framing": "聚焦法律抗争与披露不确定性",
+          "claim": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "veritas-2026-1219-05",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "德国召开八国峰会呼吁保障乌克兰与中东冲突背景下的全球海上关键航线安全",
+      "consensus": "受乌克兰战争和中东地缘冲突外溢影响，全球海上关键通道遭遇严重安全威胁，德国外长约翰·瓦德普尔主持八国峰会商讨应对方案。",
+      "divergence": "西方盟友与相关区域利益攸关方在如何有效平衡黑海、霍尔木兹海峡及红海的护航兵力部署、外交威慑及航运安全保障上存在策略差异。",
+      "watchlist": "多国联合护航机制的建立进展及主要航运通道的安全态势。",
+      "nextDate": "2027-01-20",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-18T17:33",
+          "framing": "聚焦多边外交与海上通道安全",
+          "claim": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Red Sea.",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "veritas-2026-1219-06",
+      "domain": "tech",
+      "date": "2026-12-18",
+      "divergenceLevel": "medium",
+      "divergenceScore": 60,
+      "title": "网络安全领袖面临 AI 驱动攻击的空前压力，业界对具体威胁程度看法不一",
+      "consensus": "随着 AI 驱动的网络攻击数量大幅激增，首席信息安全官（CISO）和网络防御者普遍处于高度戒备状态。",
+      "divergence": "部分安全专家和网络犯罪防御者对防范大规模 AI 自动化攻击的能力深感担忧，而另一些顶尖 AI 投资人与技术领袖则认为无需过度渲染所谓的“AI 安全末日论”。",
+      "watchlist": "2027 年企业级安全防御软件的迭代情况及针对政府或关键基础设施的 AI 网络攻击事件。",
+      "nextDate": "2027-02-15",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "Sat, 19 Dec 2026",
+          "framing": "聚焦企业安全焦虑",
+          "claim": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attacks.",
+          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "Fri, 18 Dec 2026",
+          "framing": "聚焦资本与理性评估视角",
+          "claim": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI, cybersecurity doesn't scare him.",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+        }
+      ]
+    },
+    {
+      "id": "veritas-2026-1219-07",
+      "domain": "geopolitics",
+      "date": "2026-12-16",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "英国外交官施压联合国公布苏丹内战中阿联酋涉嫌武装派别与雇佣军的报告",
+      "consensus": "一份被延迟发布的联合国报告指出阿联酋无视联合国武器禁令，向苏丹冲突各方及雇佣军提供武器，引发国际社会广泛关注。",
+      "divergence": "英国常驻联合国代表团正积极推动立即公开该报告，而阿联酋官方及相关盟友则面临巨大的外交洗白压力与否认态度，地区大国干预苏丹内战的透明度引发多方博弈。",
+      "watchlist": "联合国安理会后续对苏丹武器禁令执行情况的审议及报告解密进展。",
+      "nextDate": "2027-01-10",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Wed, 16 Dec 2026",
+          "framing": "聚焦多边外交与人权问责",
+          "claim": "The UK mission at the United Nations in New York is pressing for the release of a delayed UN report claiming the United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo.",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+        }
+      ]
+    },
+    {
+      "id": "veritas-2026-1219-08",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "medium",
+      "divergenceScore": 40,
+      "title": "菲律宾副总统莎拉·杜特尔特遭弹劾下台，彻底重塑 2028 年总统大选格局",
+      "consensus": "菲律宾副总统莎拉·杜特尔特的弹劾案尘埃落定，对该国政坛及 2028 年总统大选候选人格局产生了颠覆性冲击。",
+      "divergence": "建制派认为此举打击了家族政治与腐败，而杜特尔特家族支持者则认为这是政治清算，“杜特尔特主义”政治运动的走向在菲律宾国内引发强烈争论。",
+      "watchlist": "菲律宾后续司法审判进展及杜特尔特阵营的政治反扑动作。",
+      "nextDate": "2027-02-01",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-18T13:35",
+          "framing": "聚焦东南亚政坛变局",
+          "claim": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race, though the 'Dutertismo' movement remains a potent force.",
+          "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf"
         }
       ]
     }
