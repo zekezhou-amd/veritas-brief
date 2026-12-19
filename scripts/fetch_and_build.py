@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
 VERITAS 全球情报 — 自动多源抓取与对比脚本
+- 按信源均衡轮询抽样，确保全部 7 个国际/财经/科技源都能送入 AI 对比
+- 覆盖 trade / macro / tech / climate / geopolitics 五大领域（8-10 条）
+- 严格过滤娱乐八卦、体育转会与无意义肥皂新闻
 """
 
 from __future__ import annotations
@@ -110,13 +113,25 @@ def parse_rss(xml_bytes: bytes, source_meta: dict, limit: int = 18) -> list[dict
             "source": source_meta["name"],
             "type": source_meta["type"],
             "title": title,
-            "summary": summary[:260],
+            "summary": summary[:220],
             "url": link,
             "pubDate": pub_date[:16] if pub_date else dt.datetime.now(TZ_LA).strftime("%Y-%m-%d"),
             "domain": classify_domain(title, summary, source_meta["domain_hint"]),
             "tokens": tokenize(f"{title} {summary}"),
         })
     return items
+
+def balanced_sample(articles: list[dict], per_source: int = 6) -> list[dict]:
+    """按信源均衡轮询抽取，避免后排财经/科技源被截断。"""
+    by_source: dict[str, list[dict]] = {}
+    for a in articles:
+        by_source.setdefault(a["source"], []).append(a)
+    selected: list[dict] = []
+    for i in range(per_source):
+        for src_list in by_source.values():
+            if i < len(src_list):
+                selected.append(src_list[i])
+    return selected
 
 def cluster_articles(articles: list[dict]) -> list[list[dict]]:
     clusters: list[list[dict]] = []
@@ -137,21 +152,35 @@ def cluster_articles(articles: list[dict]) -> list[list[dict]]:
     return multi[:10]
 
 def synthesize_with_gemini(articles: list[dict], api_key: str) -> list[dict] | None:
+    selected = balanced_sample(articles, per_source=6)
     compact = [
-        {"source": a["source"], "type": a["type"], "domain": a["domain"], "title": a["title"], "summary": a["summary"], "url": a["url"], "date": a["pubDate"]}
-        for a in articles[:40]
+        {
+            "source": a["source"],
+            "type": a["type"],
+            "domain": a["domain"],
+            "title": a["title"],
+            "summary": a["summary"][:160],
+            "url": a["url"],
+            "date": a["pubDate"],
+        }
+        for a in selected
     ]
     prompt = (
         "你是 VERITAS 全球情报台的主编。请从下面的多源国际新闻候选中："
         "1. 严格剔除娱乐八卦、皇室花边、体育比赛、鸡汤或无公共政策/商业/地缘价值的肥皂新闻。"
-        "2. 挑选 6 到 8 个最重要的跨国事件，每个事件必须由至少 2 家不同独立媒体报道。"
+        "2. 挑选 8 到 10 个最重要的全球事件，尽可能均衡覆盖 trade（贸易关税）、macro（宏观央行）、"
+        "tech（科技算力）、climate（气候能源）、geopolitics（地缘安全）五个分类（每个分类尽量 1–2 条，"
+        "不要全部集中在 geopolitics）。核心地缘事件须至少 2 家信源交叉印证，重大财经/科技进展允许单源或双源呈现。"
         "3. 全部输出为简体中文 JSON 数组，每个对象包含 id, domain(trade|macro|tech|climate|geopolitics), "
         "date(YYYY-MM-DD), divergenceLevel(high|medium), divergenceScore(0-100), title, consensus, "
         "divergence, watchlist, nextDate, sources([{name,type,date,framing,claim,url}]，url必须原样复制候选中的真实URL)。\n"
         f"候选新闻：{json.dumps(compact, ensure_ascii=False)}"
     )
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key={api_key}"
-    payload = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode("utf-8")
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key={api_key}"
+    payload = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+    }).encode("utf-8")
     req = urllib.request.Request(endpoint, data=payload, headers={"Content-Type": "application/json"}, method="POST")
     try:
         with urllib.request.urlopen(req, timeout=240) as resp:
@@ -176,7 +205,7 @@ def fallback_build_stories(clusters: list[list[dict]], today: str) -> list[dict]
             "divergenceScore": min(92, 55 + len(cluster) * 10),
             "title": lead["title"],
             "consensus": f"该事件已获 {names} 等 {len(cluster)} 家独立信源交叉报道。核心动态：{lead['summary'] or lead['title']}",
-            "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+            "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
             "watchlist": "建议点击各信源卡片核对一手原文更新。",
             "nextDate": "下轮自动刷新",
             "sources": [{"name": a["source"], "type": a["type"], "date": today, "framing": "一手报道对照", "claim": a["summary"] or a["title"], "url": a["url"]} for a in cluster],
@@ -205,7 +234,14 @@ def main() -> int:
         if not clusters:
             return 0
         stories = fallback_build_stories(clusters, today_str)
-    out = {"updatedAt": now_la.strftime("%Y-%m-%d %H:%M"), "timezone": "PT (美西时间)", "edition": edition, "mode": mode, "scannedArticles": len(all_articles), "stories": stories}
+    out = {
+        "updatedAt": now_la.strftime("%Y-%m-%d %H:%M"),
+        "timezone": "PT (美西时间)",
+        "edition": edition,
+        "mode": mode,
+        "scannedArticles": len(all_articles),
+        "stories": stories,
+    }
     Path("data.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[DONE] {len(stories)} stories ({mode})")
     return 0
