@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-18 11:26",
+  "updatedAt": "2026-12-19 00:50",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "rss-clustered",
-  "scannedArticles": 102,
+  "scannedArticles": 105,
   "stories": [
     {
-      "id": "auto-2026-12-18-1",
-      "domain": "macro",
-      "date": "2026-12-18",
+      "id": "auto-2026-12-19-1",
+      "domain": "climate",
+      "date": "2026-12-19",
       "divergenceLevel": "high",
       "divergenceScore": 92,
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World、TechCrunch 等 5 家独立信源交叉报道。核心动态：The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
       "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -20,229 +20,31 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-          "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+          "claim": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 201",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
-          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-18-2",
-      "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "consensus": "该事件已获 Al Jazeera、The Guardian World、NPR World、TechCrunch 等 4 家独立信源交叉报道。核心动态：New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-          "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step towar",
-          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-          "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-18-3",
-      "domain": "tech",
-      "date": "2026-12-18",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World 等 3 家独立信源交叉报道。核心动态：Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women. They pushed",
-          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-18-4",
-      "domain": "tech",
-      "date": "2026-12-18",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "consensus": "该事件已获 BBC World、The Guardian World、DW World 等 3 家独立信源交叉报道。核心动态：Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the",
-          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
+          "claim": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduc",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
         },
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "The US Refugee Admissions Program has drawn great controversy over the admission of white Afrikaners from South Africa. While some have chosen to return home, others are happy to press on with their new lives in the US.",
-          "url": "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-18-5",
-      "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "consensus": "该事件已获 BBC World、DW World、NPR World 等 3 家独立信源交叉报道。核心动态：Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-          "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf"
+          "claim": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-18-6",
-      "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "consensus": "该事件已获 BBC World、NPR World、CNBC World 等 3 家独立信源交叉报道。核心动态：The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-18",
-          "framing": "一手报道对照",
-          "claim": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
           "claim": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
           "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
@@ -250,21 +52,29 @@
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
           "claim": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
           "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/"
         }
       ]
     },
     {
-      "id": "auto-2026-12-18-7",
-      "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "id": "auto-2026-12-19-2",
+      "domain": "tech",
+      "date": "2026-12-19",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World、TechCrunch 等 5 家独立信源交叉报道。核心动态：The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
       "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -272,29 +82,53 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-          "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
+          "claim": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately ",
-          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
+          "claim": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 201",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
         }
       ]
     },
     {
-      "id": "auto-2026-12-18-8",
+      "id": "auto-2026-12-19-3",
       "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "consensus": "该事件已获 BBC World、CNBC World 等 2 家独立信源交叉报道。核心动态：Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "date": "2026-12-19",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、TechCrunch 等 5 家独立信源交叉报道。核心动态：The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -302,15 +136,131 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+          "claim": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, Unit",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "UN Secretary-General Antonio Guterres' term ends in two weeks. Despite having a year to decide, the Security Council still hasn't agreed on a successor. How did we get here, and what happens next?",
+          "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-19-4",
+      "domain": "tech",
+      "date": "2026-12-19",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "consensus": "该事件已获 BBC World、The Guardian World、CNBC World、TechCrunch 等 4 家独立信源交叉报道。核心动态：The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against huma",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-19-5",
+      "domain": "geopolitics",
+      "date": "2026-12-19",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against h",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
           "claim": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
           "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
@@ -318,43 +268,51 @@
       ]
     },
     {
-      "id": "auto-2026-12-18-9",
+      "id": "auto-2026-12-19-6",
       "domain": "tech",
-      "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "date": "2026-12-19",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、DW World 等 3 家独立信源交叉报道。核心动态：Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
       "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
       "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-18",
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+          "claim": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
         },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the Unite",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+          "claim": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​fo",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+          "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf"
         }
       ]
     },
     {
-      "id": "auto-2026-12-18-10",
+      "id": "auto-2026-12-19-7",
       "domain": "tech",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "divergenceLevel": "medium",
       "divergenceScore": 75,
-      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "consensus": "该事件已获 BBC World、CNBC World 等 2 家独立信源交叉报道。核心动态：Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
       "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -362,18 +320,108 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-          "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+          "claim": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Prosecutors recommended a life sentence, and Mangione's lawyers asked for no more than 25 years in prison.",
+          "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-19-8",
+      "domain": "geopolitics",
+      "date": "2026-12-19",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：Cinemas in several Chinese cities have also pulled advance screenings.",
+      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "Cinemas in several Chinese cities have also pulled advance screenings.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "framing": "一手报道对照",
-          "claim": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against huma",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+          "claim": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited ",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-19-9",
+      "domain": "tech",
+      "date": "2026-12-19",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "US says thousands of Somali refugees could be deported",
+      "consensus": "该事件已获 BBC World、Al Jazeera 等 2 家独立信源交叉报道。核心动态：The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-19-10",
+      "domain": "geopolitics",
+      "date": "2026-12-19",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "consensus": "该事件已获 Al Jazeera、DW World 等 2 家独立信源交叉报道。核心动态：US State Department deems Somali refugees who lack green cards a potential threat to national security.",
+      "divergence": "当前为自动聚合模式（未配置 GEMINI_API_KEY），请在下方直接对照各家原文标题、切入角度与摘要差异。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-19",
+          "framing": "一手报道对照",
+          "claim": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+          "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf"
         }
       ]
     }
