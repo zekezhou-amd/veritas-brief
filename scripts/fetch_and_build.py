@@ -154,7 +154,7 @@ def synthesize_with_gemini(articles: list[dict], api_key: str) -> list[dict] | N
     payload = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode("utf-8")
     req = urllib.request.Request(endpoint, data=payload, headers={"Content-Type": "application/json"}, method="POST")
     try:
-        with urllib.request.urlopen(req, timeout=150) as resp:
+        with urllib.request.urlopen(req, timeout=240) as resp:
             body = json.loads(resp.read().decode("utf-8"))
         parsed = json.loads(body["candidates"][0]["content"]["parts"][0]["text"].strip())
         if isinstance(parsed, list) and len(parsed) >= 2:
