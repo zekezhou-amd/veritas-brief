@@ -1,207 +1,192 @@
 {
-  "updatedAt": "2026-12-19 07:45",
+  "updatedAt": "2026-12-19 10:58",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 105,
+  "scannedArticles": 106,
   "stories": [
     {
-      "id": "veritas-2026-1219-01",
-      "domain": "macro",
-      "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 45,
-      "title": "Anthropic 完成重磅 IPO 并突破 2 万亿美元市值，华尔街与安全研究员在发展速度上产生深刻分歧",
-      "consensus": "Anthropic 近期完成了创纪录的 IPO 并在纳斯达克交易中市值首次收于 2 万亿美元上方，显示出资本市场对其强劲的 AI 商业化前景与未来万亿级营收的狂热追捧。",
-      "divergence": "Anthropic 自身及安全研究员、部分立法者呼吁放慢 AI 开发节奏并建立限制，而华尔街与投资者则全面押注加速发展，双方在技术治理与扩张速度上存在明显张力。",
-      "watchlist": "Anthropic 后续财报表现、AI 安全监管政策的立法进展以及技术迭代带来的安全争议。",
-      "nextDate": "2027-03-31",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Fri, 18 Dec 2026",
-          "framing": "聚焦市场财务表现",
-          "claim": "Anthropic soars 12% to close above $2 trillion market cap for the first time following its record IPO in November.",
-          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "Fri, 18 Dec 2026",
-          "framing": "剖析产业内部矛盾",
-          "claim": "Anthropic wants to pace AI development. Wall Street is betting on acceleration, projecting trillion-dollar revenues despite push for restrictions.",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-want-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1219-02",
+      "id": "VERITAS-2026-1219-01",
       "domain": "trade",
       "date": "2026-12-18",
       "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "中国警告日本切勿在台湾问题上“越线”，双边地缘经贸摩擦持续升温",
-      "consensus": "自 2025 年 11 月日本首相高市早苗警告中国攻击台湾的潜在危险以来，中日两国持续通过外交口水战和政策警告进行交锋。",
-      "divergence": "中方强调日方触碰红线并要求停止挑衅，而日本则在安全和对台政策上维持其战略牵制立场，区域地缘政治对双边正常经贸和外交互信的负面溢出效应正在加剧。",
-      "watchlist": "中日高层外交接触、日本后续防务与涉台表态以及对双边贸易的实际反制措施。",
+      "divergenceScore": 85,
+      "title": "中日围绕台湾问题再度交锋，地缘与经贸摩擦加剧",
+      "consensus": "中日两国由于日本政界对台湾问题的强硬表态持续对峙，引发外界对双边经贸和政治关系进一步恶化的担忧。",
+      "divergence": "中方警告日本“不要越过红线”，指责日方干涉内政；而日方则强调维护台海稳定及航行安全的重要性，双方在外交辞令与战略底线上互不相让。",
+      "watchlist": "后续日本高层涉台言论动向、中国对日贸易与经济反制措施、以及区域供应链安全评估。",
       "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-18T14:51",
-          "framing": "评估区域安全与双边摩擦",
-          "claim": "China warns Japan to 'stop crossing the line' on Taiwan, following months of verbal sparring sparked by PM Sanae Takaichi's warnings.",
+          "date": "2026-12-18",
+          "framing": "聚焦中日高级别外交口水战，分析台湾议题对双边关系长远冲击。",
+          "claim": "中国警告日本停止在台湾问题上“越过红线”，延续了自2025年11月以来的紧张对峙态势。",
           "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
         }
       ]
     },
     {
-      "id": "veritas-2026-1219-03",
-      "domain": "climate",
-      "date": "2026-12-19",
+      "id": "VERITAS-2026-1219-02",
+      "domain": "macro",
+      "date": "2026-12-18",
       "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "小型模块化核反应堆（SMR）迎来全球建设热潮，各国在资金分摊与成本承担上分歧明显",
-      "consensus": "面对能源转型与低碳需求，核能重新受到各国青睐，政府正转向更便宜、更快速部署的小型模块化核反应堆（SMR）。",
-      "divergence": "尽管技术路线受到推崇，但各主权国家和产业界在谁应承担巨额初始研发及建设成本的问题上缺乏共识，融资与补贴机制亟待理顺。",
-      "watchlist": "主要国家 SMR 项目的财政补贴政策、私营资本参与度及商业化落地时间表。",
-      "nextDate": "2027-02-28",
+      "divergenceScore": 65,
+      "title": "Anthropic 创下历史性 IPO 后市值突破 2 万亿美元",
+      "consensus": "人工智能巨头 Anthropic 的强劲表现和破纪录的 IPO 成功提振了科技股及整体宏观市场信心。",
+      "divergence": "部分市场分析人士对其上市初期的剧烈波动持谨慎态度，但强劲的资金流入推动其市值突破两万亿美元大关。",
+      "watchlist": "AI 企业的盈利能力支撑、纳斯达克科技板块估值泡沫风险以及后续财报表现。",
+      "nextDate": "2027-02-01",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "聚焦能源投资与财政博弈",
-          "claim": "Countries are racing to build small nuclear reactors, but they disagree on who should pay for the rollout of small modular reactors (SMRs).",
-          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+          "date": "2026-12-18",
+          "framing": "从资本市场与市值突破的角度，肯定 AI 龙头企业的宏观带动效应。",
+          "claim": "Anthropic 股价飙升 12%，市值历史上首次收于 2 万亿美元上方。",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
         }
       ]
     },
     {
-      "id": "veritas-2026-1219-04",
-      "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "high",
-      "divergenceScore": 80,
-      "title": "美国国会历史性推翻总统否决令使《爱泼斯坦档案透明度法案 II》生效，行政与立法部门面临法律战",
-      "consensus": "美国国会通过历史性投票推翻了总统对《爱泼斯坦档案透明度法案 II》的否决，该法案现已正式生效。",
-      "divergence": "特朗普政府威胁将发起法律诉讼进行阻击，法律专家指出这可能导致新档案的实际披露和解密过程遭到长期延宕，府会权力博弈进入白热化。",
-      "watchlist": "相关行政诉讼的法院裁决进展以及档案最终公开的具体时间表。",
-      "nextDate": "2027-01-30",
-      "sources": [
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-18T19:17",
-          "framing": "聚焦国会立宪权力与法案生效",
-          "claim": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect.",
-          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "聚焦法律抗争与披露不确定性",
-          "claim": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1219-05",
-      "domain": "geopolitics",
-      "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "德国召开八国峰会呼吁保障乌克兰与中东冲突背景下的全球海上关键航线安全",
-      "consensus": "受乌克兰战争和中东地缘冲突外溢影响，全球海上关键通道遭遇严重安全威胁，德国外长约翰·瓦德普尔主持八国峰会商讨应对方案。",
-      "divergence": "西方盟友与相关区域利益攸关方在如何有效平衡黑海、霍尔木兹海峡及红海的护航兵力部署、外交威慑及航运安全保障上存在策略差异。",
-      "watchlist": "多国联合护航机制的建立进展及主要航运通道的安全态势。",
-      "nextDate": "2027-01-20",
-      "sources": [
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-18T17:33",
-          "framing": "聚焦多边外交与海上通道安全",
-          "claim": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Red Sea.",
-          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1219-06",
+      "id": "VERITAS-2026-1219-03",
       "domain": "tech",
       "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "网络安全领袖面临 AI 驱动攻击的空前压力，业界对具体威胁程度看法不一",
-      "consensus": "随着 AI 驱动的网络攻击数量大幅激增，首席信息安全官（CISO）和网络防御者普遍处于高度戒备状态。",
-      "divergence": "部分安全专家和网络犯罪防御者对防范大规模 AI 自动化攻击的能力深感担忧，而另一些顶尖 AI 投资人与技术领袖则认为无需过度渲染所谓的“AI 安全末日论”。",
-      "watchlist": "2027 年企业级安全防御软件的迭代情况及针对政府或关键基础设施的 AI 网络攻击事件。",
-      "nextDate": "2027-02-15",
+      "divergenceLevel": "high",
+      "divergenceScore": 78,
+      "title": "AI 驱动的网络安全威胁激增，行业领袖面临防御考验",
+      "consensus": "随着人工智能技术普及，黑客和恶意网络攻击正在向智能化、自动化演进，网络安全负责人（CISO）正面临前所未有的防御压力。",
+      "divergence": "部分顶尖投资人（如 a16z 的 Martin Casado）认为不必过度恐慌所谓的“AI 安全末日”，但一线网络安全分析师和企业则警告攻击频率和复杂性正在失控。",
+      "watchlist": "企业 IT 预算中 AI 防御支出的增长率、重大黑客攻击事件频次以及相关监管政策。",
+      "nextDate": "2027-01-30",
       "sources": [
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "聚焦企业安全焦虑",
-          "claim": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attacks.",
+          "date": "2026-12-18",
+          "framing": "强调一线 CISO 对 AI 驱动攻击的深度焦虑与防范困境。",
+          "claim": "AI 驱动的网络安全攻击出现大规模激增，令安全领袖对防御能力感到极度担忧。",
           "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
         },
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "Fri, 18 Dec 2026",
-          "framing": "聚焦资本与理性评估视角",
-          "claim": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI, cybersecurity doesn't scare him.",
+          "date": "2026-12-18",
+          "framing": "以风投视角提供反向声音，呼吁理性看待 AI 安全风险。",
+          "claim": "顶级 AI 投资人认为市场不应对 AI 引发的安全末日过度恐慌。",
           "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
         }
       ]
     },
     {
-      "id": "veritas-2026-1219-07",
-      "domain": "geopolitics",
-      "date": "2026-12-16",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "英国外交官施压联合国公布苏丹内战中阿联酋涉嫌武装派别与雇佣军的报告",
-      "consensus": "一份被延迟发布的联合国报告指出阿联酋无视联合国武器禁令，向苏丹冲突各方及雇佣军提供武器，引发国际社会广泛关注。",
-      "divergence": "英国常驻联合国代表团正积极推动立即公开该报告，而阿联酋官方及相关盟友则面临巨大的外交洗白压力与否认态度，地区大国干预苏丹内战的透明度引发多方博弈。",
-      "watchlist": "联合国安理会后续对苏丹武器禁令执行情况的审议及报告解密进展。",
-      "nextDate": "2027-01-10",
+      "id": "VERITAS-2026-1219-04",
+      "domain": "climate",
+      "date": "2026-12-19",
+      "divergenceLevel": "medium",
+      "divergenceScore": 70,
+      "title": "全球掀起小型模块化核反应堆（SMR）建设热潮，资金分摊成最大分歧",
+      "consensus": "面对清洁能源转型与电力需求，各国政府正转向更廉价、更快捷的小型模块化核反应堆（SMR）。",
+      "divergence": "尽管核能重受青睐，但在“究竟应由谁来为其高昂的前期研发与建设成本买单”这一问题上，各方利益相关者及国家之间仍未达成共识。",
+      "watchlist": "主要经济体 SMR 补贴政策落地情况、商业化落地项目的财务闭环进展。",
+      "nextDate": "2027-03-01",
       "sources": [
         {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "Wed, 16 Dec 2026",
-          "framing": "聚焦多边外交与人权问责",
-          "claim": "The UK mission at the United Nations in New York is pressing for the release of a delayed UN report claiming the United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo.",
-          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-19",
+          "framing": "聚焦核能复兴趋势，深入剖析产业链的资金筹措与利益博弈。",
+          "claim": "各国正竞相建设小型核反应堆，但在谁来支付建设成本问题上存在严重分歧。",
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
         }
       ]
     },
     {
-      "id": "veritas-2026-1219-08",
+      "id": "VERITAS-2026-1219-05",
       "domain": "geopolitics",
       "date": "2026-12-18",
-      "divergenceLevel": "medium",
-      "divergenceScore": 40,
-      "title": "菲律宾副总统莎拉·杜特尔特遭弹劾下台，彻底重塑 2028 年总统大选格局",
-      "consensus": "菲律宾副总统莎拉·杜特尔特的弹劾案尘埃落定，对该国政坛及 2028 年总统大选候选人格局产生了颠覆性冲击。",
-      "divergence": "建制派认为此举打击了家族政治与腐败，而杜特尔特家族支持者则认为这是政治清算，“杜特尔特主义”政治运动的走向在菲律宾国内引发强烈争论。",
-      "watchlist": "菲律宾后续司法审判进展及杜特尔特阵营的政治反扑动作。",
-      "nextDate": "2027-02-01",
+      "divergenceLevel": "high",
+      "divergenceScore": 90,
+      "title": "德国召开八国峰会呼吁保障关键海域航行安全，应对多重地缘冲突",
+      "consensus": "受乌克兰战争及中东（如伊朗相关）冲突外溢影响，全球关键海上贸易通道的安全正面临严重威胁。",
+      "divergence": "德国外长召集八国峰会试图建立“安全海上通道”，但各参会国在如何平衡军事介入尺度与避免冲突升级方面立场复杂。",
+      "watchlist": "黑海、霍尔木兹海峡及红海地区的护航联盟行动及商船遇袭风险。",
+      "nextDate": "2027-01-10",
       "sources": [
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-18T13:35",
-          "framing": "聚焦东南亚政坛变局",
-          "claim": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race, though the 'Dutertismo' movement remains a potent force.",
-          "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf"
+          "date": "2026-12-18",
+          "framing": "以欧洲地缘战略视角，强调地缘冲突对全球供应链及航行自由的直接破坏。",
+          "claim": "德国外长 Johann Wadephul 主持八国峰会，呼吁在乌克兰和伊朗战争背景下确保黑海及霍尔木兹海峡等地的安全海运路线。",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1219-06",
+      "domain": "geopolitics",
+      "date": "2026-12-19",
+      "divergenceLevel": "high",
+      "divergenceScore": 82,
+      "title": "罗马尼亚指控俄军在北约领海袭击货船，加剧欧洲东翼紧张局势",
+      "consensus": "俄乌冲突外溢风险持续加剧，黑海及周边北约成员国领海水域的安全形势正在恶化。",
+      "divergence": "罗马尼亚公开指责俄罗斯对其领海内的三艘货船发动袭击，引发北约内部对如何落实集体防御及反制措施的新一轮激烈讨论。",
+      "watchlist": "北约对黑海事件的军事或外交回应、俄罗斯官方表态及航运保险费率变化。",
+      "nextDate": "2027-01-05",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-19",
+          "framing": "突出北约成员国领海遭袭的严重性，警示地缘冲突向海洋和盟国领土蔓延。",
+          "claim": "罗马尼亚指责俄罗斯在北约国家水域袭击了三艘货船，欧洲对俄动态的担忧不断加剧。",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1219-07",
+      "domain": "climate",
+      "date": "2026-12-18",
+      "divergenceLevel": "medium",
+      "divergenceScore": 60,
+      "title": "巴西数据中心建设热潮引发气候与化石能源使用争议",
+      "consensus": "随着美国科技巨头加速在巴西布局数据中心，当地能源结构与气候政策的冲突逐渐显现。",
+      "divergence": "巴西政府正考虑对由化石燃料（如天然气）驱动的数据中心提供税收优惠，引发当地环保人士与气候科学家的强烈反对。",
+      "watchlist": "巴西数据中心税收优惠政策最终法案、科技巨头在拉美的绿电采购承诺。",
+      "nextDate": "2027-02-15",
+      "sources": [
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-18",
+          "framing": "关注科技产业扩张与发展中国家应对气候变化之间的本土博弈。",
+          "claim": "巴西正成为美国科技公司建设数据中心的热点地区，但在政府考虑为化石能源驱动的数据中心提供税收优惠之际，当地气候争端正在酝酿。",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1219-08",
+      "domain": "geopolitics",
+      "date": "2026-12-18",
+      "divergenceLevel": "medium",
+      "divergenceScore": 68,
+      "title": "美国国会历史性推翻总统否决，爱泼斯坦档案透明化法案正式生效",
+      "consensus": "美国国会通过跨党派多数投票，成功推翻了总统对《爱泼斯坦档案透明化法案 II》的否决，法案正式生效。",
+      "consensus_detail": "这一历史性立法突破将加速敏感机密档案的解密与公开，对美国政坛及相关涉事人物产生深远影响。",
+      "divergence": "白宫原本试图以行政特权或隐私保护为由阻止法案，但国会两院展现出罕见的一致性强行通过。",
+      "watchlist": "首批解密文件的公开时间、其中涉及的政商名流名单及其引发的法律与政治风暴。",
+      "nextDate": "2027-01-20",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-18",
+          "framing": "剖析美国立法权与行政权的重大博弈及其对国内政治生态的冲击。",
+          "claim": "美国国会在历史性投票中推翻了总统对《爱泼斯坦档案透明化法案 II》的否决，法案已正式生效。",
+          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
         }
       ]
     }
