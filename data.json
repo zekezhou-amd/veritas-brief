@@ -1,199 +1,387 @@
 {
-  "updatedAt": "2026-12-20 10:59",
+  "updatedAt": "2026-12-21 01:59",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "ai-synthesized",
-  "scannedArticles": 105,
+  "mode": "rss-clustered",
+  "scannedArticles": 104,
   "stories": [
     {
-      "id": "veritas-2026-1220-01",
+      "id": "auto-2026-12-21-1",
       "domain": "geopolitics",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "黎巴嫩贝鲁特爆发数万真主党支持者抗议，局势紧张",
-      "consensus": "真主党武装支持者在贝鲁特举行大规模抗议，引发与黎巴嫩国家机器的严重对峙，显示国内政治博弈升级。",
-      "divergence": "西方媒体倾向于聚焦该武装对现政权的施压及内政危机，而局部组织则强调这是反对派对政府强硬政策的反扑。",
-      "watchlist": "黎巴嫩国内安全局势演变、政府应对策略及是否引发新一轮内阁危机。",
-      "nextDate": "2026-12-27",
+      "divergenceScore": 92,
+      "title": "Many at Stanford want to know why a student charged with rape returned to class",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、TechCrunch 等 4 家独立信源交叉报道。核心动态：It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "强调这是该武装组织与黎巴嫩国家近二十年来最严重的对抗。",
-          "claim": "数万名真主党支持者在贝鲁特市中心举行大规模抗议，挑战现政权。",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Guardian Australia asks readers if they support a UK-style crackdown on ‘headphone dodgers’. Frustrated travellers vent in droves Get our breaking news email , free app or daily news podcast Should Australia crack down o",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+          "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-2",
+      "domain": "tech",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "consensus": "该事件已获 The Guardian World、DW World、CNBC World、TechCrunch 等 4 家独立信源交叉报道。核心动态：Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack d",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack d",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "China and Japan have been trading barbs since November 2025, when Japanese PM Sanae Takaichi warned of the dangers a Chinese attack on Taiwan would pose. A new Japan-Taiwan trade deal is set to ramp up the pressure.",
+          "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "The House could take up the bill on Monday.",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-3",
+      "domain": "geopolitics",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "consensus": "该事件已获 BBC World、NPR World、CNBC World 等 3 家独立信源交叉报道。核心动态：More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Prime Minister Anwar Ibrahim.",
+          "url": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-4",
+      "domain": "tech",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "consensus": "该事件已获 Al Jazeera、DW World、CNBC World 等 3 家独立信源交叉报道。核心动态：Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
+          "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
+          "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-5",
+      "domain": "geopolitics",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、NPR World 等 3 家独立信源交叉报道。核心动态：Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Judge leading investigation into 2020 port explosion has issued arrest warrants for former senior military officials.",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy ",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-6",
+      "domain": "geopolitics",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "China confirms three MERS cases to WHO",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、DW World 等 3 家独立信源交叉报道。核心动态：China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, th",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-7",
+      "domain": "climate",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Copper mine in Chile still spilling contaminated water into river",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、DW World 等 3 家独立信源交叉报道。核心动态：Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the cou",
+          "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become prime minister.",
+          "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-8",
+      "domain": "tech",
+      "date": "2026-12-21",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "consensus": "该事件已获 The Guardian World、NPR World、CNBC World 等 3 家独立信源交叉报道。核心动态：Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by ",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by ",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-9",
+      "domain": "tech",
+      "date": "2026-12-21",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+      "consensus": "该事件已获 BBC World、DW World 等 2 家独立信源交叉报道。核心动态：Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-21-10",
+      "domain": "geopolitics",
+      "date": "2026-12-21",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "consensus": "该事件已获 BBC World、NPR World 等 2 家独立信源交叉报道。核心动态：The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
           "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "侧重于权力争夺背景下民众流向街头的抗议规模。",
-          "claim": "数千名真主党支持者涌入贝鲁特参与数周来最大规模的反政府示威。",
+          "date": "2026-12-21",
+          "framing": "一手报道对照",
+          "claim": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
           "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-02",
-      "domain": "geopolitics",
-      "date": "2026-12-20",
-      "divergenceLevel": "medium",
-      "divergenceScore": 70,
-      "title": "以色列艾森科特政府遭遇大规模抗议，总理称“绝不投降”",
-      "consensus": "特拉维夫及多地爆发以色列新政府上台以来规模最大的抗议活动，前总理内塔尼亚胡呼吁引发政坛强震。",
-      "divergence": "反对派聚焦民众对现政府政策的不满与抗议升级，官方则强硬表态称绝不向街头压力屈服。",
-      "watchlist": "以色列执政联盟的稳定性、后续示威规模及司法/安全政策调整。",
-      "nextDate": "2026-12-25",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "关注前总理内塔尼亚胡号召引发的街头暴力与总理的强硬表态。",
-          "claim": "以色列总理艾森科特表示抗议演变成暴力后政府“绝不投降”。",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "聚焦民众抗议的激烈程度及对新政府执政合法性的挑战。",
-          "claim": "数千名反政府抗议者在特拉维夫封锁主要高速公路并点燃篝火，为新政府上台以来最大规模抗议。",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-03",
-      "domain": "tech",
-      "date": "2026-12-20",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "美国参议院通过芯片出口控制法案，直面产业安全与合规漏洞",
-      "consensus": "美参议院通过了包含人工智能及芯片安全监督等多项核心条款的出口管制新法案，并提交众议院审议。",
-      "divergence": "财经和科技媒体侧重于对英伟达等头部企业合规 scandal 的防范，以及对华技术封锁的进一步升级。",
-      "watchlist": "众议院审议进展、法案最终文本及对全球半导体供应链的实际打击。",
-      "nextDate": "2026-12-30",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "从资本市场与国家安全立法角度切入。",
-          "claim": "参议院在英伟达丑闻背景下批准芯片出口管制法案，纳入多项AI与芯片安全法案，并送交众议院。",
-          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-04",
-      "domain": "climate",
-      "date": "2026-12-20",
-      "divergenceLevel": "low",
-      "divergenceScore": 40,
-      "title": "智利因有毒河流泄漏暂停英美资源集团铜矿运营",
-      "consensus": "智利当局对污染马波乔河的英美资源集团洛斯布龙塞斯铜矿采取了行政暂停运营的严厉处罚。",
-      "divergence": "环保视角强调跨国矿企对生态环境的破坏与问责，企业方则面临巨大的合规整改压力。",
-      "watchlist": "涉事铜矿复产时间表、环境修复进展及智利对矿业环境监管的后续收紧。",
-      "nextDate": "2027-01-05",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "突显生态灾难与政府对大型跨国矿企的果断规制。",
-          "claim": "智利在发生有毒河水泄漏事故后，下令暂停英美资源集团洛斯布龙塞斯铜矿的运营。",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-05",
-      "domain": "climate",
-      "date": "2026-12-19",
-      "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "全球加速布局小型模块化核反应堆（SMR），资金分摊成最大阻碍",
-      "consensus": "各国正转向更经济、建设周期更短的小型模块化核反应堆以推动能源转型，但各方在资金由谁承担上存在分歧。",
-      "divergence": "部分国家倾向于政府财政大力补贴，而产业界则呼吁建立市场化融资与私人资本分摊机制。",
-      "watchlist": "各主要经济体关于 SMR 补贴政策的立法和商业落地商业模式。",
-      "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "聚焦核能复兴背后的商业博弈与成本分摊僵局。",
-          "claim": "各国正竞相建设小型模块化核反应堆（SMR），但在资金由谁支付的问题上意见不一。",
-          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-06",
-      "domain": "macro",
-      "date": "2026-12-19",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "FAA吹哨人警告：航空管制中仓促引入AI工具致管制员混乱",
-      "consensus": "美国联邦航空管理局（FAA）内部吹哨人指出，盲目且仓促地推广被称为 SMART 系统的AI工具，令航空交通管制员感到困惑与受挫。",
-      "divergence": "科技与产业界倾向于强调AI在提升空管效率方面的长期潜能，而一线从业者则担忧其带来的即时安全风险与操作焦虑。",
-      "watchlist": "FAA是否会放缓AI系统（如SMART系统）的全面部署及国会听证情况。",
-      "nextDate": "2027-01-10",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "Sat, 19 Dec 2026",
-          "framing": "从劳动者权益与高风险领域AI落地的安全隐患切入。",
-          "claim": "FAA的一名空管员表示，AI工具 SMART 系统的“仓促整合”让他的同事们感到“困惑与沮丧”。",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-07",
-      "domain": "macro",
-      "date": "2026-12-18",
-      "divergenceLevel": "low",
-      "divergenceScore": 30,
-      "title": "Z世代驱动实体音乐复苏，美国CD销量出现强劲反弹",
-      "consensus": "受Z世代对流媒体服务信任度下降及对实体音乐收藏热情的推动，美国CD销量近期出现意外激增。",
-      "divergence": "主流媒体多从消费心理变迁、数字倦怠及青年亚文化角度解读，属于宏观消费趋势的微观印证。",
-      "watchlist": "实体音乐复苏趋势是否具备可持续性，以及对流媒体商业模式的长远冲击。",
-      "nextDate": "2027-02-01",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Fri, 18 Dec 2026",
-          "framing": "关注零售和音乐消费市场的结构性变化。",
-          "claim": "由于Z世代对流媒体服务的不信任，CD等实体音乐销量正在激增。",
-          "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
-        }
-      ]
-    },
-    {
-      "id": "veritas-2026-1220-08",
-      "domain": "trade",
-      "date": "2026-12-20",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "中东油气管道扩建加速，2027年起将显着减少对霍尔木兹海峡依赖",
-      "consensus": "经历区域地缘冲突冲击后，海湾国家正斥巨资扩展中东东西向石油管道，以降低对霍尔木兹海峡这一传统咽喉要道的绝对依赖。",
-      "divergence": "财经和地缘分析认为此举将重塑全球原油运输的安全版图，对传统航运和地缘博弈产生长期深远影响。",
-      "watchlist": "相关管道项目的完工时间表、运力释放情况及对国际油价地缘溢价的压制效果。",
-      "nextDate": "2027-03-31",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Sun, 20 Dec 2026",
-          "framing": "从大宗商品供应安全与地缘风险对冲角度分析。",
-          "claim": "海湾国家正进行重大投资扩展中东石油管道，以在2027年减少对霍尔木兹海峡的依赖。",
-          "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html"
         }
       ]
     }
