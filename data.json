@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-21 14:20",
+  "updatedAt": "2026-12-22 01:45",
   "timezone": "PT (美西时间)",
-  "edition": "晚间版 19:00",
+  "edition": "早间版 07:00",
   "mode": "rss-clustered",
-  "scannedArticles": 104,
+  "scannedArticles": 103,
   "stories": [
     {
-      "id": "auto-2026-12-21-1",
+      "id": "auto-2026-12-22-1",
       "domain": "tech",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "divergenceLevel": "high",
       "divergenceScore": 92,
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World、TechCrunch 等 5 家独立信源交叉报道。核心动态：China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -20,23 +20,15 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "claim": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
         },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack d",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
@@ -44,7 +36,7 @@
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
           "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
@@ -52,15 +44,15 @@
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+          "claim": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
         },
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
           "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
@@ -68,105 +60,13 @@
       ]
     },
     {
-      "id": "auto-2026-12-21-2",
-      "domain": "tech",
-      "date": "2026-12-21",
+      "id": "auto-2026-12-22-2",
+      "domain": "geopolitics",
+      "date": "2026-12-22",
       "divergenceLevel": "high",
       "divergenceScore": 92,
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that ",
-          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "The moves kicked off a holiday-shortened trading week after all the major averages rallied in the final three days of last week.",
-          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-21-3",
-      "domain": "geopolitics",
-      "date": "2026-12-21",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Famine threatens South Sudan as millions face worsening hunger",
-      "consensus": "该事件已获 Al Jazeera、The Guardian World、DW World、NPR World 等 4 家独立信源交叉报道。核心动态：A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s Get our breaking news email , free app or daily news podcast Millions of people in Victoria",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-21-4",
-      "domain": "geopolitics",
-      "date": "2026-12-21",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World 等 3 家独立信源交叉报道。核心动态：Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -174,7 +74,7 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
           "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
@@ -182,113 +82,7 @@
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt t",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-21-5",
-      "domain": "tech",
-      "date": "2026-12-21",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "consensus": "该事件已获 BBC World、Al Jazeera、DW World 等 3 家独立信源交叉报道。核心动态：Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
-          "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
-          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-21-6",
-      "domain": "tech",
-      "date": "2026-12-21",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "consensus": "该事件已获 BBC World、DW World、CNBC World 等 3 家独立信源交叉报道。核心动态：More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
-          "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-21",
-          "framing": "一手报道对照",
-          "claim": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-          "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-21-7",
-      "domain": "geopolitics",
-      "date": "2026-12-21",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "consensus": "该事件已获 The Guardian World、NPR World、TechCrunch 等 3 家独立信源交叉报道。核心动态：Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy ",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy ",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
@@ -296,25 +90,177 @@
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+          "claim": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
         },
         {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-21",
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming ",
-          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+          "claim": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+          "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-21-8",
+      "id": "auto-2026-12-22-3",
       "domain": "tech",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World 等 3 家独立信源交叉报道。核心动态：Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+          "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that ",
+          "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-22-4",
+      "domain": "tech",
+      "date": "2026-12-22",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World 等 3 家独立信源交叉报道。核心动态：San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "The death toll from flash floods in Ecuador has more than doubled to 19.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fue",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-22-5",
+      "domain": "tech",
+      "date": "2026-12-22",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "MERS cases confirmed in China: Here’s what you need to know",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、DW World 等 3 家独立信源交叉报道。核心动态：Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+          "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, th",
+          "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
+          "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-22-6",
+      "domain": "tech",
+      "date": "2026-12-22",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、NPR World 等 3 家独立信源交叉报道。核心动态：In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+          "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools ",
+          "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-22-7",
+      "domain": "tech",
+      "date": "2026-12-22",
       "divergenceLevel": "medium",
       "divergenceScore": 75,
       "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -326,7 +272,7 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
           "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
@@ -334,7 +280,7 @@
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
           "claim": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
           "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf"
@@ -342,13 +288,13 @@
       ]
     },
     {
-      "id": "auto-2026-12-21-9",
+      "id": "auto-2026-12-22-8",
       "domain": "geopolitics",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "divergenceLevel": "medium",
       "divergenceScore": 75,
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+      "title": "India bans foreigners from joining anti-government protests",
+      "consensus": "该事件已获 BBC World、NPR World 等 2 家独立信源交叉报道。核心动态：The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
       "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -356,29 +302,29 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+          "claim": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-21",
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and ",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+          "claim": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
         }
       ]
     },
     {
-      "id": "auto-2026-12-21-10",
+      "id": "auto-2026-12-22-9",
       "domain": "tech",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "divergenceLevel": "medium",
       "divergenceScore": 75,
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "consensus": "该事件已获 BBC World、DW World 等 2 家独立信源交叉报道。核心动态：Services across the bridge have been suspended as officials inspect the structure for damage.",
       "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
       "watchlist": "建议点击各信源卡片核对一手原文更新。",
       "nextDate": "下轮自动刷新",
@@ -386,18 +332,48 @@
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
-          "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+          "claim": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-21",
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-22",
           "framing": "一手报道对照",
-          "claim": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fue",
-          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+          "claim": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-22-10",
+      "domain": "geopolitics",
+      "date": "2026-12-22",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "consensus": "该事件已获 BBC World、CNBC World 等 2 家独立信源交叉报道。核心动态：The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-22",
+          "framing": "一手报道对照",
+          "claim": "SpaceX launched its giant Starship rocket, aiming to pull off an unprecedented feat by returning both stages of the spacecraft to their launch site.",
+          "url": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
         }
       ]
     }
