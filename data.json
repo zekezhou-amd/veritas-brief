@@ -1,215 +1,427 @@
 {
-  "updatedAt": "2026-12-23 01:27",
+  "updatedAt": "2026-12-23 12:23",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "ai-synthesized",
+  "mode": "rss-clustered",
   "scannedArticles": 102,
   "stories": [
     {
-      "id": "VERITAS-2026-1223-01",
-      "domain": "geopolitics",
+      "id": "auto-2026-12-23-1",
+      "domain": "tech",
       "date": "2026-12-23",
-      "divergenceLevel": "low",
-      "divergenceScore": 25,
-      "title": "特朗普与以色列总理爱森科特会晤：暂无对伊朗采取新军事行动的计划",
-      "consensus": "美国总统特朗普在与到访的以色列新任总理加迪·爱森科特会晤后明确表示，双方目前没有针对伊朗采取新军事行动的具体计划，并认为伊朗在军事和经济上均处于守势。",
-      "divergence": "部分媒体聚焦于内塔尼亚胡此前曾敦促对伊朗实施新打击的强硬立场，突显美以决策层在实际行动节奏上的微妙反差。",
-      "watchlist": "美以针对中东战略的后续协调机制、伊朗方面的军事与经济应对动态。",
-      "nextDate": "2027-01-15",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World 等 5 家独立信源交叉报道。核心动态：Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "官方表态纪实",
-          "claim": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically.",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-        },
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "外交会晤报道",
-          "claim": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "地缘经济跟踪",
-          "claim": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1223-02",
-      "domain": "geopolitics",
-      "date": "2026-12-23",
-      "divergenceLevel": "medium",
-      "divergenceScore": 45,
-      "title": "俄乌冲突圣诞停火前夕多地遭袭，各方评估长期停火可能性",
-      "consensus": "俄乌双方在圣诞节、新年及东正教圣诞节前夕酝酿三次短暂交火暂停，但在停火生效前俄罗斯的空袭已造成多名乌克兰平民伤亡。",
-      "divergence": "欧洲公共媒体侧重探讨短期节日休战演变为长期停火的政治与安全可行性，而国际公共媒体则聚焦于前线激烈的最后交火与基础设施破坏。",
-      "watchlist": "48小时临时停火协议的实际执行情况、战线桥梁等关键基础设施的损毁状况。",
-      "nextDate": "2027-01-05",
-      "sources": [
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, ",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
+        },
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-23T06:02",
-          "framing": "专家深度解析",
-          "claim": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting.",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
         },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "冲突战地直击",
-          "claim": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire. In the hours before the first of three 48-hour ceasefires was due to begin...",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1223-03",
-      "domain": "trade",
-      "date": "2026-12-23",
-      "divergenceLevel": "high",
-      "divergenceScore": 65,
-      "title": "美国国会推进 AI 芯片出口管制立法，中国发出反制警告，特朗普表态含糊",
-      "consensus": "美国国会正推动针对中国的先进 AI 芯片出口管制收紧法案，中国官方对此警告将采取坚决反制措施。",
-      "divergence": "财经与科技媒体关注特朗普对是否签署该法案持“我们拭目以待（we’ll see）”的摇摆态度，而政策分析人士指出这给全球供应链和AI企业带来了重大不确定性。",
-      "watchlist": "美国总统最终是否签署该法案、中国商务部具体反制措施的落地进度。",
-      "nextDate": "2027-01-20",
-      "sources": [
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "Tue, 22 Dec 2026",
-          "framing": "政策与地缘冲突分析",
-          "claim": "China warns of countermeasures if U.S. enacts Congress' AI export controls. Analysts say Chinese AI developers could face delays...",
-          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Tue, 22 Dec 2026",
-          "framing": "产业监管动态",
-          "claim": "Trump leaves open whether he’ll sign AI chip export control bill, saying 'we’ll see' when asked about bipartisan legislation tightening U.S. export controls.",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+          "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-2",
+      "domain": "geopolitics",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World 等 5 家独立信源交叉报道。核心动态：Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
+          "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools ",
+          "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
+          "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-3",
+      "domain": "tech",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、NPR World 等 4 家独立信源交叉报道。核心动态：The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+          "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climat",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-4",
+      "domain": "tech",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law Campaigners and Conservative politicians have urged the UK government to respond to reports tha",
+          "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
           "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1223-04",
-      "domain": "tech",
+      "id": "auto-2026-12-23-5",
+      "domain": "geopolitics",
       "date": "2026-12-23",
-      "divergenceLevel": "low",
-      "divergenceScore": 20,
-      "title": "英伟达 2026 年投资狂潮达 700 亿美元，被冠以“AI中央银行”称号",
-      "consensus": "英伟达在 2026 年展开了规模高达 700 亿美元的密集投资，通过资本绑定进一步加深了整个 AI 行业对其芯片生态的绝对依赖，在业内获得“AI中央银行”的绰号。",
-      "divergence": "无显著分歧，市场普遍认可其在 AI 算力供应链中的垄断性金融杠杆作用，但分析师对生态过度集中的潜在反垄断风险看法不一。",
-      "watchlist": "英伟达后续投资标的的合规性审查、AI 芯片市场的竞争格局演变。",
-      "nextDate": "2027-02-10",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "科技资本深度观察",
-          "claim": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker. The chip giant has been given the nickname the 'central bank of AI.'",
-          "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1223-05",
-      "domain": "macro",
-      "date": "2026-12-23",
-      "divergenceLevel": "low",
-      "divergenceScore": 15,
-      "title": "日本大型银行斥巨资押注印度信贷与经济增长红利",
-      "consensus": "面对西方银行业的谨慎收缩，日本大型商业银行正加速向印度市场投入数十亿美元，全面押注印度的信贷热潮与长期经济增长。",
-      "divergence": "无显著分歧，亚洲跨境资本流动及日资银行海外战略转型的一致共识。",
-      "watchlist": "日本银行业在印度的资产质量表现、印度信贷市场的宏观风险指标。",
-      "nextDate": "2027-03-31",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "全球宏观与跨境资本",
-          "claim": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1223-06",
-      "domain": "climate",
-      "date": "2026-12-23",
-      "divergenceLevel": "medium",
-      "divergenceScore": 40,
-      "title": "智利就铜矿河流污染事件对英格鲁美洲高管提起刑事指控",
-      "consensus": "智利当局正式对大型矿业巨头英格鲁美洲（Anglo American）的两名高管提起刑事指控，指控其对铜矿河流污染负有直接法律责任。",
-      "divergence": "企业方面辩称污染是由安第斯山脉异常降雪及随后的突发解冻引起的自然灾害，而司法机关与环保组织则坚持企业未尽到防范环境风险的责任。",
-      "watchlist": "智利法院对矿业巨头的司法审判进展、南美地区矿业环保标准的收紧态势。",
-      "nextDate": "2027-02-15",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "consensus": "该事件已获 The Guardian World、DW World、NPR World、TechCrunch 等 4 家独立信源交叉报道。核心动态：Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "环境与司法调查",
-          "claim": "Chile has filed criminal charges against two Anglo American executives over copper mine river spill. Anglo American has blamed snow build-up and sudden thaw.",
-          "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1223-07",
-      "domain": "geopolitics",
-      "date": "2026-12-23",
-      "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "朝鲜最高领导人金正恩呼吁在 2027 年进一步扩充核武力量",
-      "consensus": "在岁末党内会议上，朝鲜领导人金正恩总结了近期中远程导弹等军事威慑测试，并正式发出在 2027 年进一步扩大国家核武力量的指令。",
-      "divergence": "美韩情报分析机构与朝鲜官方通报在武器成熟度及对地区安全威胁的评估上存在立场与宣传差异。",
-      "watchlist": "朝鲜 2027 年初可能进行的进一步军事威慑动作、美日韩三边安全同盟的联合应对。",
-      "nextDate": "2027-01-10",
-      "sources": [
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless",
+          "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Pyongyang is dramatically ramping up its campaign to steal crypto, using state-sponsored and highly trained hackers to gain access to billions of dollars per year.",
+          "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-world-4025-rdf"
+        },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "Tue, 22 Dec 2026",
-          "framing": "国际安全动态监控",
-          "claim": "North Korean leader Kim calls for further expansion of nuclear forces in 2027 following an active year of North Korean military demonstrations.",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
           "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1223-08",
-      "domain": "macro",
+      "id": "auto-2026-12-23-6",
+      "domain": "tech",
       "date": "2026-12-23",
-      "divergenceLevel": "low",
-      "divergenceScore": 25,
-      "title": "富裕亚洲买家涌入瑞士阿尔卑斯山安德马特购置房产，寻求资产避险",
-      "consensus": "受益于瑞士政治经济的长期稳定、较低的借贷成本以及瑞士法郎的避险属性，安德马特等地的房地产正吸引大批富裕的亚洲买家进行数百万美元级别的投资。",
-      "divergence": "无显著分歧，聚焦于全球高净值人群在宏观经济波动下的跨境资产配置偏好。",
-      "watchlist": "瑞士针对外资购房的政策监管动向、欧洲主要避险资产的资金流向。",
-      "nextDate": "2027-03-01",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "consensus": "该事件已获 BBC World、DW World、NPR World 等 3 家独立信源交叉报道。核心动态：Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.",
+          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-7",
+      "domain": "geopolitics",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "consensus": "该事件已获 BBC World、CNBC World、TechCrunch 等 3 家独立信源交叉报道。核心动态：The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Tue, 22 Dec 2026",
-          "framing": "宏观财富与地产投资",
-          "claim": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-          "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html"
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+          "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-8",
+      "domain": "tech",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "consensus": "该事件已获 The Guardian World、NPR World、CNBC World 等 3 家独立信源交叉报道。核心动态：Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Investors are anticipating Trump's final decision on a chip export bill, as a report emerges of possible retaliation measures from China.",
+          "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-9",
+      "domain": "tech",
+      "date": "2026-12-23",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "consensus": "该事件已获 BBC World、TechCrunch 等 2 家独立信源交叉报道。核心动态：Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the fr",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-23-10",
+      "domain": "geopolitics",
+      "date": "2026-12-23",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "consensus": "该事件已获 BBC World、NPR World 等 2 家独立信源交叉报道。核心动态：In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-23",
+          "framing": "一手报道对照",
+          "claim": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
         }
       ]
     }
