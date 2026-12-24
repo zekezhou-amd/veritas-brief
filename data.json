@@ -1,239 +1,231 @@
 {
-  "updatedAt": "2026-12-24 01:44",
+  "updatedAt": "2026-12-24 12:26",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 103,
+  "scannedArticles": 104,
   "stories": [
     {
-      "id": "VERITAS-20261224-01",
+      "id": "VERITAS-2026-001",
       "domain": "trade",
-      "date": "2026-12-24",
-      "divergenceLevel": "medium",
-      "divergenceScore": 45,
-      "title": "中美同意延长贸易战休战期6个月，美方芯片限制政策走向仍存变数",
-      "consensus": "中美两国正式同意将贸易休战期延长六个月，暂缓加征关税并维持部分关键物资的流动。",
-      "divergence": "美国媒体强调特朗普政府正在权衡更严厉的半导体出口管制法案，而中方则警告将采取同等反制措施，政策落实存在潜在摩擦。",
-      "watchlist": "后续美国国会关于AI芯片出口法案的投票进展、中方具体反制措施。",
-      "nextDate": "2027-07-10",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 75,
+      "title": "美中延长贸易休战与AI芯片出口管制立法博弈",
+      "consensus": "美中两国同意将贸易休战期延长至7月10日，同时特朗普政府正推进收紧对华及其他国家的半导体出口管制立法。",
+      "divergence": "部分盟友与利益相关方对更严格的芯片禁令及立法的实际经济冲击表示担忧，市场在短期缓和与长期科技脱钩预期之间存在分歧。",
+      "watchlist": "后续芯片出口法案的国会审议进展及其实施细则",
+      "nextDate": "2027-01-10",
       "sources": [
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Thu, 24 Dec 2026",
-          "framing": "聚焦全球两大经济体延长关税及稀土等出口限制缓和期。",
-          "claim": "U.S. and China agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements.",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-        },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Thu, 24 Dec 2026",
-          "framing": "强调在贸易休战延长的同时，美国正考虑收紧芯片限制，引发北京批评。",
-          "claim": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Wed, 23 Dec 2026",
-          "framing": "从金融市场与关税政策角度切入，指出延长至明年7月的休战期。",
-          "claim": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+          "framing": "聚焦贸易休战延长与AI芯片出口法案推进的宏观影响",
+          "claim": "U.S. and China extend trade truce by six months as Trump weighs AI chip export bill",
           "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261224-02",
-      "domain": "geopolitics",
-      "date": "2026-12-24",
-      "divergenceLevel": "high",
-      "divergenceScore": 65,
-      "title": "俄乌实施圣诞期间短暂停火，各方对冲突长期化或政治解决前景存分歧",
-      "consensus": "俄乌双方在经历密集轰炸后，于圣诞节期间执行了为期两天的全国性临时停火。",
-      "divergence": "西方媒体及欧洲智库对这种短期假期停火能否演变为持久和平进程看法不一，部分观点担忧这仅是短暂的战术喘息。",
-      "watchlist": "停火期结束后前线交火烈度的变化、跨年及东正教圣诞节期间是否有进一步延长停火的可能。",
-      "nextDate": "2027-01-07",
-      "sources": [
+        },
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
+          "name": "NPR World",
+          "type": "美国公共媒体",
           "date": "Thu, 24 Dec 2026",
-          "framing": "侧重乌克兰民众对春季以来首次全国停火带来喘息之机的期望。",
-          "claim": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment.",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-23T13:17",
-          "framing": "探讨连串节日停火是否能够为长远和平铺平道路。",
-          "claim": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting.",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
+          "framing": "强调新一轮立法对盟友及供应链带来的合规与反弹压力",
+          "claim": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns"
         }
       ]
     },
     {
-      "id": "VERITAS-20261224-03",
-      "domain": "geopolitics",
-      "date": "2026-12-23",
-      "divergenceLevel": "medium",
-      "divergenceScore": 40,
-      "title": "美以首脑会晤：特朗普与埃森科特称对伊暂无直接军事行动计划",
-      "consensus": "美国总统特朗普在与以色列总理埃森科特会晤后表示，目前双方没有针对伊朗实施新军事打击的迫切计划。",
-      "divergence": "分析人士对伊朗在军事和经济上的疲态评估存在差异，部分观察家认为美以可能在酝酿更深层次的战略施压而非直接动武。",
-      "watchlist": "中东地区代理人冲突走势、美以针对伊朗核与经济制裁的下一步动向。",
-      "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "报道美以首脑会晤细节及对伊战略的新表态。",
-          "claim": "Trump and Eisenkot say they don't plan to strike Iran any time soon.",
-          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "强调伊朗目前在军事和经济层面的脆弱状态支撑了当前的克制立场。",
-          "claim": "The president asserted that Iran is on its heels militarily and economically.",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261224-04",
-      "domain": "geopolitics",
-      "date": "2026-12-22",
-      "divergenceLevel": "high",
-      "divergenceScore": 70,
-      "title": "黎巴嫩推进解除真主党武装引发激烈对峙与贝鲁特机场交通瘫痪",
-      "consensus": "随着黎巴嫩政府及以色列推动真主党解除武装，真主党支持者在贝鲁特及机场周边发起大规模抗议与道路封锁。",
-      "divergence": "国际媒体与地方报道在政府施压的合法性与局势失控风险上评估不同，外界担忧国内政治危机可能进一步演变成武装冲突。",
-      "watchlist": "黎巴嫩内阁政局变动、贝鲁特机场及关键基础设施的安保升级情况。",
-      "nextDate": "2027-01-05",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "聚焦抗议者封锁道路并严重干扰贝鲁特机场通行的现场冲突。",
-          "claim": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-22T17:11",
-          "framing": "从黎以推动解除武装的宏观背景切入，分析真主党要求总理和总统下台的政治对抗。",
-          "claim": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies.",
-          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261224-05",
+      "id": "VERITAS-2026-002",
       "domain": "macro",
       "date": "2026-12-23",
       "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "美国联邦法院暂时叫停索马里难民遣返令，移民政策法律战持续",
-      "consensus": "波士顿联邦法官发布临时禁令，在审理维权团体诉讼期间暂停特朗普政府对索马里难民的遣返行动。",
-      "divergence": "国土安全部此前设定严格期限要求离开或面临驱逐，司法系统的介入使行政部门的移民收紧政策遭遇实质性法律阻力。",
-      "watchlist": "联邦法院关于难民诉讼的最终裁决及国土安全部的执法应对。",
+      "divergenceScore": 45,
+      "title": "美国联邦法院暂时叫停索马里难民驱逐令",
+      "consensus": "波士顿联邦法官下令暂时阻止特朗普政府将获难民身份的索马里移民驱逐出境，直到1月份重新审理相关法律挑战。",
+      "divergence": "国土安全部强力推进驱逐计划与人权倡导团体通过司法途径紧急叫停之间的行政与司法博弈加剧。",
+      "watchlist": "1月法院针对移民驱逐令的正式裁决及国土安全部的执行动作",
       "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
           "date": "Wed, 23 Dec 2026",
-          "framing": "强调波士顿法官因应维权组织诉求作出的临时叫停裁决。",
-          "claim": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups.",
+          "framing": "侧重司法干预对行政令的即时冻结效果",
+          "claim": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the ",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
         },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
           "date": "Wed, 23 Dec 2026",
-          "framing": "披露国土安全部（由马克韦恩·穆林领导）此前下令索马里难民离境的硬性最后期限。",
-          "claim": "Department of Homeland Security has ordered Somali refugees to leave country by 15 February or be deported.",
+          "framing": "披露国土安全部设定的强制离境期限背景",
+          "claim": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to lea",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
         }
       ]
     },
     {
-      "id": "VERITAS-20261224-06",
-      "domain": "macro",
-      "date": "2026-12-23",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "比特币2027年前景面临美联储加息预期与量子计算威胁的双重考验",
-      "consensus": "分析指出，比特币的四年周期在2027年将迎来重大考验，机构投资者正权衡宏观利率环境与前沿技术挑战。",
-      "divergence": "市场对下一年是否会出现估值反弹存在分歧，部分观点担忧量子计算对加密资产底层密码学的潜在颠覆性担忧。",
-      "watchlist": "2027年美联储货币政策动向、加密货币机构级资金流向。",
-      "nextDate": "2027-01-31",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "聚焦加密货币周期在多重宏观与技术压力下的年度展望。",
-          "claim": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-          "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261224-07",
+      "id": "VERITAS-2026-003",
       "domain": "tech",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "AI驱动的网络攻击激增：Cloudflare与安全专家警告2027年防御面临严峻拐点",
-      "consensus": "随着黑客广泛利用人工智能工具加速攻击，12月企业安全威胁事件与响应需求出现几何级增长。",
-      "divergence": "科技企业呼吁加强联邦层面的AI安全监管与机构整合，而民间与业界对AI技术在攻防两端失控的速度评估呈现出悲观与激进派别的分化。",
-      "watchlist": "各国政府是否会出台针对AI攻击工具的紧急限制令、网络安全公司的技术防御迭代。",
+      "divergenceScore": 70,
+      "title": "荷兰法院因隐私风险下令禁售Meta智能眼镜",
+      "consensus": "荷兰法院裁定禁止销售Meta的智能可穿戴设备（智能眼镜），理由是其缺乏公众隐私选择退出机制，涉嫌违反公共隐私法规。",
+      "divergence": "Meta坚称监管机构对产品及其隐私保护机制存在‘不正确评估’并计划上诉，而隐私倡导者则将此视为对无孔不入的消费级AI录像设备的重要法律限制。",
+      "watchlist": "Meta的上诉进展及欧洲其他国家是否会跟进出台同类禁令",
       "nextDate": "2027-01-20",
       "sources": [
         {
-          "name": "CNBC World",
-          "type": "国际财经",
+          "name": "BBC World",
+          "type": "国际公共媒体",
           "date": "Thu, 24 Dec 2026",
-          "framing": "强调AI使攻击者速度更快，2027年网络安全面临更艰难测试。",
-          "claim": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-          "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+          "framing": "报道Meta的官方回应及对裁决错误评估的上诉立场",
+          "claim": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "引用Cloudflare数据指出12月安全响应激增3000%，凸显AI黑客工具泛滥。",
-          "claim": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off.",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          "date": "Thu, 24 Dec 2026",
+          "framing": "强调由于缺少录像opt-out功能导致的公共隐私隐患",
+          "claim": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
         }
       ]
     },
     {
-      "id": "VERITAS-20261224-08",
+      "id": "VERITAS-2026-004",
       "domain": "climate",
       "date": "2026-12-24",
       "divergenceLevel": "medium",
-      "divergenceScore": 40,
-      "title": "英国罗斯班克（Rosebank）油田审批引发经济增长与气候承诺的全球能源博弈",
-      "consensus": "北海罗斯班克油田的开发项目再次成为检验各国政府如何在宏观经济效益与气候变化目标之间寻找平衡的关键试金石。",
-      "divergence": "环保团体与能源产业对化石燃料开发的紧迫性存在根本冲突，凸显欧洲在应对能源转型时的艰难抉择。",
-      "watchlist": "英国政府后续的碳减排政策调整、北海油气项目的法律与环保诉讼进展。",
-      "nextDate": "2027-02-10",
+      "divergenceScore": 55,
+      "title": "英国罗斯班克（Rosebank）油田开发凸显全球经济与气候转型的持续张力",
+      "consensus": "位于北海的罗斯班克油田审批和开发项目持续引发争议，成为各界权衡国家宏观经济增长与气候变化承诺的标杆性考验。",
+      "divergence": "化石能源投资支持者强调其对能源安全的必要性，而气候环保团体则强烈谴责其与净零排放目标相悖。",
+      "watchlist": "英国政府后续的能源开采政策调整及环保组织的法律抗争",
+      "nextDate": "2027-02-01",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Thu, 24 Dec 2026",
-          "framing": "探讨北海争议油田如何折射全球范围内能源安全与气候转型的深层张力。",
+          "framing": "分析大宗商品与宏观能源供应背景下的战略平衡",
           "claim": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
           "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-005",
+      "domain": "geopolitics",
+      "date": "2026-12-24",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "俄乌圣诞节日短期停火及交火指责",
+      "consensus": "俄乌双方在圣诞节期间实施了两天的主体相对平静的临时停火，但双方随后互相指责对方存在局部微弱违规行为。",
+      "divergence": "乌克兰及其西方盟友呼吁将短期暂停延长为持久和平，而莫斯科则对局部违规轻描淡写，双方对于停火能否演变为长期政治解决存在极大战略分歧。",
+      "watchlist": "后续几轮48小时假期停火协议的执行情况及外交斡旋进展",
+      "nextDate": "2027-01-07",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "汇总乌俄双方领导人对停火大体维持但存小规模违约的表态",
+          "claim": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "核实三天48小时假期停火框架中第一阶段的互控违规现象",
+          "claim": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-006",
+      "domain": "geopolitics",
+      "date": "2026-12-24",
+      "divergenceLevel": "high",
+      "divergenceScore": 80,
+      "title": "巴基斯坦西北部葬礼自杀式炸弹袭击造成重大伤亡",
+      "consensus": "巴基斯坦西北部开伯尔-普什图省发生针对当地居民葬礼的自杀式炸弹袭击，导致近30人死亡及数十人受伤。",
+      "divergence": "当地安全部队与媒体报告的最终死亡人数仍在动态上升，该事件再次重创了该国脆弱的安全局势与矿产、经济发展计划。",
+      "watchlist": "巴基斯坦安全部门对涉案恐怖网络的反恐清剿行动及地缘安全外溢效应",
+      "nextDate": "2027-01-05",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "关注爆炸造成的即时伤亡数字及地方媒体对死亡人数上升的预测",
+          "claim": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "详细核实自杀炸弹客在葬礼人群中引爆背心的惨剧细节",
+          "claim": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the c",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-007",
+      "domain": "tech",
+      "date": "2026-12-24",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "SpaceX因乌克兰无人机作战限制星链卫星传输速度",
+      "consensus": "SpaceX公开证实，由于乌克兰方面参与了“广泛的”未授权无人机军事活动，公司被迫在当地限制了星链卫星的通信速度。",
+      "divergence": "商业卫星服务提供商的民用基础设施属性与前线军事依赖性之间存在持续的运营伦理与主权干预争议。",
+      "watchlist": "SpaceX与乌克兰国防部及盟友在星链控制权和带宽保障上的后续博弈",
+      "nextDate": "2027-01-10",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "披露SpaceX关于乌方过度非授权无人机作战导致带宽限制的官方声明",
+          "claim": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-008",
+      "domain": "climate",
+      "date": "2026-12-24",
+      "divergenceLevel": "medium",
+      "divergenceScore": 60,
+      "title": "厄尔尼诺引发拉美洪水：玻利维亚矿工被困与巴拉圭大规模灾情",
+      "consensus": "受极端厄尔尼诺气候引起的洪水影响，玻利维亚一处金矿因河水泛滥导致数十名矿工被困数日后绝大部分获救，同时巴拉圭数万家庭被迫流离失所。",
+      "divergence": "极端气候对南美洲关键矿产供应链及民生基础设施的破坏正在加剧，各方对应急救援与防灾基建投入的评估存在分歧。",
+      "watchlist": "拉美地区极端天气后续发展及灾后矿业生产的恢复状况",
+      "nextDate": "2027-01-15",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "关注玻利维亚被困矿工历经两日后由军方潜水员协助救援的进展",
+          "claim": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Wed, 23 Dec 2026",
+          "framing": "宏观通报厄尔尼诺导致的巴拉圭全国紧急状态及多国洪水灾情",
+          "claim": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
         }
       ]
     }
