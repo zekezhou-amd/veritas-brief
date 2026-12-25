@@ -1,411 +1,215 @@
 {
-  "updatedAt": "2026-12-25 01:47",
+  "updatedAt": "2026-12-25 12:22",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "rss-clustered",
-  "scannedArticles": 103,
+  "mode": "ai-synthesized",
+  "scannedArticles": 107,
   "stories": [
     {
-      "id": "auto-2026-12-25-1",
-      "domain": "geopolitics",
+      "id": "VERITAS-2026-1225-01",
+      "domain": "trade",
       "date": "2026-12-25",
       "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World 等 5 家独立信源交叉报道。核心动态：Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 85,
+      "title": "美方推进限制中国获取高级计算芯片立法，引发贸易战担忧与中国官方警告",
+      "consensus": "美国总统特朗普确认将签署限制中国获取先进计算芯片的法案，该法案对中美技术供应链构成重大冲击，并已直接导致中国股市及市场情绪走低。",
+      "divergence": "美方强调国家安全与总统行政裁量权的平衡，而中国官方警告此举将引发全球经济混乱及大规模贸易战，市场层面则对政策落地后的供应链断裂反应剧烈。",
+      "watchlist": "后续美国行政当局的具体执行细则、中方反制措施及全球半导体供应链的实际价格与出货量波动。",
+      "nextDate": "2027-01-15",
       "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summe",
-          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
-          "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
-        },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
+          "date": "Fri, 25 Dec 2026",
+          "framing": "聚焦美国总统对内政策宣示及其对芯片限制法案的态度。",
+          "claim": "特朗普表示将签署限制中国获取先进 computing chips 的法案，并将保留总统行政裁量权。",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        },
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "强调宏观地缘经济风险与贸易冲突升级。",
+          "claim": "中国警告美国芯片法案将导致全球经济混乱，特朗普也承认该立法可能引发大规模贸易战。",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Chinese blue chips fell on Friday, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite.",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "从金融市场与投资者情绪角度评估冲击。",
+          "claim": "中国股市因收紧的美国芯片限制而创下两个月来最差单周表现。",
           "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-25-2",
-      "domain": "trade",
-      "date": "2026-12-25",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "US and China agree to extend trade truce by six months",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、NPR World、CNBC World 等 5 家独立信源交叉报道。核心动态：The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "id": "VERITAS-2026-1225-02",
+      "domain": "macro",
+      "date": "2026-12-24",
+      "divergenceLevel": "medium",
+      "divergenceScore": 60,
+      "title": "阿联酋王室成员剥离特朗普家族加密银行项目股权，引发国会调查筹备",
+      "consensus": "阿联酋高层投资人正计划或已放弃特朗普家族 World Liberty Financial 加密银行项目中的 49% 股权。",
+      "divergence": "媒体与民主党阵营将其解读为规避政治利益冲突及应对国会调查的防御性举措，而相关方淡化了其对整体商业合作的长期影响。",
+      "watchlist": "美国国会后续对加密银行投资及相关美国外交/经贸政策利益输送的听证会进展。",
+      "nextDate": "2027-01-10",
       "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali im",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-        },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+          "date": "Fri, 25 Dec 2026",
+          "framing": "突出政治监管压力对跨境金融商业合作的直接干预。",
+          "claim": "阿联酋 ‘Spy Sheikh’ 将放弃特朗普家族拟议加密银行 49% 的股份，正值民主党准备调查相关投资与政策决策之际。",
+          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-25-3",
+      "id": "VERITAS-2026-1225-03",
       "domain": "tech",
       "date": "2026-12-25",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "网络安全专家警告：人工智能正加速黑客网络攻击并在 2027 年面临更大挑战",
+      "consensus": "人工智能技术的普及正在被黑客利用以加速网络攻击，企业和网络安全防线正承受前所未有的压力。",
+      "divergence": "科技产业界认为 AI 防御工具同样在升级，但安全专家警告攻击自动化和凭证窃取等传统玩法的结合将在 2027 年带来更大的系统性破坏。",
+      "watchlist": "2027 年第一季度全球关键基础设施面对 AI 驱动型网络攻击的防御表现。",
+      "nextDate": "2027-01-20",
+      "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "聚焦宏观网络安全风险对数字经济和企业合规的威胁。",
+          "claim": "人工智能正在改变网络攻击格局，黑客利用熟悉的技术加速突破，2027 年面临更严峻考验。",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1225-04",
+      "domain": "climate",
+      "date": "2026-12-23",
+      "divergenceLevel": "low",
+      "divergenceScore": 30,
+      "title": "极端天气与厄尔尼诺现象引发南美多国灾害：玻利维亚矿工被困与巴拉圭宣布进入灾难状态",
+      "consensus": "受极端厄尔尼诺气候引发的洪水影响，玻利维亚金矿发生矿工被困事件，巴拉圭大量家庭流离失所并宣布国家进入灾难状态。",
+      "divergence": "各信源均侧重于救援进展与人道主义危机，国际主流媒体对气候适应资金及南美基础设施脆弱性的讨论较为一致。",
+      "watchlist": "被困人员搜救收尾情况及南美洲应对极端气候灾害的国际援助落实进度。",
+      "nextDate": "2027-01-05",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Wed, 23 Dec 2026",
+          "framing": "强调气候异常对南美洲基层生命安全和国家治理的冲击。",
+          "claim": "厄尔尼诺洪水导致玻利维亚矿工被困、巴拉圭宣布灾难状态并有数万家庭流离失所。",
+          "url": "https://www.theguardian.com/world/2026/dec/23/floods-trap-bolivian-miners-and-paraguay-declares-disaster-as-el-nino-bites"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1225-05",
+      "domain": "geopolitics",
+      "date": "2026-12-24",
       "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "consensus": "该事件已获 BBC World、Al Jazeera、DW World、NPR World 等 4 家独立信源交叉报道。核心动态：The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 90,
+      "title": "俄乌圣诞短期停火协议部分生效但互指违约，前线局势依然高度紧张",
+      "consensus": "俄乌双方在圣诞节期间进行了短暂的停火安排，但双方均指责对方存在违约行为并发生零星交火与人员伤亡。",
+      "divergence": "俄罗斯方面倾向于展示人道主义停火姿态，乌克兰及其前线部队则保持高度战斗戒备并对未来几轮节日停火（如新年和东正教圣诞节）持深度怀疑态度。",
+      "watchlist": "后续跨年及东正教圣诞节期间的停火协议能否真正延长或彻底破裂。",
+      "nextDate": "2027-01-02",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "通过前线记者视角报道乌军的戒备与对停火脆弱性的评估。",
+          "claim": "俄乌圣诞停火维持但克里姆林宫抗拒延长呼吁，双方互相指责违约。",
           "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Pope Leo XIV delivered a message of hope and peace during Christmas Eve Mass",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+          "date": "Thu, 24 Dec 2026",
+          "framing": "梳理外交时间表与人员伤亡情况。",
+          "claim": "俄罗斯袭击造成 2 人死亡，莫斯科与基辅互指破坏圣诞停火，后续仍计划新年和东正教圣诞停火。",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
         }
       ]
     },
     {
-      "id": "auto-2026-12-25-4",
-      "domain": "tech",
-      "date": "2026-12-25",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "consensus": "该事件已获 BBC World、Al Jazeera、DW World、NPR World 等 4 家独立信源交叉报道。核心动态：Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
-          "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
-          "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-25-5",
-      "domain": "tech",
-      "date": "2026-12-25",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World 等 4 家独立信源交叉报道。核心动态：Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-          "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-          "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trap",
-          "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
-          "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-25-6",
+      "id": "VERITAS-2026-1225-06",
       "domain": "geopolitics",
       "date": "2026-12-25",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World 等 3 家独立信源交叉报道。核心动态：Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "巴基斯坦关闭半岛电视台伊斯兰堡分社引发媒体自由争议",
+      "consensus": "巴基斯坦安全官员采取行动关闭了半岛电视台位于伊斯兰堡的分社，引发半岛电视台的强烈谴责。",
+      "divergence": "巴基斯坦当局可能基于对国际媒体管控收紧的本土安全考量，而半岛电视台及全球新闻界则指责其打压新闻自由。",
+      "watchlist": "巴基斯坦政府后续对国际媒体机构的行政准入政策及外交交涉结果。",
+      "nextDate": "2027-01-10",
       "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, ",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "谴责巴基斯坦当局粗暴干涉新闻自由。",
+          "claim": "巴基斯坦关闭伊斯兰堡分社，半岛电视台对此表示强力谴责。",
+          "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "auto-2026-12-25-7",
-      "domain": "tech",
+      "id": "VERITAS-2026-1225-07",
+      "domain": "geopolitics",
       "date": "2026-12-25",
       "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 65,
+      "title": "孟加拉国前首相谢赫·哈西娜宣称将回国引发国内动荡与暴力升级担忧",
+      "consensus": "被判处死刑并被罢免的孟加拉国前领导人谢赫·哈西娜坚称将随时回国，导致国内爆发抗议与政治对立。",
+      "divergence": "支持者与反对派在哈西娜政治大本营及主要城市频繁冲突，国际社会担忧其回国声明将彻底点燃孟加拉国的内乱。",
+      "watchlist": "哈西拉本人的回国动向以及孟加拉国安全部队对可能发生的暴力事件的管控措施。",
+      "nextDate": "2027-01-08",
       "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-25T13:34",
+          "framing": "实地考察孟加拉国地方抗议与政局动荡。",
+          "claim": "前首相哈西娜可能回国的前景在全国特别是戈帕尔甘吉引发抗议和动乱。",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+        },
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "强调司法判决与流亡政治人物回归的冲突性。",
+          "claim": "尽管被判处反人类罪及死刑，谢赫·哈西娜坚称将随时返回孟加拉国，民众担忧暴力升级。",
           "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools ",
-          "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
         }
       ]
     },
     {
-      "id": "auto-2026-12-25-8",
-      "domain": "tech",
+      "id": "VERITAS-2026-1225-08",
+      "domain": "trade",
       "date": "2026-12-25",
       "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "consensus": "该事件已获 BBC World、TechCrunch 等 2 家独立信源交叉报道。核心动态：Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 55,
+      "title": "美国对伊朗海上封锁持续背景下，伊朗非官方石油出口路线多元化发展",
+      "consensus": "尽管美国实施严厉的海上封锁，伊朗依然通过非官方路线和出口多元化持续向国际市场输出原油。",
+      "divergence": "美国官方宣称封锁已有效遏制伊朗原油出口，而中东视角及市场追踪显示伊朗通过绕道和暗网航运维持了可观的出口规模。",
+      "watchlist": "美国海军在中东海域对伊朗油轮拦截力度的加大或政策调整。",
+      "nextDate": "2027-01-15",
       "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-25-9",
-      "domain": "tech",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Australian mainland set for first white Christmas in 20 years",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australia",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-25-10",
-      "domain": "geopolitics",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-25",
-          "framing": "一手报道对照",
-          "claim": "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally ",
-          "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama"
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "探讨伊朗如何在地缘制裁下利用非常规手段维持经济造血能力。",
+          "claim": "美国坚称海军封锁停止了伊朗原油出口，但德黑兰通过探索非官方路线和出口多元化维持原油出口。",
+          "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
         }
       ]
     }
