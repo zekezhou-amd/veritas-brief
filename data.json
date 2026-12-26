@@ -1,215 +1,214 @@
 {
-  "updatedAt": "2026-12-25 12:22",
+  "updatedAt": "2026-12-26 01:19",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 107,
+  "scannedArticles": 105,
   "stories": [
     {
-      "id": "VERITAS-2026-1225-01",
+      "id": "VERITAS-2026-001",
       "domain": "trade",
       "date": "2026-12-25",
       "divergenceLevel": "high",
       "divergenceScore": 85,
-      "title": "美方推进限制中国获取高级计算芯片立法，引发贸易战担忧与中国官方警告",
-      "consensus": "美国总统特朗普确认将签署限制中国获取先进计算芯片的法案，该法案对中美技术供应链构成重大冲击，并已直接导致中国股市及市场情绪走低。",
-      "divergence": "美方强调国家安全与总统行政裁量权的平衡，而中国官方警告此举将引发全球经济混乱及大规模贸易战，市场层面则对政策落地后的供应链断裂反应剧烈。",
-      "watchlist": "后续美国行政当局的具体执行细则、中方反制措施及全球半导体供应链的实际价格与出货量波动。",
+      "title": "中国警告美国芯片法案将引发全球经济混乱，特朗普确认将签署立法",
+      "consensus": "中美关于先进计算芯片出口限制及贸易政策的摩擦进一步加剧，对全球半导体供应链与贸易稳定造成直接冲击。",
+      "divergence": "美方强调国家安全与技术封锁的必要性，并暗示将利用总统自由裁量权平衡政策执行；中方则直指该法案将导致全球经济混乱与大规模贸易战。",
+      "watchlist": "美国芯片法案的具体落地细则、总统自由裁量权的实际行使尺度及中方的具体反制措施。",
       "nextDate": "2027-01-15",
       "sources": [
         {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "聚焦美国总统对内政策宣示及其对芯片限制法案的态度。",
-          "claim": "特朗普表示将签署限制中国获取先进 computing chips 的法案，并将保留总统行政裁量权。",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-        },
-        {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "强调宏观地缘经济风险与贸易冲突升级。",
-          "claim": "中国警告美国芯片法案将导致全球经济混乱，特朗普也承认该立法可能引发大规模贸易战。",
+          "date": "2026-12-25",
+          "framing": "强调宏观经济与全球贸易体系面临的系统性风险。",
+          "claim": "中国警告美国芯片法案引发全球经济混乱，特朗普承认该立法可能导致大规模贸易战。",
           "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "从金融市场与投资者情绪角度评估冲击。",
-          "claim": "中国股市因收紧的美国芯片限制而创下两个月来最差单周表现。",
-          "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-25",
+          "framing": "侧重美国行政当局的立法动作与政策工具留白。",
+          "claim": "特朗普表示将签署限制中国获取先进美国计算芯片的法案，同时将利用总统自由裁量权。",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1225-02",
+      "id": "VERITAS-2026-002",
       "domain": "macro",
       "date": "2026-12-24",
       "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "阿联酋王室成员剥离特朗普家族加密银行项目股权，引发国会调查筹备",
-      "consensus": "阿联酋高层投资人正计划或已放弃特朗普家族 World Liberty Financial 加密银行项目中的 49% 股权。",
-      "divergence": "媒体与民主党阵营将其解读为规避政治利益冲突及应对国会调查的防御性举措，而相关方淡化了其对整体商业合作的长期影响。",
-      "watchlist": "美国国会后续对加密银行投资及相关美国外交/经贸政策利益输送的听证会进展。",
+      "divergenceScore": 65,
+      "title": "阿联酋“间谍谢赫”据传放弃特朗普家族加密银行 49% 股份",
+      "consensus": "政治敏感资本与美政要加密金融项目的合作正面临民主党国会调查的巨大压力。",
+      "divergence": "涉事各方试图通过股权剥离降低政治合规风险，而民主党则准备彻查相关投资与后续美国政策决定的利益输送问题。",
+      "watchlist": "美国国会针对 World Liberty Financial 及阿联酋投资关联的听证会与调查进展。",
       "nextDate": "2027-01-10",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "突出政治监管压力对跨境金融商业合作的直接干预。",
-          "claim": "阿联酋 ‘Spy Sheikh’ 将放弃特朗普家族拟议加密银行 49% 的股份，正值民主党准备调查相关投资与政策决策之际。",
+          "date": "2026-12-24",
+          "framing": "聚焦政治游说、监管审查与加密货币项目的利益交织。",
+          "claim": "阿联酋投资人正放弃特朗普家族加密银行 49% 股份，以应对民主党即将展开的国会调查。",
           "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1225-03",
+      "id": "VERITAS-2026-003",
+      "domain": "climate",
+      "date": "2026-12-25",
+      "divergenceLevel": "medium",
+      "divergenceScore": 60,
+      "title": "铜价低迷难掩长期供应缺口：2050年前需 3320 亿美元矿业投资",
+      "consensus": "尽管近期铜价触及一年低位，但全球能源转型带动的长期需求将导致严重的供给缺口。",
+      "divergence": "短期市场价格走势反映了宏观经济周期的疲软，而长期产业预测则警告资本开支严重不足将引发未来的资源危机。",
+      "watchlist": "全球主要矿业公司的资本开支计划及新能源汽车、电网改造的铜消耗数据。",
+      "nextDate": "2027-02-01",
+      "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-25",
+          "framing": "从大宗商品供需与绿色能源转型的底层逻辑切入。",
+          "claim": "铜价虽在近期走低，但为弥补2050年供应缺口仍需高达 3320 亿美元的新矿山投资。",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-004",
       "domain": "tech",
       "date": "2026-12-25",
       "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "网络安全专家警告：人工智能正加速黑客网络攻击并在 2027 年面临更大挑战",
-      "consensus": "人工智能技术的普及正在被黑客利用以加速网络攻击，企业和网络安全防线正承受前所未有的压力。",
-      "divergence": "科技产业界认为 AI 防御工具同样在升级，但安全专家警告攻击自动化和凭证窃取等传统玩法的结合将在 2027 年带来更大的系统性破坏。",
-      "watchlist": "2027 年第一季度全球关键基础设施面对 AI 驱动型网络攻击的防御表现。",
+      "divergenceScore": 70,
+      "title": "2026年AI加速网络攻击，传统漏洞利用手法依然奏效",
+      "consensus": "人工智能正在重塑网络安全威胁图景，攻击效率显著提升，但黑客的核心渗透手段仍依赖熟悉的社会工程学与凭证窃取。",
+      "divergence": "技术观察家强调AI带来的新型自动化威胁，而安全实务界指出防御基石依然是修补传统薄弱环节。",
+      "watchlist": "企业级安全防护厂商在应对AI驱动型钓鱼及凭证攻击时的技术迭代。",
       "nextDate": "2027-01-20",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "聚焦宏观网络安全风险对数字经济和企业合规的威胁。",
-          "claim": "人工智能正在改变网络攻击格局，黑客利用熟悉的技术加速突破，2027 年面临更严峻考验。",
+          "date": "2026-12-25",
+          "framing": "聚焦企业网络安全风险及前沿技术带来的攻防不对称。",
+          "claim": "AI正在加速网络攻击，但黑客依然大量使用窃取凭证和钓鱼等熟悉的突破战术。",
           "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1225-04",
-      "domain": "climate",
-      "date": "2026-12-23",
-      "divergenceLevel": "low",
-      "divergenceScore": 30,
-      "title": "极端天气与厄尔尼诺现象引发南美多国灾害：玻利维亚矿工被困与巴拉圭宣布进入灾难状态",
-      "consensus": "受极端厄尔尼诺气候引发的洪水影响，玻利维亚金矿发生矿工被困事件，巴拉圭大量家庭流离失所并宣布国家进入灾难状态。",
-      "divergence": "各信源均侧重于救援进展与人道主义危机，国际主流媒体对气候适应资金及南美基础设施脆弱性的讨论较为一致。",
-      "watchlist": "被困人员搜救收尾情况及南美洲应对极端气候灾害的国际援助落实进度。",
-      "nextDate": "2027-01-05",
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "Wed, 23 Dec 2026",
-          "framing": "强调气候异常对南美洲基层生命安全和国家治理的冲击。",
-          "claim": "厄尔尼诺洪水导致玻利维亚矿工被困、巴拉圭宣布灾难状态并有数万家庭流离失所。",
-          "url": "https://www.theguardian.com/world/2026/dec/23/floods-trap-bolivian-miners-and-paraguay-declares-disaster-as-el-nino-bites"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1225-05",
+      "id": "VERITAS-2026-005",
       "domain": "geopolitics",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "divergenceLevel": "high",
       "divergenceScore": 90,
-      "title": "俄乌圣诞短期停火协议部分生效但互指违约，前线局势依然高度紧张",
-      "consensus": "俄乌双方在圣诞节期间进行了短暂的停火安排，但双方均指责对方存在违约行为并发生零星交火与人员伤亡。",
-      "divergence": "俄罗斯方面倾向于展示人道主义停火姿态，乌克兰及其前线部队则保持高度战斗戒备并对未来几轮节日停火（如新年和东正教圣诞节）持深度怀疑态度。",
-      "watchlist": "后续跨年及东正教圣诞节期间的停火协议能否真正延长或彻底破裂。",
-      "nextDate": "2027-01-02",
+      "title": "圣诞休战结束后俄罗斯导弹空袭基辅，造成重大基础设施破坏",
+      "consensus": "俄乌双方短暂的圣诞停火协议失效后，冲突迅速升级，基辅多地因空袭导致供水中断及人员伤亡。",
+      "divergence": "乌方与西方媒体指责俄罗斯蓄意在节日后破坏民用基础设施，莫斯科则反指基辅方面违反停火协定。",
+      "watchlist": "后续新年及东正教圣诞节期间是否会按计划实施新的48小时停火及防空系统效能。",
+      "nextDate": "2027-01-01",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "通过前线记者视角报道乌军的戒备与对停火脆弱性的评估。",
-          "claim": "俄乌圣诞停火维持但克里姆林宫抗拒延长呼吁，双方互相指责违约。",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          "date": "2026-12-26",
+          "framing": "聚焦人道主义灾难与城市关键基础设施（如供水系统）的瘫痪。",
+          "claim": "圣诞休战结束后，俄军空袭导致基辅大部分地区断水，并造成人员伤亡。",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "Thu, 24 Dec 2026",
-          "framing": "梳理外交时间表与人员伤亡情况。",
-          "claim": "俄罗斯袭击造成 2 人死亡，莫斯科与基辅互指破坏圣诞停火，后续仍计划新年和东正教圣诞停火。",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+          "date": "2026-12-26",
+          "framing": "强调停火协议破裂后的报复性质与冲突的长期化趋势。",
+          "claim": "俄罗斯在圣诞停火结束后不久用导弹打击基辅，使城市大面积供水中断。",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1225-06",
+      "id": "VERITAS-2026-006",
       "domain": "geopolitics",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "巴基斯坦关闭半岛电视台伊斯兰堡分社引发媒体自由争议",
-      "consensus": "巴基斯坦安全官员采取行动关闭了半岛电视台位于伊斯兰堡的分社，引发半岛电视台的强烈谴责。",
-      "divergence": "巴基斯坦当局可能基于对国际媒体管控收紧的本土安全考量，而半岛电视台及全球新闻界则指责其打压新闻自由。",
-      "watchlist": "巴基斯坦政府后续对国际媒体机构的行政准入政策及外交交涉结果。",
-      "nextDate": "2027-01-10",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "谴责巴基斯坦当局粗暴干涉新闻自由。",
-          "claim": "巴基斯坦关闭伊斯兰堡分社，半岛电视台对此表示强力谴责。",
-          "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1225-07",
-      "domain": "geopolitics",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "孟加拉国前首相谢赫·哈西娜宣称将回国引发国内动荡与暴力升级担忧",
-      "consensus": "被判处死刑并被罢免的孟加拉国前领导人谢赫·哈西娜坚称将随时回国，导致国内爆发抗议与政治对立。",
-      "divergence": "支持者与反对派在哈西娜政治大本营及主要城市频繁冲突，国际社会担忧其回国声明将彻底点燃孟加拉国的内乱。",
-      "watchlist": "哈西拉本人的回国动向以及孟加拉国安全部队对可能发生的暴力事件的管控措施。",
-      "nextDate": "2027-01-08",
-      "sources": [
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-25T13:34",
-          "framing": "实地考察孟加拉国地方抗议与政局动荡。",
-          "claim": "前首相哈西娜可能回国的前景在全国特别是戈帕尔甘吉引发抗议和动乱。",
-          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "强调司法判决与流亡政治人物回归的冲突性。",
-          "claim": "尽管被判处反人类罪及死刑，谢赫·哈西娜坚称将随时返回孟加拉国，民众担忧暴力升级。",
-          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1225-08",
-      "domain": "trade",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "美国对伊朗海上封锁持续背景下，伊朗非官方石油出口路线多元化发展",
-      "consensus": "尽管美国实施严厉的海上封锁，伊朗依然通过非官方路线和出口多元化持续向国际市场输出原油。",
-      "divergence": "美国官方宣称封锁已有效遏制伊朗原油出口，而中东视角及市场追踪显示伊朗通过绕道和暗网航运维持了可观的出口规模。",
-      "watchlist": "美国海军在中东海域对伊朗油轮拦截力度的加大或政策调整。",
+      "date": "2026-12-26",
+      "divergenceLevel": "low",
+      "divergenceScore": 30,
+      "title": "乍得湖地区博科圣地武装袭击导致 56 名士兵丧生，军方称击毙两百余人",
+      "consensus": "西非乍得湖及尼日尔边境一带的极端组织博科圣地暴力活动近期出现严重死灰复燃态势。",
+      "divergence": "多方媒体在伤亡数字及军事清剿战果的通报上基本一致，主要侧重于区域安全局势的恶化与恐怖主义蔓延。",
+      "watchlist": "萨赫勒及西非多国联军在乍得湖地区的联合反恐军事行动进展。",
       "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
-          "date": "Fri, 25 Dec 2026",
-          "framing": "探讨伊朗如何在地缘制裁下利用非常规手段维持经济造血能力。",
-          "claim": "美国坚称海军封锁停止了伊朗原油出口，但德黑兰通过探索非官方路线和出口多元化维持原油出口。",
-          "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+          "date": "2026-12-26",
+          "framing": "从地区安全与恐怖主义反弹的角度进行报道。",
+          "claim": "乍得军方证实 56 名士兵在博科圣地袭击中身亡，同时有 200 名武装分子被击毙。",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+        },
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-26",
+          "framing": "突出萨赫勒和西非多国面临的整体安全隐患。",
+          "claim": "袭击发生在乍得湖地区，凸显了西非多国面临的圣战暴力卷土重来问题。",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-007",
+      "domain": "geopolitics",
+      "date": "2026-12-26",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "苏丹指责埃塞俄比亚通过 RSF 发动的侵略形同“宣战”，亚的斯亚贝巴坚决否认",
+      "consensus": "苏丹官方将快速支援部队（RSF）近期袭击归咎于埃塞俄比亚国家行为并斥为宣战，而埃塞俄比亚则坚决拒绝承担责任。",
+      "watchlist": "两国边境局势变化及国际调解机制对苏丹内战外部干预的遏制效果。",
+      "nextDate": "2027-01-10",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-26",
+          "framing": "聚焦非洲之角国家间外交关系的破裂与指控。",
+          "claim": "苏丹称埃塞俄比亚通过 RSF 的侵略是宣战，亚的斯亚贝巴则拒绝将 RSF 袭击归咎于本国政府。",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-008",
+      "domain": "geopolitics",
+      "date": "2026-12-26",
+      "divergenceLevel": "high",
+      "divergenceScore": 80,
+      "title": "孟加拉国前总理哈西娜宣称将回国引发动荡担忧，各地严阵以待防范暴力冲突",
+      "consensus": "孟加拉国被推翻的前总理哈西娜在缺席判处死刑后扬言回国，引发国内政局持续紧张与社会动荡。",
+      "divergence": "哈西娜支持者与反对派在其实力据点及首都周边针锋相对，各方对是否会爆发大规模流血冲突存在严重担忧。",
+      "watchlist": "哈西娜的具体回国动向、孟加拉国临时政府的维稳措施及司法判决的执行压力。",
+      "nextDate": "2027-01-05",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-25",
+          "framing": "关注前领导人去留对南亚地缘与国内稳定的直接冲击。",
+          "claim": "哈西娜可能回归的消息已在孟加拉国多地引发抗议与动荡，特别在其地盘戈帕尔甘杰。",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-25",
+          "framing": "强调其面临反人类罪死刑判决背景下的政治对立与恐慌情绪。",
+          "claim": "尽管被判处死刑，被罢黜的领导人坚称将立即回国，民众担忧暴力升级。",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
