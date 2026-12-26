@@ -1,214 +1,215 @@
 {
-  "updatedAt": "2026-12-26 01:19",
+  "updatedAt": "2026-12-26 11:15",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 105,
+  "scannedArticles": 107,
   "stories": [
     {
-      "id": "VERITAS-2026-001",
-      "domain": "trade",
-      "date": "2026-12-25",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "中国警告美国芯片法案将引发全球经济混乱，特朗普确认将签署立法",
-      "consensus": "中美关于先进计算芯片出口限制及贸易政策的摩擦进一步加剧，对全球半导体供应链与贸易稳定造成直接冲击。",
-      "divergence": "美方强调国家安全与技术封锁的必要性，并暗示将利用总统自由裁量权平衡政策执行；中方则直指该法案将导致全球经济混乱与大规模贸易战。",
-      "watchlist": "美国芯片法案的具体落地细则、总统自由裁量权的实际行使尺度及中方的具体反制措施。",
-      "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "强调宏观经济与全球贸易体系面临的系统性风险。",
-          "claim": "中国警告美国芯片法案引发全球经济混乱，特朗普承认该立法可能导致大规模贸易战。",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-25",
-          "framing": "侧重美国行政当局的立法动作与政策工具留白。",
-          "claim": "特朗普表示将签署限制中国获取先进美国计算芯片的法案，同时将利用总统自由裁量权。",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-002",
-      "domain": "macro",
-      "date": "2026-12-24",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "阿联酋“间谍谢赫”据传放弃特朗普家族加密银行 49% 股份",
-      "consensus": "政治敏感资本与美政要加密金融项目的合作正面临民主党国会调查的巨大压力。",
-      "divergence": "涉事各方试图通过股权剥离降低政治合规风险，而民主党则准备彻查相关投资与后续美国政策决定的利益输送问题。",
-      "watchlist": "美国国会针对 World Liberty Financial 及阿联酋投资关联的听证会与调查进展。",
-      "nextDate": "2027-01-10",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-24",
-          "framing": "聚焦政治游说、监管审查与加密货币项目的利益交织。",
-          "claim": "阿联酋投资人正放弃特朗普家族加密银行 49% 股份，以应对民主党即将展开的国会调查。",
-          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-003",
-      "domain": "climate",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "铜价低迷难掩长期供应缺口：2050年前需 3320 亿美元矿业投资",
-      "consensus": "尽管近期铜价触及一年低位，但全球能源转型带动的长期需求将导致严重的供给缺口。",
-      "divergence": "短期市场价格走势反映了宏观经济周期的疲软，而长期产业预测则警告资本开支严重不足将引发未来的资源危机。",
-      "watchlist": "全球主要矿业公司的资本开支计划及新能源汽车、电网改造的铜消耗数据。",
-      "nextDate": "2027-02-01",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-25",
-          "framing": "从大宗商品供需与绿色能源转型的底层逻辑切入。",
-          "claim": "铜价虽在近期走低，但为弥补2050年供应缺口仍需高达 3320 亿美元的新矿山投资。",
-          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-004",
-      "domain": "tech",
-      "date": "2026-12-25",
-      "divergenceLevel": "medium",
-      "divergenceScore": 70,
-      "title": "2026年AI加速网络攻击，传统漏洞利用手法依然奏效",
-      "consensus": "人工智能正在重塑网络安全威胁图景，攻击效率显著提升，但黑客的核心渗透手段仍依赖熟悉的社会工程学与凭证窃取。",
-      "divergence": "技术观察家强调AI带来的新型自动化威胁，而安全实务界指出防御基石依然是修补传统薄弱环节。",
-      "watchlist": "企业级安全防护厂商在应对AI驱动型钓鱼及凭证攻击时的技术迭代。",
-      "nextDate": "2027-01-20",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-25",
-          "framing": "聚焦企业网络安全风险及前沿技术带来的攻防不对称。",
-          "claim": "AI正在加速网络攻击，但黑客依然大量使用窃取凭证和钓鱼等熟悉的突破战术。",
-          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-005",
+      "id": "VERITAS-2026-1226-01",
       "domain": "geopolitics",
       "date": "2026-12-26",
       "divergenceLevel": "high",
-      "divergenceScore": 90,
-      "title": "圣诞休战结束后俄罗斯导弹空袭基辅，造成重大基础设施破坏",
-      "consensus": "俄乌双方短暂的圣诞停火协议失效后，冲突迅速升级，基辅多地因空袭导致供水中断及人员伤亡。",
-      "divergence": "乌方与西方媒体指责俄罗斯蓄意在节日后破坏民用基础设施，莫斯科则反指基辅方面违反停火协定。",
-      "watchlist": "后续新年及东正教圣诞节期间是否会按计划实施新的48小时停火及防空系统效能。",
-      "nextDate": "2027-01-01",
+      "divergenceScore": 85,
+      "title": "乌克兰指责俄罗斯使用朝鲜导弹袭击基辅，泽连斯基警告大规模空袭",
+      "consensus": "多方信源证实，在圣诞停火期前后，俄罗斯对基辅、扎波罗热和敖德萨等地发动了新一轮导弹袭击，造成人员伤亡与基础设施受损。",
+      "divergence": "乌克兰官方公开指责俄军使用了朝鲜制造的导弹并蓄意破坏电力等关键设施，而莫斯科则保持战略模糊，西方情报机构对朝鲜武器的直接介入程度仍在评估中。",
+      "watchlist": "俄军后续是否会展开泽连斯基所警告的“大规模”跨年空袭；国际社会对朝俄军事合作的进一步制裁或外交反应。",
+      "nextDate": "2027-01-05",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-26",
-          "framing": "聚焦人道主义灾难与城市关键基础设施（如供水系统）的瘫痪。",
-          "claim": "圣诞休战结束后，俄军空袭导致基辅大部分地区断水，并造成人员伤亡。",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "聚焦乌克兰官员对未来大规模空袭的公开警告及具体伤亡情况。",
+          "claim": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "强调乌方关于俄罗斯在袭击基辅热电厂时使用朝鲜导弹的指控。",
+          "claim": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-26",
-          "framing": "强调停火协议破裂后的报复性质与冲突的长期化趋势。",
-          "claim": "俄罗斯在圣诞停火结束后不久用导弹打击基辅，使城市大面积供水中断。",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "报道圣诞停火结束后俄军导弹对基辅水力及基础设施的破坏。",
+          "claim": "Russia hits Kyiv with missiles after Christmas truce ends",
           "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-006",
-      "domain": "geopolitics",
-      "date": "2026-12-26",
-      "divergenceLevel": "low",
-      "divergenceScore": 30,
-      "title": "乍得湖地区博科圣地武装袭击导致 56 名士兵丧生，军方称击毙两百余人",
-      "consensus": "西非乍得湖及尼日尔边境一带的极端组织博科圣地暴力活动近期出现严重死灰复燃态势。",
-      "divergence": "多方媒体在伤亡数字及军事清剿战果的通报上基本一致，主要侧重于区域安全局势的恶化与恐怖主义蔓延。",
-      "watchlist": "萨赫勒及西非多国联军在乍得湖地区的联合反恐军事行动进展。",
-      "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-26",
-          "framing": "从地区安全与恐怖主义反弹的角度进行报道。",
-          "claim": "乍得军方证实 56 名士兵在博科圣地袭击中身亡，同时有 200 名武装分子被击毙。",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-        },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-26",
-          "framing": "突出萨赫勒和西非多国面临的整体安全隐患。",
-          "claim": "袭击发生在乍得湖地区，凸显了西非多国面临的圣战暴力卷土重来问题。",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-007",
+      "id": "VERITAS-2026-1226-02",
       "domain": "geopolitics",
       "date": "2026-12-26",
       "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "苏丹指责埃塞俄比亚通过 RSF 发动的侵略形同“宣战”，亚的斯亚贝巴坚决否认",
-      "consensus": "苏丹官方将快速支援部队（RSF）近期袭击归咎于埃塞俄比亚国家行为并斥为宣战，而埃塞俄比亚则坚决拒绝承担责任。",
-      "watchlist": "两国边境局势变化及国际调解机制对苏丹内战外部干预的遏制效果。",
+      "divergenceScore": 72,
+      "title": "美军舰现身古巴附近海域引发地缘紧张，华盛顿面临干预警告",
+      "consensus": "圣诞节期间美国海军军舰被发现在古巴附近活动，显示华盛顿对哈瓦那的施压正在不断升级。",
+      "divergence": "白宫及强硬派官员被传正权衡多种军事与施压选项，但美国国内国会议员及外部观察家公开警告潜在军事干预风险，迈阿密流亡社群则寄希望于政权更迭。",
+      "watchlist": "美国政府对古巴的下一步政策走向及国会两党是否会通过决议限制行政部门的军事行动。",
       "nextDate": "2027-01-10",
       "sources": [
         {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "从邮轮乘客目击和官员考量军事选项的角度切入，关注对加勒比地区局势的影响。",
+          "claim": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+        },
+        {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
-          "date": "2026-12-26",
-          "framing": "聚焦非洲之角国家间外交关系的破裂与指控。",
-          "claim": "苏丹称埃塞俄比亚通过 RSF 的侵略是宣战，亚的斯亚贝巴则拒绝将 RSF 袭击归咎于本国政府。",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+          "date": "Sat, 26 Dec 2026",
+          "framing": "聚焦美国国会议员对特朗普政府对古巴政策升级的强烈警告。",
+          "claim": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-008",
+      "id": "VERITAS-2026-1226-03",
       "domain": "geopolitics",
+      "date": "2026-12-25",
+      "divergenceLevel": "medium",
+      "divergenceScore": 68,
+      "title": "芬兰国防部证实击落俄罗斯巡航导弹，指责领空遭严重侵犯",
+      "consensus": "芬兰官方确认几天前在其领空击落并拦截了一个空中目标，经调查高度确认为俄罗斯巡航导弹。",
+      "divergence": "北约边缘国家的安全焦虑加剧，芬兰防长强调领空侵犯事件的严重性，而俄罗斯官方尚未对该具体事件做出全面回应。",
+      "watchlist": "北约是否会因此事件在波罗的海和北欧地区强化防空部署与联合演习。",
+      "nextDate": "2027-01-08",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "报道芬兰防长对最新疑似领空侵犯事件的表态及调查进展。",
+          "claim": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "财经视角分析事件对欧洲区域安全溢出效应及市场情绪的影响。",
+          "claim": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1226-04",
+      "domain": "trade",
       "date": "2026-12-26",
-      "divergenceLevel": "high",
-      "divergenceScore": 80,
-      "title": "孟加拉国前总理哈西娜宣称将回国引发动荡担忧，各地严阵以待防范暴力冲突",
-      "consensus": "孟加拉国被推翻的前总理哈西娜在缺席判处死刑后扬言回国，引发国内政局持续紧张与社会动荡。",
-      "divergence": "哈西娜支持者与反对派在其实力据点及首都周边针锋相对，各方对是否会爆发大规模流血冲突存在严重担忧。",
-      "watchlist": "哈西娜的具体回国动向、孟加拉国临时政府的维稳措施及司法判决的执行压力。",
-      "nextDate": "2027-01-05",
+      "divergenceLevel": "low",
+      "divergenceScore": 40,
+      "title": "朝鲜开放滑雪度假村推行旅游外交，力求在严厉制裁下创汇",
+      "consensus": "在国际社会长期严厉制裁背景下，朝鲜平壤为缓解外汇危机，正大力开发旅游业并重点吸引中国和俄罗斯游客。",
+      "divergence": "西方媒体倾向于将其解读为政权在经济绝境下的边缘化创汇手段，而朝俄朝中近期在经济与外交层面的走近具有持续深化的趋势。",
+      "watchlist": "朝鲜旅游项目对中俄游客的实际开放规模及国际制裁的漏洞封堵情况。",
+      "nextDate": "2027-01-20",
       "sources": [
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-25",
-          "framing": "关注前领导人去留对南亚地缘与国内稳定的直接冲击。",
-          "claim": "哈西娜可能回归的消息已在孟加拉国多地引发抗议与动荡，特别在其地盘戈帕尔甘杰。",
-          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
-        },
+          "date": "2026-12-26T13:47",
+          "framing": "剖析朝鲜在制裁重压下通过旅游业吸引中俄资金的战略意图。",
+          "claim": "North Korea's Kim opens ski resort in tourism drive",
+          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1226-05",
+      "domain": "macro",
+      "date": "2026-12-24",
+      "divergenceLevel": "high",
+      "divergenceScore": 78,
+      "title": "阿联酋王室“间谍谢赫”拟剥离特朗普家族加密银行49%股份",
+      "consensus": "消息显示，阿联酋相关投资方正准备放弃特朗普家族旗下加密项目 World Liberty Financial 的近半数股份。",
+      "divergence": "此举正值美国民主党人准备对阿联酋投资与美方后续政策制定的利益输送嫌疑展开国会调查前夕，各方对背后政治动机的解读存在显著分歧。",
+      "watchlist": "美国国会针对该加密银行及阿联酋投资关联的听证会进展与调查报告。",
+      "nextDate": "2027-01-15",
+      "sources": [
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-25",
-          "framing": "强调其面临反人类罪死刑判决背景下的政治对立与恐慌情绪。",
-          "claim": "尽管被判处死刑，被罢黜的领导人坚称将立即回国，民众担忧暴力升级。",
-          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "独家披露撤资内幕，并将其与美国民主党即将发起的国会调查直接挂钩。",
+          "claim": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1226-06",
+      "domain": "macro",
+      "date": "2026-12-23",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "美国联邦法官紧急叫停特朗普政府驱逐索马里难民计划",
+      "consensus": "波士顿联邦法院法官裁决暂缓执行国土安全部关于驱逐索马里难民的行政命令，直至2027年1月。",
+      "divergence": "人权倡导团体与行政当局围绕移民政策的宪法权力和人道主义义务爆发激烈法律交锋。",
+      "watchlist": "法院在2027年1月的最终裁决结果及行政部门是否会提出上诉。",
+      "nextDate": "2027-01-15",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Wed, 23 Dec 2026",
+          "framing": "聚焦司法系统对行政权力的暂时遏制及民权团体的法律挑战。",
+          "claim": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1226-07",
+      "domain": "tech",
+      "date": "2026-12-25",
+      "divergenceLevel": "medium",
+      "divergenceScore": 60,
+      "title": "特朗普宣布将签署法案限制中国获取先进美国计算芯片",
+      "consensus": "美国总统特朗普公开表示将签署旨在收紧中国获取先进计算芯片途径的最新国会立法。",
+      "divergence": "法案在强化对华技术封锁的同时，留出了总统行政自由裁量权的空间，凸显立法机构与行政部门在半导体出口管制上的微妙博弈。",
+      "watchlist": "白宫正式签署法案的具体条款细则及对全球半导体供应链的实际打击力度。",
+      "nextDate": "2027-01-20",
+      "sources": [
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "Fri, 25 Dec 2026",
+          "framing": "强调行政长官对该项涉华关键技术限制立法的态度及其保留的自由裁量权。",
+          "claim": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2026-1226-08",
+      "domain": "climate",
+      "date": "2026-12-26",
+      "divergenceLevel": "low",
+      "divergenceScore": 30,
+      "title": "TechCrunch盘点2026年度顶尖农业、食品与清洁能源初创科技",
+      "consensus": "科技产业界在2026年底对农业科技、食品科技及清洁能源领域的新星初创企业进行了全面梳理与资本评估。",
+      "divergence": "虽然地缘政治动荡，但风险投资在气候与清洁技术领域的布局依然保持结构性增长。",
+      "watchlist": "2027年清洁能源初创企业的融资环境及政策补贴落地情况。",
+      "nextDate": "2027-02-01",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "从风投和初创企业展示角度，总结年度最具潜力的清洁科技与新能源公司。",
+          "claim": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
         }
       ]
     }
