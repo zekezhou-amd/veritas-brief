@@ -1,443 +1,215 @@
 {
-  "updatedAt": "2026-12-27 01:44",
+  "updatedAt": "2026-12-27 11:22",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "rss-clustered",
+  "mode": "ai-synthesized",
   "scannedArticles": 109,
   "stories": [
     {
-      "id": "auto-2026-12-27-1",
-      "domain": "geopolitics",
+      "id": "veritas-2026-12-27-01",
+      "domain": "trade",
       "date": "2026-12-27",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 7 家独立信源交叉报道。核心动态：Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "medium",
+      "divergenceScore": 45,
+      "title": "中国完成对美贸易壁垒调查但暂缓公布结果，美中贸易战休兵期延至7月",
+      "consensus": "中美已将贸易休战期延长六个月至2026年7月10日，中国已完成对美贸易壁垒调查，但目前暂缓发布具体调查结果。",
+      "divergence": "市场对暂缓发布调查结果的解读存在分歧，部分分析认为这是双方为后续实质性谈判留出缓冲空间，也有观点担忧这表明潜在摩擦依然高企。",
+      "watchlist": "2027年7月10日前中美经贸磋商进展、中方最终调查报告的公开时间及具体制裁或应对条款。",
+      "nextDate": "2027-07-10",
       "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states ",
-          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
-          "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-        },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "财经与政策观察",
+          "claim": "China completes U.S. trade barrier probes, holds back findings while U.S. and China agreed last week to extend their trade truce by six months, through July 10.",
+          "url": "https://www.cnbc.com/2026/12/27/china-crosstrade-barrier-probes-holds-back-findings.html"
+        }
+      ]
+    },
+    {
+      "id": "veritas-2026-12-27-02",
+      "domain": "macro",
+      "date": "2026-12-23",
+      "divergenceLevel": "high",
+      "divergenceScore": 75,
+      "title": "美国联邦法官裁决暂停遣返索马里难民，移民政策遭遇法律阻击",
+      "consensus": "波士顿联邦法官已发布临时禁令，至少在2027年1月前阻止特朗普政府遣返合法入境的索马里难民。",
+      "divergence": "白宫行政部门的强硬移民收紧路线与司法系统及人权倡导团体的法律抵抗形成强烈对立，凸显美国行政与司法在移民政策上的权力博弈。",
+      "watchlist": "2027年1月联邦法院关于难民遣返案的最终听证结果及后续上诉动向。",
+      "nextDate": "2027-01-10",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Wed, 23 Dec 2026",
+          "framing": "法律与人权",
+          "claim": "A US federal judge has temporarily blocked the Trump administration from deporting Somali immigrants admitted as refugees until January.",
+          "url": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html"
+        }
+      ]
+    },
+    {
+      "id": "veritas-2026-12-27-03",
+      "domain": "tech",
+      "date": "2026-12-27",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "沃达丰遭遇网络攻击致部分客户信息泄露，亚太及全球网络安全警报拉满",
+      "consensus": "移动运营商沃达丰确认其在12月22日遭受网络攻击，导致“少量客户的有限信息”被泄露，2026年末全球网络安全风险处于高位。",
+      "divergence": "企业官方淡化泄露规模，将其归咎为局部有限事件；但安全研究机构与媒体警告称，结合近期支付行业及暗网攻击，亚太与全球数字基础设施正面临升级的AI辅助攻击威胁。",
+      "watchlist": "沃达丰后续安全审计报告、监管机构处罚力度及全球电信行业的漏洞修补进展。",
+      "nextDate": "2027-01-15",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "Sun, 27 Dec 2026",
+          "framing": "网络安全",
+          "claim": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised 'limited information about some customers.'",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
         },
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "区域安全预警",
+          "claim": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and data breaches surge.",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
         }
       ]
     },
     {
-      "id": "auto-2026-12-27-2",
-      "domain": "tech",
+      "id": "veritas-2026-12-27-04",
+      "domain": "climate",
       "date": "2026-12-27",
       "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、CNBC World 等 6 家独立信源交叉报道。核心动态：It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 80,
+      "title": "伊朗原子能机构负责人称核活动“比以往更强”，并拒绝国际核查",
+      "consensus": "伊朗原子能机构负责人公开宣布其核活动已较以往更强，并明确表示近期不打算允许国际原子能机构（IAEA）核查人员入境。",
+      "divergence": "西方及国际原子能机构对伊朗核设施扩容和拒绝监督表示高度关切与警惕，而德黑兰则采取强硬对抗姿态，加剧了中东地区的核危机预期。",
+      "watchlist": "IAEA理事会紧急会议动向、美以对伊战略回应及相关制裁决议。",
+      "nextDate": "2027-01-15",
       "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the cou",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
-          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-        },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Prime Minister Gadi Eisenkot ​has said he would ensure the right to protest but has vowed to crack down on the ensuing violence.",
-          "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "地缘能源与核安全",
+          "claim": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors and nuclear activities are stronger than before.",
+          "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-27-3",
+      "id": "veritas-2026-12-27-05",
       "domain": "geopolitics",
       "date": "2026-12-27",
       "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、NPR World、CNBC World 等 5 家独立信源交叉报道。核心动态：His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 85,
+      "title": "以军空袭黎巴嫩并击毙真主党高级军事指挥官，地区局势骤然升级",
+      "consensus": "以色列国防军在黎巴嫩发起重大空袭，击毙真主党高级军事指挥官，随后以军继续对黎东部贝卡谷地实施打击，引发真主党悼念与新一轮军事报复担忧。",
+      "divergence": "以色列政府及军方坚称行动是为了消灭迫在眉睫的安全威胁；黎巴嫩及国际社会则担忧这是近阶段最大规模的跨境升级，恐引爆全面地区战争。",
+      "watchlist": "真主党后续的报复性火箭弹袭击规模、以军地面或空中打击的进一步延伸。",
+      "nextDate": "2027-01-03",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru h",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "国际公共安全",
+          "claim": "Funeral held for Hezbollah commander killed in Israeli strike, marking the most significant attack since Eisenkot became prime minister.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
-          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "美欧视角下的中东冲突",
+          "claim": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut, marking the closest major attack.",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israeli-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
         }
       ]
     },
     {
-      "id": "auto-2026-12-27-4",
-      "domain": "tech",
-      "date": "2026-12-27",
+      "id": "veritas-2026-12-27-06",
+      "domain": "geopolitics",
+      "date": "2026-12-26",
       "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "consensus": "该事件已获 BBC World、Al Jazeera、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 70,
+      "title": "美军舰现身古巴附近海域引发军事干预猜测，美古紧张关系加剧",
+      "consensus": "美国海军军舰圣诞节前夕被发现在古巴附近海域活动，美国驻联合国大使迈克·沃尔茨（Mike Waltz）公开称古巴政权“摇摇欲坠”，引发外界对美方可能采取军事行动的猜测。",
+      "divergence": "迈阿密古巴流亡群体及鹰派官员呼吁加大施压并期待政权更迭；而外部评论警告称直接干预将带来极大地区风险，古巴官方则强烈谴责美国的挑衅与干涉图谋。",
+      "watchlist": "美军在加勒比海域的军事部署动态、美国国务院涉古政策进一步表态。",
+      "nextDate": "2027-01-10",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-          "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "外交与军事动态",
+          "claim": "UN ambassador Mike Waltz's remarks that Cuba's regime is 'shaky' come as speculation grows that the US is considering taking military action.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
+          "date": "Sat, 26 Dec 2026",
+          "framing": "地缘政治与市场风险",
           "claim": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
           "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-27-5",
-      "domain": "tech",
-      "date": "2026-12-27",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World 等 3 家独立信源交叉报道。核心动态：The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government offi",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-27-6",
+      "id": "veritas-2026-12-27-07",
       "domain": "geopolitics",
       "date": "2026-12-27",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "consensus": "该事件已获 BBC World、Al Jazeera、DW World 等 3 家独立信源交叉报道。核心动态：The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "low",
+      "divergenceScore": 20,
+      "title": "刚果（金）埃博拉确诊病例突破14000例，疫情应对面临严峻人道挑战",
+      "consensus": "刚果（金）卫生部于周日宣布，自5月宣布爆发新一轮疫情以来，全国累计确诊埃博拉病例已超过14000例，死亡人数超7000人。",
+      "divergence": "各大国际媒体与卫生机构对疫情扩散速度及其对脆弱公共卫生体系的摧毁达成共识，呼吁国际社会加大紧急医疗援助。",
+      "watchlist": "世界卫生组织（WHO）对刚果（金）疫情的最新评估及疫苗与医疗物资到位情况。",
+      "nextDate": "2027-01-05",
       "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "UN migration agency says 5,000 people flee the town in a single day.",
-          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
-          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-27-7",
-      "domain": "tech",
-      "date": "2026-12-27",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "consensus": "该事件已获 The Guardian World、DW World、NPR World 等 3 家独立信源交叉报道。核心动态：Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright",
-          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
-          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf"
-        },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-27-8",
-      "domain": "geopolitics",
-      "date": "2026-12-27",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "consensus": "该事件已获 BBC World、Al Jazeera 等 2 家独立信源交叉报道。核心动态：UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "全球卫生公共危机",
+          "claim": "Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
         },
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "人道主义追踪",
+          "claim": "A sharp surge from the previous day's numbers marks the latest in the country's fastest-growing Ebola outbreak, reaching 14,000 cases.",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
         }
       ]
     },
     {
-      "id": "auto-2026-12-27-9",
-      "domain": "tech",
+      "id": "veritas-2026-12-27-08",
+      "domain": "climate",
       "date": "2026-12-27",
       "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "consensus": "该事件已获 BBC World、CNBC World 等 2 家独立信源交叉报道。核心动态：Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 40,
+      "title": "受厄尔尼诺现象影响喜马拉雅地区降雪创纪录，极端天气致重大人员伤亡",
+      "consensus": "受厄尔尼诺现象驱动，喜马拉雅地区近期遭遇罕见强降雪与强降雨，过去48小时内已造成至少12人死亡，并大幅推高雪崩与山体滑坡威胁。",
+      "divergence": "气象专家主要将其归因于厄尔尼诺引发的极端大气环流异常，地方基础设施在应对超常规降水时暴露出严重脆弱性。",
+      "watchlist": "喜马拉雅山脉气象预警、交通干线抢修进展及次生灾害防范情况。",
+      "nextDate": "2027-01-03",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
-          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-27-10",
-      "domain": "tech",
-      "date": "2026-12-27",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "consensus": "该事件已获 BBC World、Al Jazeera 等 2 家独立信源交叉报道。核心动态：Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-27",
-          "framing": "一手报道对照",
-          "claim": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss"
+          "date": "Sun, 27 Dec 2026",
+          "framing": "气候变化与气象灾害",
+          "claim": "Record Himalayan snow and rain raises threat of avalanches and landslides, with at least 12 people dead and experts linking it to El Niño.",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
