@@ -1,201 +1,475 @@
 {
-  "updatedAt": "2026-12-28 02:44",
+  "updatedAt": "2026-12-28 16:01",
   "timezone": "PT (美西时间)",
-  "edition": "早间版 07:00",
-  "mode": "ai-synthesized",
-  "scannedArticles": 108,
+  "edition": "晚间版 19:00",
+  "mode": "rss-clustered",
+  "scannedArticles": 109,
   "stories": [
     {
-      "id": "VERITAS-2026-1228-01",
-      "domain": "trade",
+      "id": "auto-2026-12-28-1",
+      "domain": "tech",
       "date": "2026-12-28",
       "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "特朗普表态将对芯片出口限制法案采取“不签字放行”态度",
-      "consensus": "美国国会通过的严格AI芯片出口限制法案已送交白宫，特朗普明确表示不会正式签署该法案。",
-      "divergence": "BBC与CNBC侧重于程序解读，指出特朗普将让其在不签字的情况下自动生效；而TechCrunch等科技媒体则披露特朗普私下警告共和党人称该法案可能引发地缘冲突升级。",
-      "watchlist": "观察法案在10天期限内是否自动生效，以及对美中科技供应链的直接冲击。",
-      "nextDate": "2027-01-07",
+      "divergenceScore": 92,
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-28",
-          "framing": "中立报道特朗普对芯片法案的立场及其对华关系的考量",
+          "framing": "一手报道对照",
           "claim": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-27",
-          "framing": "财经视角分析立法流程与总统不否决、不签字的自动生效机制",
-          "claim": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1228-02",
-      "domain": "macro",
-      "date": "2026-12-28",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "特朗普公开炮轰美联储为美国最大威胁并施压降息",
-      "consensus": "美国当选/现任总统特朗普将矛头直指美联储，称其为国家最危险的敌人并强烈要求降低利率。",
-      "divergence": "部分市场评论将其视为常规政治施压，而财经媒体则聚焦于新一届政府与央行独立性之间的长期摩擦及其对宏观利率走势的潜在扰动。",
-      "watchlist": "美联储官员的公开回应及2027年初的货币政策走向。",
-      "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
           "date": "2026-12-28",
-          "framing": "财经市场视角，突显总统对央行的激烈抨击及货币政策预期",
-          "claim": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1228-03",
-      "domain": "tech",
-      "date": "2026-12-28",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "新加坡正式起诉 Megaspeed 涉嫌违规转让英伟达AI芯片",
-      "consensus": "新加坡执法机构对 Megaspeed 提起刑事指控，指控其涉及大规模非法采购和转让英伟达高性能服务器。",
-      "divergence": "BBC与NPR侧重于国际合规与芯片走私链条的曝光，而CNBC则进一步披露了涉案金额高达1.62亿美元的犯罪所得细节。",
-      "watchlist": "涉案企业的后续法律审理进展及全球半导体出口管制合规审查的收紧情况。",
-      "nextDate": "2027-01-20",
-      "sources": [
+          "framing": "一手报道对照",
+          "claim": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justifi",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+        },
         {
-          "name": "BBC World",
-          "type": "国际公共媒体",
+          "name": "DW World",
+          "type": "欧洲公共媒体",
           "date": "2026-12-28",
-          "framing": "突发合规与跨国司法合作视角",
-          "claim": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal over alleged chip smuggling.",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          "framing": "一手报道对照",
+          "claim": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bri",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "2026-12-28",
-          "framing": "资本与黑产资金流向视角",
-          "claim": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+          "framing": "一手报道对照",
+          "claim": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1228-04",
-      "domain": "climate",
+      "id": "auto-2026-12-28-2",
+      "domain": "geopolitics",
       "date": "2026-12-28",
-      "divergenceLevel": "low",
-      "divergenceScore": 30,
-      "title": "全球气候盘点：2026年极端天气事件造成深重灾难",
-      "consensus": "多方权威媒体及气象数据回顾显示，2026年全球经历了史上罕见的高温、山火与洪涝灾害，气候危机常态化加剧。",
-      "divergence": "主流媒体多从人道主义及年度灾害损失进行回顾，呼吁加强全球减排与适应机制。",
-      "watchlist": "即将召开的国际气候适应会议及各国对应急管理资金的投入。",
-      "nextDate": "2027-02-10",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、TechCrunch 等 6 家独立信源交叉报道。核心动态：It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+        },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
           "date": "2026-12-28",
-          "framing": "环境科学与人道主义年度盘点视角",
-          "claim": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe.",
-          "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1228-05",
-      "domain": "geopolitics",
-      "date": "2026-12-28",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "美军对古巴发动所谓“精准打击”引发多方震动",
-      "consensus": "美国总统特朗普宣布美军对古巴哈瓦那港的军事设施及造船厂实施了精准导弹打击，声称其涉嫌制造威胁美国的无人机。",
-      "divergence": "NPR与CNBC主要转发了白宫关于反恐及消除无人机威胁的官方说法，而区域媒体及其他国际观察家则警告此举将急剧加剧加勒比海紧张局势并面临国会法律质疑。",
-      "watchlist": "古巴官方的进一步反制措施以及美国国会对军事行动授权的听证会。",
-      "nextDate": "2027-01-05",
-      "sources": [
+          "framing": "一手报道对照",
+          "claim": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the cou",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+        },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
           "date": "2026-12-28",
-          "framing": "美国官方军事行动通报视角",
-          "claim": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana and that the strike was completely successful.",
+          "framing": "一手报道对照",
+          "claim": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-3",
+      "domain": "geopolitics",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Why has the US launched an attack on Cuba?",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World 等 5 家独立信源交叉报道。核心动态：BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or d",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+          "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "2026-12-28",
-          "framing": "安全与地缘风险溢价视角",
-          "claim": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response.",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+          "framing": "一手报道对照",
+          "claim": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
         }
       ]
     },
     {
-      "id": "VERITAS-2026-1228-06",
-      "domain": "geopolitics",
+      "id": "auto-2026-12-28-4",
+      "domain": "tech",
       "date": "2026-12-28",
       "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "以色列空袭黎巴嫩东部并击毙真主党军事指挥官",
-      "consensus": "以色列国防军对黎巴嫩东部贝卡谷地及贝鲁特周边发动大规模空袭，确认击毙真主党高级军事领导人，引发中东局势再度升级。",
-      "divergence": "以色列与西方媒体强调其军事行动的针对性与自卫防御性质，而地区媒体则重点关注平民疏散、真主党封锁交通以及人道主义危机的恶化。",
-      "watchlist": "真主党的报复性反击规模及国际社会对停火协议的斡旋进展。",
-      "nextDate": "2027-01-02",
-      "sources": [
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-27",
-          "framing": "欧洲战地动态直击视角",
-          "claim": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate following a strike that killed a Hezbollah leader.",
-          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-27",
-          "framing": "美方关注中东防务与安全格局视角",
-          "claim": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut, marking a major escalation.",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2026-1228-07",
-      "domain": "geopolitics",
-      "date": "2026-12-28",
-      "divergenceLevel": "low",
-      "divergenceScore": 40,
-      "title": "塞尔维亚学生运动在总统选举中宣布获胜",
-      "consensus": "塞尔维亚总统大选初步计票及民间观察机构数据显示，学生运动推举的候选人 Radomir Saičić 获得压倒性支持并宣布赢得大选。",
-      "divergence": "BBC与DW均对学生主导的政治变革进行了深入追踪，侧重于其打破传统政治僵局的民主转型意义。",
-      "watchlist": "选举结果的官方最终确认及新政府组阁动向。",
-      "nextDate": "2027-01-10",
+      "divergenceScore": 92,
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "consensus": "该事件已获 BBC World、NPR World、CNBC World、TechCrunch 等 4 家独立信源交叉报道。核心动态：The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-28",
-          "framing": "民主选举与青年政治运动视角",
-          "claim": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          "framing": "一手报道对照",
+          "claim": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-5",
+      "domain": "geopolitics",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after ",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-6",
+      "domain": "tech",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、CNBC World 等 4 家独立信源交叉报道。核心动态：Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking news email , free app or daily news podcas",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-7",
+      "domain": "tech",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "consensus": "该事件已获 BBC World、The Guardian World、TechCrunch 等 3 家独立信源交叉报道。核心动态：At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing wide",
+          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-8",
+      "domain": "geopolitics",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "consensus": "该事件已获 BBC World、Al Jazeera、DW World 等 3 家独立信源交叉报道。核心动态：The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
         },
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2026-12-27",
-          "framing": "欧洲地缘政治与巴尔干局势视角",
-          "claim": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race in Serbia's presidential election.",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf"
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
+          "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-9",
+      "domain": "geopolitics",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World 等 3 家独立信源交叉报道。核心动态：In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defend",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-28-10",
+      "domain": "tech",
+      "date": "2026-12-28",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "consensus": "该事件已获 The Guardian World、DW World、NPR World 等 3 家独立信源交叉报道。核心动态：Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright",
+          "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
+          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-28",
+          "framing": "一手报道对照",
+          "claim": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
         }
       ]
     }
