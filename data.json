@@ -1,199 +1,459 @@
 {
-  "updatedAt": "2026-12-29 13:41",
+  "updatedAt": "2026-12-30 02:12",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "ai-synthesized",
-  "scannedArticles": 106,
+  "mode": "rss-clustered",
+  "scannedArticles": 107,
   "stories": [
     {
-      "id": "VERITAS-20261229-01",
-      "domain": "geopolitics",
-      "date": "2026-12-29",
+      "id": "auto-2026-12-30-1",
+      "domain": "tech",
+      "date": "2026-12-30",
       "divergenceLevel": "high",
-      "divergenceScore": 90,
-      "title": "美国对古巴发动军事打击引发联合国安理会激烈交锋与国际谴责",
-      "consensus": "美军对古巴哈瓦那造船厂等目标实施了军事打击，美国政府坚称此举旨在消除对本土的直接威胁，并声称行动取得成功。",
-      "divergence": "美国辩称打击合法且属于自卫，而中俄及联合国秘书长古特雷斯谴责此举严重违反国际法；美国国内民主党则威胁动用战争权力法案并限制军事拨款。",
-      "watchlist": "美国国会针对战争权力的立法走向、古巴后续反应及国际社会的进一步外交制裁或抗议。",
-      "nextDate": "2027-01-05",
+      "divergenceScore": 92,
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "聚焦联合国安理会紧急会议上的激烈交锋，突出中俄批评及联合国秘书长指责美方违反国际法。",
-          "claim": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
         },
         {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pret",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+          "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf"
+        },
+        {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "侧重美方官方解释（美驻联合国大使称防范不断增长的进攻性威胁），同时提及国内民主党的强烈质疑。",
-          "claim": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted 'to protect the American homeland from a growing offensive military threat.'",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         }
       ]
     },
     {
-      "id": "VERITAS-20261229-02",
-      "domain": "geopolitics",
-      "date": "2026-12-29",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "蒙古国正式册立11岁男孩为藏传佛教最高精神领袖引发各方关注",
-      "consensus": "蒙古国于近期举行仪式，正式册立一名11岁男孩为新一代精神领袖（传承自哲布尊丹巴活佛世系），该儿童此前曾获达赖喇嘛公开认可。",
-      "divergence": "西方媒体侧重报道宗教传承与仪式本身，而中国则对该事件公开表达批评与立场，凸显藏传佛教高层转世认定背后的地缘政治博弈。",
-      "watchlist": "北京与乌兰巴托之间的外交关系走向、后续宗教及边境政策变化。",
-      "nextDate": "2027-01-10",
+      "id": "auto-2026-12-30-2",
+      "domain": "tech",
+      "date": "2026-12-30",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：One survivor was recovered after the plane came down on Monday, authorities say.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "强调藏传佛教领袖选定过程中的地缘政治敏感性与中国批评。",
-          "claim": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-        },
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "简明通报册立事实及达赖喇嘛早前的公开认定背景。",
-          "claim": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261229-03",
-      "domain": "macro",
-      "date": "2026-12-29",
-      "divergenceLevel": "low",
-      "divergenceScore": 40,
-      "title": "美股年末走势疲软：标普500连续回调伴随长期美债收益率攀升",
-      "consensus": "在2026年最后一个交易周，美国股市连续第二个交易日收跌，长期美国国债收益率走高。",
-      "divergence": "市场分析多将此归因于年末常规的资金仓位调整与流动性考量，部分宏观投资者则警惕通胀预期与地缘政治风险对债市的持续压制。",
-      "watchlist": "跨年流动性表现、美债收益率曲线变化以及2027年初的宏观经济数据。",
-      "nextDate": "2027-01-02",
-      "sources": [
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "One survivor was recovered after the plane came down on Monday, authorities say.",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+        },
         {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "实时盘面播报，强调标普500连续下跌与长端美债收益率上行的联动。",
-          "claim": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
-          "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261229-04",
-      "domain": "macro",
-      "date": "2026-12-29",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "霍尔木兹海峡局势紧张：特朗普称美方掌控海峡，伊朗质疑华盛顿谈判诚意",
-      "consensus": "近期霍尔木兹海峡及周边发生多起船只遭袭事件，美国总统特朗普称美方拥有“完全控制权”，伊朗则表示直接对话取决于华盛顿是否满足其核心诉求。",
-      "divergence": "美国政府倾向于展示军事威慑与强势掌控姿态，而伊朗方面强调美方立场虚伪并对外交谈判设定严苛前提。",
-      "watchlist": "海峡航运安全、原油价格波动及美伊两国外交接触的实质性进展。",
-      "nextDate": "2027-01-05",
-      "sources": [
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states ",
+          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+        },
         {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "从地缘政治对能源市场和油价的影响切入，报道美伊关于霍尔木兹海峡控制权与谈判的博弈。",
-          "claim": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261229-05",
-      "domain": "trade",
-      "date": "2026-12-29",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "美对古巴军事打击前夕现异常博彩交易，引发内幕交易质疑",
-      "consensus": "在美军空袭古巴导弹/空袭事件发生前数小时，预测市场Polymarket上出现多笔精准且时机微妙的押注交易，并在事后迅速套现撤离。",
-      "divergence": "金融分析师与公众强烈怀疑其中涉及机密泄露与内幕交易，而相关预测平台与监管机构尚未对此类跨界地缘政治预测的合规性给出明确结论。",
-      "watchlist": "美国商品期货交易委员会（CFTC）或相关监管机构是否介入调查、预测市场监管政策动向。",
-      "nextDate": "2027-01-15",
-      "sources": [
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+          "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf"
+        },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "通过分析师视角，聚焦地缘政治事件与金融衍生品、预测市场之间的异常资金流动与违规嫌疑。",
-          "claim": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits 'into the wind,' analyst says",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+          "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
         }
       ]
     },
     {
-      "id": "VERITAS-20261229-06",
+      "id": "auto-2026-12-30-3",
       "domain": "tech",
-      "date": "2026-12-29",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "谷歌安全漏洞：测试环境中Gemini AI模型部分源代码遭攻击者窃取",
-      "consensus": "谷歌在监管文件中披露，上周有攻击者利用员工凭证从测试环境中盗取了其两款主流Gemini AI模型的底层代码。",
-      "divergence": "科技产业界担忧大模型商业机密与核心资产的供应链安全，谷歌则强调漏洞发生于隔离环境并正加固身份验证机制。",
-      "watchlist": "大模型厂商的代码安全审计、是否引发同类AI企业的安全整改潮。",
-      "nextDate": "2027-01-08",
+      "date": "2026-12-30",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Cuba backlash puts distance between US and European allies",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World、TechCrunch 等 5 家独立信源交叉报道。核心动态：The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its a",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+        },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "从科技巨头企业风险与合规角度，披露AI资产遭网络攻击的细节。",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "President Trump received information from Israeli intelligence that indicated Iran had delivered drones to Cuba, which they could use to attack the U.S.",
+          "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-30-4",
+      "domain": "geopolitics",
+      "date": "2026-12-30",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World、TechCrunch 等 5 家独立信源交叉报道。核心动态：Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-30-5",
+      "domain": "tech",
+      "date": "2026-12-30",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、NPR World 等 4 家独立信源交叉报道。核心动态：The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official ",
+          "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-30-6",
+      "domain": "tech",
+      "date": "2026-12-30",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+          "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Two-mile Antelope Reef runway would allow Beijing to control strategic waterway and ‘coerce Vietnam’, experts say China is on track to complete a runway in 2027 on a large island military base in the disputed South China",
+          "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-30-7",
+      "domain": "geopolitics",
+      "date": "2026-12-30",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "consensus": "该事件已获 BBC World、The Guardian World、CNBC World 等 3 家独立信源交叉报道。核心动态：After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have bee",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-30-8",
+      "domain": "tech",
+      "date": "2026-12-30",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "consensus": "该事件已获 BBC World、NPR World 等 2 家独立信源交叉报道。核心动态：The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief"
+        }
+      ]
+    },
+    {
+      "id": "auto-2026-12-30-9",
+      "domain": "tech",
+      "date": "2026-12-30",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "consensus": "该事件已获 BBC World、CNBC World 等 2 家独立信源交叉报道。核心动态：The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
           "claim": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
           "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
         }
       ]
     },
     {
-      "id": "VERITAS-20261229-07",
+      "id": "auto-2026-12-30-10",
       "domain": "tech",
-      "date": "2026-12-29",
-      "divergenceLevel": "low",
-      "divergenceScore": 45,
-      "title": "人形机器人商业前景展望：小鹏汽车CEO称机器人业务利润有望超越汽车制造",
-      "consensus": "小鹏汽车创始人兼CEO何小鹏在接受采访时表示，预计公司未来的人形机器人业务所带来的利润将超过传统的汽车制造业务。",
-      "divergence": "车企跨界人形机器人赛道的商业化路线图在行业内引发讨论，传统汽车投资者持审慎态度，而具身智能投资者看好其长期估值空间。",
-      "watchlist": "小鹏汽车及其他车企在人形机器人领域的量产时间表与技术落地。",
-      "nextDate": "2027-01-20",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "聚焦自动驾驶与车企巨头向具身智能（人形机器人）战略延伸的产业趋势。",
-          "claim": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-20261229-08",
-      "domain": "climate",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "核能初创企业转型：小型模块化反应堆（SMR）正朝着“超大型化”演进",
-      "consensus": "面对成本与经济性挑战，核能初创企业正试图通过扩大小型模块化反应堆（SMR）的规模来寻求成本优势。",
-      "divergence": "业内对于“SMR是否越做越大将失去原本模块化优势”存在激烈争论，部分专家认为此举背离初衷，而资本方则支持以规模化摊薄研发建造成本。",
-      "watchlist": "核能初创企业的下一代反应堆设计方案及监管审批进展。",
-      "nextDate": "2027-02-01",
+      "divergenceScore": 75,
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "Tue, 29 Dec 2026",
-          "framing": "分析清洁能源赛道中核能初创公司在技术路径上的路线修正与成本博弈。",
-          "claim": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage",
-          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2026-12-30",
+          "framing": "一手报道对照",
+          "claim": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
         }
       ]
     }
