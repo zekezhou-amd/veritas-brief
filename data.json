@@ -1,395 +1,199 @@
 {
-  "updatedAt": "2026-12-31 02:03",
+  "updatedAt": "2026-12-31 13:10",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "rss-clustered",
-  "scannedArticles": 108,
+  "mode": "ai-synthesized",
+  "scannedArticles": 107,
   "stories": [
     {
-      "id": "auto-2026-12-31-1",
-      "domain": "tech",
+      "id": "veritas-20261231-01",
+      "domain": "trade",
       "date": "2026-12-31",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 6 家独立信源交叉报道。核心动态：Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceLevel": "medium",
+      "divergenceScore": 65,
+      "title": "美国签署立法禁止中国汽车进入美国市场",
+      "consensus": "美国正式通过并签署立法，出于国家安全与本土就业考量，全面禁止中国汽车进入美国市场，成为近年来华盛顿针对汽车行业最大的单边限制动作之一。",
+      "divergence": "部分国际贸易观察人士担忧，此举可能进一步加剧全球汽车供应链的割裂，并引发潜在的贸易摩擦与后续反制措施。",
+      "watchlist": "后续中国商务部反制回应、其他西方盟友是否跟进出台类似禁令、对全球汽车供应链的实质影响。",
+      "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty ",
-          "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
-          "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
-        },
+          "framing": "强调华盛顿基于国家安全与就业考量采取的标志性汽车产业限制措施",
+          "claim": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "veritas-20261231-02",
+      "domain": "trade",
+      "date": "2026-12-31",
+      "divergenceLevel": "low",
+      "divergenceScore": 40,
+      "title": "预测市场运营商 Kalshi 因违反华盛顿州博彩法禁令被判藐视法庭",
+      "consensus": "Kalshi 成为首家因违反州博彩法禁令而被实施制裁的预测市场运营商，面临法律合规层面的重大打击。",
+      "divergence": "市场对于预测市场究竟应被归类为金融衍生品还是受严格限制的博彩业存在长期争论，司法裁决的尺度在各州之间不尽相同。",
+      "watchlist": "Kalshi 的上诉进展、美国其他州对预测市场的监管收紧情况。",
+      "nextDate": "2027-01-20",
+      "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
-          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-          "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/"
+          "framing": "关注预测市场面临的合规风暴与首例州级司法制裁",
+          "claim": "Kalshi held in contempt for violating Washington state gambling law injunction",
+          "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html"
         }
       ]
     },
     {
-      "id": "auto-2026-12-31-2",
-      "domain": "geopolitics",
-      "date": "2026-12-31",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World 等 4 家独立信源交叉报道。核心动态：Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing wide",
-          "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Former Prime Minister Sheikh Hasina's attempt to return to Bangladesh from India has galvanized her supporters. But it is yet to be seen whether it will shake up Bangladeshi politics.",
-          "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-3",
-      "domain": "tech",
-      "date": "2026-12-31",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "consensus": "该事件已获 BBC World、The Guardian World、CNBC World、TechCrunch 等 4 家独立信源交叉报道。核心动态：The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost ",
-          "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-4",
-      "domain": "tech",
-      "date": "2026-12-31",
-      "divergenceLevel": "high",
-      "divergenceScore": 92,
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "consensus": "该事件已获 BBC World、The Guardian World、NPR World、CNBC World 等 4 家独立信源交叉报道。核心动态：The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
-        },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-5",
+      "id": "veritas-20261231-03",
       "domain": "macro",
+      "date": "2026-12-31",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "美联储12月会议纪要凸显鹰派立场，2027年开局面临动荡考验",
+      "consensus": "美联储最新公布的12月会议纪要显示政策制定者保持鹰派立场，叠加股市年末连跌行情，令2027年初的宏观金融市场承压。",
+      "divergence": "华尔街分析师对2027年初的流动性与降息路径预期出现分歧，部分机构担忧“死叉”与缺乏节日行情预示着宏观经济复苏势头将放缓。",
+      "watchlist": "2027年1月初的非农就业数据、美联储官员对通胀与利率走向的最新表态。",
+      "nextDate": "2027-01-08",
+      "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-31",
+          "framing": "强调美联储会议纪要的鹰派基调及华尔街对2027年初市场的谨慎防御",
+          "claim": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
+          "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+        }
+      ]
+    },
+    {
+      "id": "veritas-20261231-04",
+      "domain": "macro",
+      "date": "2026-12-31",
+      "divergenceLevel": "low",
+      "divergenceScore": 30,
+      "title": "2026年加密货币黑客盗窃案损失创新高，总额飙升至100亿美元",
+      "consensus": "2026年全球加密货币因黑客攻击造成的损失较往年大幅激增，整体被盗金额达100亿美元左右，暴露出数字资产行业的安全漏洞。",
+      "divergence": "行业安全机构与交易所对于如何建立跨平台追索机制及监管责任的划分存在不同观点。",
+      "watchlist": "各大主流加密交易所的合规与安全升级措施、监管机构对加密资产托管的立法动向。",
+      "nextDate": "2027-01-31",
+      "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2026-12-31",
+          "framing": "聚焦加密货币安全隐患与盗窃案总额的大幅飙升",
+          "claim": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "veritas-20261231-05",
+      "domain": "tech",
+      "date": "2026-12-31",
+      "divergenceLevel": "low",
+      "divergenceScore": 25,
+      "title": "人工智能技术持续爆发，2026年全球涌现近190家AI独角兽企业",
+      "consensus": "在人工智能投资热潮的推动下，2026年全球范围内新晋诞生了近190家独角兽初创企业，显示出AI赛道强劲的产业吸引力。",
+      "divergence": "市场对于部分AI初创企业的估值泡沫以及能否实现商业化变现存在隐忧。",
+      "watchlist": "2027年一级市场对AI初创企业的融资热度、重点AI应用商业化落地成果。",
+      "nextDate": "2027-01-15",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2026-12-31",
+          "framing": "总结2026年AI投资热潮与独角兽企业爆发式增长的趋势",
+          "claim": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        }
+      ]
+    },
+    {
+      "id": "veritas-20261231-06",
+      "domain": "climate",
+      "date": "2026-12-31",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "伊拉克中央沼泽在经历多年干旱后迎来水源回归与生态恢复",
+      "consensus": "经过长达五年的严重干旱，伊拉克中央沼泽的水源近期开始恢复，当地居民、水牛以及候鸟群正逐步重返家园。",
+      "divergence": "环保专家警告称，水资源的长期可持续性仍取决于上游水坝调控及区域气候变化的长期演变，短期回水不代表根本性脱离水危机。",
+      "watchlist": "区域水资源管理政策、未来季节性降水及气温变化对湿地生态的持续影响。",
+      "nextDate": "2027-03-31",
+      "sources": [
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2026-12-30",
+          "framing": "关注伊拉克沼泽地在干旱多年后的生态回归与人类社区重建",
+          "claim": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well.",
+          "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+        }
+      ]
+    },
+    {
+      "id": "veritas-20261231-07",
+      "domain": "geopolitics",
       "date": "2026-12-31",
       "divergenceLevel": "high",
       "divergenceScore": 85,
-      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-      "consensus": "该事件已获 Al Jazeera、DW World、TechCrunch 等 3 家独立信源交叉报道。核心动态：The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "title": "特朗普考虑对伊朗实施新一轮重大打击，地缘紧张局势推升油价飙升",
+      "consensus": "受美国总统特朗普考虑对伊朗实施重大军事打击的报道影响，国际油价创下5年来最大年度涨幅，中东局势再度陷入高度紧张。",
+      "divergence": "西方主流媒体与中东观察家对于美方最终诉诸军事行动的概率判断存在差异，伊朗官方则强硬回应称已“箭在弦上”。",
+      "watchlist": "美国中东军事部署动态、伊朗官方后续安全动向及国际原油市场波动。",
+      "nextDate": "2027-01-05",
       "sources": [
-        {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
-          "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-          "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-          "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-6",
-      "domain": "tech",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no s",
-          "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-7",
-      "domain": "geopolitics",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "consensus": "该事件已获 BBC World、CNBC World 等 2 家独立信源交叉报道。核心动态：The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Trump signed legislation Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security and job concerns.",
-          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+          "framing": "从油价与地缘冲突关联角度报道美伊关系的骤然紧张",
+          "claim": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        },
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2026-12-31",
+          "framing": "交叉印证伊朗警告及油价大涨的突发地缘危机背景",
+          "claim": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "auto-2026-12-31-8",
+      "id": "veritas-20261231-08",
       "domain": "geopolitics",
       "date": "2026-12-31",
       "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "consensus": "该事件已获 BBC World、Al Jazeera 等 2 家独立信源交叉报道。核心动态：Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
+      "divergenceScore": 60,
+      "title": "俄乌开启元旦短期停火并进行大规模战俘交换",
+      "consensus": "俄罗斯与乌克兰在跨年之际开启为期两天的短期停火，并顺利进行了数百名战俘的交换，尽管零星交火指控仍存，停火协议总体维持。",
+      "divergence": "双方对停火期间是否存在违约行为各执一词，且对于元旦后长期政治与军事僵局的打破缺乏实质性共识。",
+      "watchlist": "停火期满后的前线战事走向、后续是否会延长或开启新一轮节日停火。",
+      "nextDate": "2027-01-03",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          "framing": "报道俄乌元旦期间的战俘交换及48小时停火执行情况",
+          "claim": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera",
-          "type": "中东与全球视角",
+          "name": "NPR World",
+          "type": "美国公共媒体",
           "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-9",
-      "domain": "geopolitics",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-      "consensus": "该事件已获 BBC World、The Guardian World 等 2 家独立信源交叉报道。核心动态：There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congole",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-        }
-      ]
-    },
-    {
-      "id": "auto-2026-12-31-10",
-      "domain": "tech",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 75,
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "consensus": "该事件已获 BBC World、TechCrunch 等 2 家独立信源交叉报道。核心动态：Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
-      "watchlist": "建议点击各信源卡片核对一手原文更新。",
-      "nextDate": "下轮自动刷新",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "2026-12-31",
-          "framing": "一手报道对照",
-          "claim": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+          "framing": "交叉印证两日停火框架及其伴随的战俘交换行动",
+          "claim": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time.",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
         }
       ]
     }
