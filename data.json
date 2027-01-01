@@ -1,199 +1,215 @@
 {
-  "updatedAt": "2026-12-31 13:10",
+  "updatedAt": "2027-01-01 02:34",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 107,
+  "scannedArticles": 106,
   "stories": [
     {
-      "id": "veritas-20261231-01",
+      "id": "VERITAS-2027-001",
       "domain": "trade",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "美国签署立法禁止中国汽车进入美国市场",
-      "consensus": "美国正式通过并签署立法，出于国家安全与本土就业考量，全面禁止中国汽车进入美国市场，成为近年来华盛顿针对汽车行业最大的单边限制动作之一。",
-      "divergence": "部分国际贸易观察人士担忧，此举可能进一步加剧全球汽车供应链的割裂，并引发潜在的贸易摩擦与后续反制措施。",
-      "watchlist": "后续中国商务部反制回应、其他西方盟友是否跟进出台类似禁令、对全球汽车供应链的实质影响。",
+      "date": "2027-01-01",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "特朗普将对加拿大汽车关税提高至35%",
+      "consensus": "美国白宫宣布对加拿大汽车加征关税至35%，此举将对北美汽车供应链造成重大冲击。",
+      "divergence": "美方坚称此举是针对加拿大破坏美国国家安全的单边回应；而行业专家和加方则警告这将严重扰乱全球第二大汽车制造板块，加剧区域贸易摩擦。",
+      "watchlist": "加拿大政府的反制措施、北美汽车制造商的供应链调整以及后续美加经贸谈判进展。",
       "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "强调华盛顿基于国家安全与就业考量采取的标志性汽车产业限制措施",
-          "claim": "Trump signs legislation to ban Chinese cars from US market",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "veritas-20261231-02",
-      "domain": "trade",
-      "date": "2026-12-31",
-      "divergenceLevel": "low",
-      "divergenceScore": 40,
-      "title": "预测市场运营商 Kalshi 因违反华盛顿州博彩法禁令被判藐视法庭",
-      "consensus": "Kalshi 成为首家因违反州博彩法禁令而被实施制裁的预测市场运营商，面临法律合规层面的重大打击。",
-      "divergence": "市场对于预测市场究竟应被归类为金融衍生品还是受严格限制的博彩业存在长期争论，司法裁决的尺度在各州之间不尽相同。",
-      "watchlist": "Kalshi 的上诉进展、美国其他州对预测市场的监管收紧情况。",
-      "nextDate": "2027-01-20",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-31",
-          "framing": "关注预测市场面临的合规风暴与首例州级司法制裁",
-          "claim": "Kalshi held in contempt for violating Washington state gambling law injunction",
-          "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html"
+          "date": "Thu, 31 Dec 2026",
+          "framing": "聚焦国家安全与政策动机",
+          "claim": "特朗普将加拿大汽车关税提升至35%以回应所谓损害美国国家安全的行为。",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        },
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "聚焦产业与贸易战升级后果",
+          "claim": "专家警告关税将严重扰乱仅次于中国的全球第二大汽车板块。",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "veritas-20261231-03",
+      "id": "VERITAS-2027-002",
       "domain": "macro",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "美联储12月会议纪要凸显鹰派立场，2027年开局面临动荡考验",
-      "consensus": "美联储最新公布的12月会议纪要显示政策制定者保持鹰派立场，叠加股市年末连跌行情，令2027年初的宏观金融市场承压。",
-      "divergence": "华尔街分析师对2027年初的流动性与降息路径预期出现分歧，部分机构担忧“死叉”与缺乏节日行情预示着宏观经济复苏势头将放缓。",
-      "watchlist": "2027年1月初的非农就业数据、美联储官员对通胀与利率走向的最新表态。",
+      "divergenceScore": 60,
+      "title": "2027全球宏观交易开局不利：缺乏圣诞行情与死叉压顶",
+      "consensus": "全球资本市场在2027年初迎来严峻考验，投资者普遍面临缺乏明确方向的艰难开局。",
+      "divergence": "部分市场分析担忧技术形态（死叉）将引发抛售，而政策面与地缘不确定性则加剧了多空分歧。",
+      "watchlist": "1月4日至8日当周的市场开盘表现及宏观流动性变化。",
       "nextDate": "2027-01-08",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-31",
-          "framing": "强调美联储会议纪要的鹰派基调及华尔街对2027年初市场的谨慎防御",
-          "claim": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
-          "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+          "date": "Thu, 31 Dec 2026",
+          "framing": "宏观市场情绪与技术面风险",
+          "claim": "2027年交易开局严峻，缺乏常规上涨行情并遭遇死叉形态。",
+          "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
         }
       ]
     },
     {
-      "id": "veritas-20261231-04",
-      "domain": "macro",
-      "date": "2026-12-31",
+      "id": "VERITAS-2027-003",
+      "domain": "tech",
+      "date": "2027-01-01",
       "divergenceLevel": "low",
       "divergenceScore": 30,
-      "title": "2026年加密货币黑客盗窃案损失创新高，总额飙升至100亿美元",
-      "consensus": "2026年全球加密货币因黑客攻击造成的损失较往年大幅激增，整体被盗金额达100亿美元左右，暴露出数字资产行业的安全漏洞。",
-      "divergence": "行业安全机构与交易所对于如何建立跨平台追索机制及监管责任的划分存在不同观点。",
-      "watchlist": "各大主流加密交易所的合规与安全升级措施、监管机构对加密资产托管的立法动向。",
+      "title": "2026年AI狂热催生近190家新独角兽企业",
+      "consensus": "在人工智能投资热潮的推动下，2026年全球涌现了近190家初创独角兽公司。",
+      "divergence": "市场在狂热追捧的同时，也伴随着对AI泡沫破裂及部分项目倒闭（AI墓地现象）的隐忧。",
+      "watchlist": "2027年风险投资对AI初创企业的后续估值调整及上市情况。",
       "nextDate": "2027-01-31",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "2026-12-31",
-          "framing": "聚焦加密货币安全隐患与盗窃案总额的大幅飙升",
-          "claim": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
-        }
-      ]
-    },
-    {
-      "id": "veritas-20261231-05",
-      "domain": "tech",
-      "date": "2026-12-31",
-      "divergenceLevel": "low",
-      "divergenceScore": 25,
-      "title": "人工智能技术持续爆发，2026年全球涌现近190家AI独角兽企业",
-      "consensus": "在人工智能投资热潮的推动下，2026年全球范围内新晋诞生了近190家独角兽初创企业，显示出AI赛道强劲的产业吸引力。",
-      "divergence": "市场对于部分AI初创企业的估值泡沫以及能否实现商业化变现存在隐忧。",
-      "watchlist": "2027年一级市场对AI初创企业的融资热度、重点AI应用商业化落地成果。",
-      "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "2026-12-31",
-          "framing": "总结2026年AI投资热潮与独角兽企业爆发式增长的趋势",
-          "claim": "Nearly 190 new unicorns were minted in 2026 — here they are",
-          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+          "date": "Thu, 31 Dec 2026",
+          "framing": "资本与产业生态回顾",
+          "claim": "2026年受AI驱动，全球诞生了近190家新独角兽。",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-2026-here-they-are/"
         }
       ]
     },
     {
-      "id": "veritas-20261231-06",
+      "id": "VERITAS-2027-004",
       "domain": "climate",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "伊拉克中央沼泽在经历多年干旱后迎来水源回归与生态恢复",
-      "consensus": "经过长达五年的严重干旱，伊拉克中央沼泽的水源近期开始恢复，当地居民、水牛以及候鸟群正逐步重返家园。",
-      "divergence": "环保专家警告称，水资源的长期可持续性仍取决于上游水坝调控及区域气候变化的长期演变，短期回水不代表根本性脱离水危机。",
-      "watchlist": "区域水资源管理政策、未来季节性降水及气温变化对湿地生态的持续影响。",
-      "nextDate": "2027-03-31",
+      "date": "2027-01-01",
+      "divergenceLevel": "high",
+      "divergenceScore": 75,
+      "title": "数十年最强厄尔尼诺现象蓄势待发，2027粮价与航运成本面临飙升",
+      "consensus": "自1950年以来最强烈的厄尔尼诺现象预计将在2027年爆发，对全球农作物生产和货运路线造成干扰。",
+      "divergence": "财经媒体与气象机构警告其对供应链及通胀的巨大推升作用，而部分地区则迎来局部水资源恢复（如伊拉克沼泽）。",
+      "watchlist": "全球主要粮食产区气候变化及海运价格指数变动。",
+      "nextDate": "2027-02-01",
       "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "大宗商品与供应链通胀风险",
+          "claim": "最强厄尔尼诺将推高2027年的航运和食品价格。",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+        },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-30",
-          "framing": "关注伊拉克沼泽地在干旱多年后的生态回归与人类社区重建",
-          "claim": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well.",
+          "date": "Wed, 30 Dec 2026",
+          "framing": "生态局部变化视角",
+          "claim": "伊拉克中央沼泽等地区在经历多年干旱后水资源开始回归。",
           "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
         }
       ]
     },
     {
-      "id": "veritas-20261231-07",
+      "id": "VERITAS-2027-005",
       "domain": "geopolitics",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "特朗普考虑对伊朗实施新一轮重大打击，地缘紧张局势推升油价飙升",
-      "consensus": "受美国总统特朗普考虑对伊朗实施重大军事打击的报道影响，国际油价创下5年来最大年度涨幅，中东局势再度陷入高度紧张。",
-      "divergence": "西方主流媒体与中东观察家对于美方最终诉诸军事行动的概率判断存在差异，伊朗官方则强硬回应称已“箭在弦上”。",
-      "watchlist": "美国中东军事部署动态、伊朗官方后续安全动向及国际原油市场波动。",
-      "nextDate": "2027-01-05",
+      "divergenceScore": 90,
+      "title": "美伊关系持续对峙与油价飙升：华盛顿是否对伊朗动武引发猜测",
+      "consensus": "围绕伊朗政策与地区安全，美伊紧张局势在跨年之际持续升级，推动国际油价创下5年来最大年度涨幅。",
+      "divergence": "美媒报道特朗普考虑对伊朗进行重大打击，特朗普本人则公开表示“没有迫在眉睫的行动”，但伊朗警告已“箭在弦上”。分析人士对2027年局势能否缓和存在高度分歧。",
+      "watchlist": "美军在中东的军事部署、国际油价走势及多方安全会谈。",
+      "nextDate": "2027-01-10",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "2026-12-31",
-          "framing": "从油价与地缘冲突关联角度报道美伊关系的骤然紧张",
-          "claim": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+          "date": "Thu, 31 Dec 2026",
+          "framing": "能源市场与军事冲突风险",
+          "claim": "由于特朗普考虑对伊朗实施新打击，油价录得5年来最大年度涨幅。",
           "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
         },
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "交叉印证伊朗警告及油价大涨的突发地缘危机背景",
-          "claim": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          "date": "Fri, 01 Jan 2027",
+          "framing": "外交与官方表态交叉印证",
+          "claim": "特朗普回应打击传闻称“暂无迫在眉睫计划”，但指责德黑兰“不守规矩”，德黑兰称已准备好对抗。",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "veritas-20261231-08",
+      "id": "VERITAS-2027-006",
       "domain": "geopolitics",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "俄乌开启元旦短期停火并进行大规模战俘交换",
-      "consensus": "俄罗斯与乌克兰在跨年之际开启为期两天的短期停火，并顺利进行了数百名战俘的交换，尽管零星交火指控仍存，停火协议总体维持。",
-      "divergence": "双方对停火期间是否存在违约行为各执一词，且对于元旦后长期政治与军事僵局的打破缺乏实质性共识。",
-      "watchlist": "停火期满后的前线战事走向、后续是否会延长或开启新一轮节日停火。",
-      "nextDate": "2027-01-03",
+      "divergenceScore": 65,
+      "title": "克什米尔雪崩造成重大人员伤亡，救援与治理争议引发关注",
+      "consensus": "喜马拉雅克什米尔地区发生严重雪崩，掩埋偏远村庄，造成数十人遇难及失踪。",
+      "divergence": "印度官方通报与媒体救援进展在死亡数字上略有差异（部分信源称65人死亡），当地居民批评政府救援反应迟缓、基础设施落后。",
+      "watchlist": "搜救工作的进展及地方政府对灾后安置的应对。",
+      "nextDate": "2027-01-05",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "2026-12-31",
-          "framing": "报道俄乌元旦期间的战俘交换及48小时停火执行情况",
-          "claim": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "date": "Fri, 01 Jan 2027",
+          "framing": "灾情通报与救援难度",
+          "claim": "Gurez山谷雪崩造成40多人死亡，数十人失踪，救援进入第二天。",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NPR World",
           "type": "美国公共媒体",
-          "date": "2026-12-31",
-          "framing": "交叉印证两日停火框架及其伴随的战俘交换行动",
-          "claim": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time.",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+          "date": "Thu, 31 Dec 2026",
+          "framing": "伤亡数据更新",
+          "claim": "印度官员表示，喜马拉雅克什米尔雪崩已造成至少65人死亡。",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2027-007",
+      "domain": "geopolitics",
+      "date": "2027-01-01",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "尼日尔少数阿拉伯族裔因大规模驱逐令被迫逃离",
+      "consensus": "面对尼日尔军政府下达的驱逐令，数万名少数族裔阿拉伯游牧民在期限前逃离，面临沦为无国籍人士的风险。",
+      "divergence": "人权组织强烈谴责该驱逐令“非法”，而军政府则坚持其国家安全与治理立场。",
+      "watchlist": "联合国及国际人权机构对尼日尔难民人道主义危机的干预。",
+      "nextDate": "2027-01-15",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Thu, 31 Dec 2026",
+          "framing": "人道主义危机与人权批评",
+          "claim": "数万名少数族裔阿拉伯人在最后期限前逃离尼日尔，人权组织指责军政府驱逐令非法。",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2027-008",
+      "domain": "geopolitics",
+      "date": "2027-01-01",
+      "divergenceLevel": "medium",
+      "divergenceScore": 50,
+      "title": "巴基斯坦俾路支省军事哨所遭袭，导致重大人员伤亡",
+      "consensus": "巴基斯坦军方证实，俾路支省及阿富汗边境省份发生武装冲突，导致大量武装分子和士兵伤亡。",
+      "divergence": "军方通报强调反恐战果与安全防御，而地方反叛势力的诉求与安全局势的长期化构成持续地缘威胁。",
+      "watchlist": "巴基斯坦南部边境地区安全态势及反恐清剿行动。",
+      "nextDate": "2027-01-10",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2026-12-31T21:01",
+          "framing": "南亚安全与反恐局势",
+          "claim": "巴基斯坦军方称俾路支省冲突导致45名武装分子和23名士兵身亡。",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
         }
       ]
     }
