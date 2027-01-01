@@ -1,141 +1,117 @@
 {
-  "updatedAt": "2027-01-01 02:34",
+  "updatedAt": "2027-01-01 13:32",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 106,
+  "scannedArticles": 108,
   "stories": [
     {
       "id": "VERITAS-2027-001",
       "domain": "trade",
-      "date": "2027-01-01",
+      "date": "2026-12-31",
       "divergenceLevel": "high",
       "divergenceScore": 85,
-      "title": "特朗普将对加拿大汽车关税提高至35%",
-      "consensus": "美国白宫宣布对加拿大汽车加征关税至35%，此举将对北美汽车供应链造成重大冲击。",
-      "divergence": "美方坚称此举是针对加拿大破坏美国国家安全的单边回应；而行业专家和加方则警告这将严重扰乱全球第二大汽车制造板块，加剧区域贸易摩擦。",
-      "watchlist": "加拿大政府的反制措施、北美汽车制造商的供应链调整以及后续美加经贸谈判进展。",
+      "title": "美国将加拿大汽车关税提升至35%",
+      "consensus": "白宫以国家安全受加拿大政策破坏为由，宣布将对加汽车关税大幅提高至35%。",
+      "divergence": "贸易伙伴对美方单边加征关税的合理性提出强烈质疑，供应链成本预期将剧烈震荡。",
+      "watchlist": "加拿大政府的反制措施、汽车供应链价格波动及美加贸易谈判进展",
       "nextDate": "2027-01-15",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Thu, 31 Dec 2026",
-          "framing": "聚焦国家安全与政策动机",
-          "claim": "特朗普将加拿大汽车关税提升至35%以回应所谓损害美国国家安全的行为。",
+          "framing": "聚焦美国国家安全借口与关税落地细节",
+          "claim": "Trump hikes Canada auto tariffs to 35%",
           "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "聚焦产业与贸易战升级后果",
-          "claim": "专家警告关税将严重扰乱仅次于中国的全球第二大汽车板块。",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "VERITAS-2027-002",
-      "domain": "macro",
+      "domain": "trade",
       "date": "2027-01-01",
       "divergenceLevel": "medium",
       "divergenceScore": 60,
-      "title": "2027全球宏观交易开局不利：缺乏圣诞行情与死叉压顶",
-      "consensus": "全球资本市场在2027年初迎来严峻考验，投资者普遍面临缺乏明确方向的艰难开局。",
-      "divergence": "部分市场分析担忧技术形态（死叉）将引发抛售，而政策面与地缘不确定性则加剧了多空分歧。",
-      "watchlist": "1月4日至8日当周的市场开盘表现及宏观流动性变化。",
+      "title": "日本寻求建立自主稀土供应链以打破中国主导地位",
+      "consensus": "面对中方在领土与安全议题上的强硬立场，日本正积极推进国内工业级稀土供应链建设。",
+      "divergence": "外界对于日本是否具备在短期内摆脱对华稀土依赖的技术与资本实力存在分歧。",
+      "watchlist": "日本稀土替代项目的资金落实、技术突破及中日外交摩擦演变",
+      "nextDate": "2027-02-01",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-01T12:00",
+          "framing": "从地缘与供应链安全角度评估日本战略转向",
+          "claim": "Can Japan break China's grip on rare earths?",
+          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "VERITAS-2027-003",
+      "domain": "macro",
+      "date": "2026-12-31",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "全球金融市场迎艰难开局：缺乏“圣诞老人行情”叠加死叉压顶",
+      "consensus": "由于缺乏年末上涨行情并出现技术性死叉，2027年开局面临严峻的宏观经济与市场压力。",
+      "divergence": "分析师对美联储后续政策路径及实体经济衰退风险的悲观与乐观预期交织。",
+      "watchlist": "2027年首周全球股市表现、央行流动性释放及宏观经济数据",
       "nextDate": "2027-01-08",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Thu, 31 Dec 2026",
-          "framing": "宏观市场情绪与技术面风险",
-          "claim": "2027年交易开局严峻，缺乏常规上涨行情并遭遇死叉形态。",
+          "framing": "强调市场技术面劣势与投资者对新年宏观不确定性的担忧",
+          "claim": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
           "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
         }
       ]
     },
     {
-      "id": "VERITAS-2027-003",
+      "id": "VERITAS-2027-004",
       "domain": "tech",
-      "date": "2027-01-01",
-      "divergenceLevel": "low",
-      "divergenceScore": 30,
-      "title": "2026年AI狂热催生近190家新独角兽企业",
-      "consensus": "在人工智能投资热潮的推动下，2026年全球涌现了近190家初创独角兽公司。",
-      "divergence": "市场在狂热追捧的同时，也伴随着对AI泡沫破裂及部分项目倒闭（AI墓地现象）的隐忧。",
-      "watchlist": "2027年风险投资对AI初创企业的后续估值调整及上市情况。",
-      "nextDate": "2027-01-31",
+      "date": "2026-12-31",
+      "divergenceLevel": "high",
+      "divergenceScore": 75,
+      "title": "人工智能展现颠覆性数学创新，专家直呼诡异",
+      "consensus": "AI系统开始自主推导并生成传统数学家感到陌生且奇异的全新数学概念与逻辑。",
+      "divergence": "学术界对AI生成的数学逻辑是具有真正创造性还是仅为算法概率拟合存在激烈争论。",
+      "watchlist": "数学界对AI新发现的同行评议、底层模型架构的演进",
+      "nextDate": "2027-02-15",
       "sources": [
         {
           "name": "TechCrunch",
           "type": "科技与产业",
           "date": "Thu, 31 Dec 2026",
-          "framing": "资本与产业生态回顾",
-          "claim": "2026年受AI驱动，全球诞生了近190家新独角兽。",
-          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-2026-here-they-are/"
+          "framing": "聚焦前沿AI展现出的独立认知能力与行业震撼",
+          "claim": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
         }
       ]
     },
     {
-      "id": "VERITAS-2027-004",
+      "id": "VERITAS-2027-005",
       "domain": "climate",
       "date": "2027-01-01",
       "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "数十年最强厄尔尼诺现象蓄势待发，2027粮价与航运成本面临飙升",
-      "consensus": "自1950年以来最强烈的厄尔尼诺现象预计将在2027年爆发，对全球农作物生产和货运路线造成干扰。",
-      "divergence": "财经媒体与气象机构警告其对供应链及通胀的巨大推升作用，而部分地区则迎来局部水资源恢复（如伊拉克沼泽）。",
-      "watchlist": "全球主要粮食产区气候变化及海运价格指数变动。",
+      "divergenceScore": 80,
+      "title": "史上最强厄尔尼诺现象预计将推高2027年全球航运与食品价格",
+      "consensus": "自1950年以来最强烈的厄尔尼诺现象将严重干扰农作物生产并打乱货运路线。",
+      "divergence": "各国对极端天气造成的通胀持续时间及全球供应链韧性的应对评估存在差异。",
+      "watchlist": "农业主产区气候变化、国际粮价指数及海运航线运费波动",
       "nextDate": "2027-02-01",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Fri, 01 Jan 2027",
-          "framing": "大宗商品与供应链通胀风险",
-          "claim": "最强厄尔尼诺将推高2027年的航运和食品价格。",
+          "framing": "分析气候危机如何向宏观通胀和供应链成本传导",
+          "claim": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
           "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Wed, 30 Dec 2026",
-          "framing": "生态局部变化视角",
-          "claim": "伊拉克中央沼泽等地区在经历多年干旱后水资源开始回归。",
-          "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2027-005",
-      "domain": "geopolitics",
-      "date": "2027-01-01",
-      "divergenceLevel": "high",
-      "divergenceScore": 90,
-      "title": "美伊关系持续对峙与油价飙升：华盛顿是否对伊朗动武引发猜测",
-      "consensus": "围绕伊朗政策与地区安全，美伊紧张局势在跨年之际持续升级，推动国际油价创下5年来最大年度涨幅。",
-      "divergence": "美媒报道特朗普考虑对伊朗进行重大打击，特朗普本人则公开表示“没有迫在眉睫的行动”，但伊朗警告已“箭在弦上”。分析人士对2027年局势能否缓和存在高度分歧。",
-      "watchlist": "美军在中东的军事部署、国际油价走势及多方安全会谈。",
-      "nextDate": "2027-01-10",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "能源市场与军事冲突风险",
-          "claim": "由于特朗普考虑对伊朗实施新打击，油价录得5年来最大年度涨幅。",
-          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-        },
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "外交与官方表态交叉印证",
-          "claim": "特朗普回应打击传闻称“暂无迫在眉睫计划”，但指责德黑兰“不守规矩”，德黑兰称已准备好对抗。",
-          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -143,29 +119,29 @@
       "id": "VERITAS-2027-006",
       "domain": "geopolitics",
       "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "克什米尔雪崩造成重大人员伤亡，救援与治理争议引发关注",
-      "consensus": "喜马拉雅克什米尔地区发生严重雪崩，掩埋偏远村庄，造成数十人遇难及失踪。",
-      "divergence": "印度官方通报与媒体救援进展在死亡数字上略有差异（部分信源称65人死亡），当地居民批评政府救援反应迟缓、基础设施落后。",
-      "watchlist": "搜救工作的进展及地方政府对灾后安置的应对。",
+      "divergenceLevel": "high",
+      "divergenceScore": 90,
+      "title": "美伊关系持续剑拔弩张：美酝酿对伊打击，英国撤离部分使馆人员",
+      "consensus": "美军正考虑对伊朗采取新的军事打击行动，英国已宣布临时撤出驻伊朗使馆部分外交人员。",
+      "divergence": "白宫官员公开表示“无迫在眉睫的行动”，但情报流出与盟友撤员动作暗示冲突一触即发。",
+      "watchlist": "霍尔木兹海峡局势、美国国家安全团队会议决议、伊朗官方反应",
       "nextDate": "2027-01-05",
       "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "评估美伊地缘军事对峙及对油市与外交的冲击",
+          "claim": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+          "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+        },
         {
           "name": "BBC World",
           "type": "国际公共媒体",
           "date": "Fri, 01 Jan 2027",
-          "framing": "灾情通报与救援难度",
-          "claim": "Gurez山谷雪崩造成40多人死亡，数十人失踪，救援进入第二天。",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "伤亡数据更新",
-          "claim": "印度官员表示，喜马拉雅克什米尔雪崩已造成至少65人死亡。",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+          "framing": "关注英国外交部人员撤离及美方官员表态的矛盾点",
+          "claim": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -173,21 +149,29 @@
       "id": "VERITAS-2027-007",
       "domain": "geopolitics",
       "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "尼日尔少数阿拉伯族裔因大规模驱逐令被迫逃离",
-      "consensus": "面对尼日尔军政府下达的驱逐令，数万名少数族裔阿拉伯游牧民在期限前逃离，面临沦为无国籍人士的风险。",
-      "divergence": "人权组织强烈谴责该驱逐令“非法”，而军政府则坚持其国家安全与治理立场。",
-      "watchlist": "联合国及国际人权机构对尼日尔难民人道主义危机的干预。",
-      "nextDate": "2027-01-15",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "美军对古巴军事目标实施空袭引发美国内部及国际社会交锋",
+      "consensus": "美国对古巴哈瓦那造船厂等军事设施发动空袭，引发古巴强烈谴责及劳尔·卡斯特罗的反击表态。",
+      "divergence": "美国内民主党人对袭击理由及古巴“进攻性无人机项目”威胁程度提出公开质疑，古巴坚称其设备纯属防御性质。",
+      "watchlist": "美古紧张关系升级、拉美地缘政治连锁反应、美国国会听证会",
+      "nextDate": "2027-01-10",
       "sources": [
         {
-          "name": "The Guardian World",
-          "type": "国际主流媒体",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "人道主义危机与人权批评",
-          "claim": "数万名少数族裔阿拉伯人在最后期限前逃离尼日尔，人权组织指责军政府驱逐令非法。",
-          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "实地探访哈瓦那被炸毁的军事设施与造船厂",
+          "claim": "Inside Havana shipyard targeted by US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "结合美情报披露评估古巴与尼加拉瓜对中国无人机系统的依赖",
+          "claim": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
         }
       ]
     },
@@ -196,20 +180,20 @@
       "domain": "geopolitics",
       "date": "2027-01-01",
       "divergenceLevel": "medium",
-      "divergenceScore": 50,
-      "title": "巴基斯坦俾路支省军事哨所遭袭，导致重大人员伤亡",
-      "consensus": "巴基斯坦军方证实，俾路支省及阿富汗边境省份发生武装冲突，导致大量武装分子和士兵伤亡。",
-      "divergence": "军方通报强调反恐战果与安全防御，而地方反叛势力的诉求与安全局势的长期化构成持续地缘威胁。",
-      "watchlist": "巴基斯坦南部边境地区安全态势及反恐清剿行动。",
-      "nextDate": "2027-01-10",
+      "divergenceScore": 65,
+      "title": "联合国驻黎巴嫩临时部队（UNIFIL）在使命结束后开始撤离",
+      "consensus": "自1978年起充当以色列与黎巴嫩缓冲区的联合国维和部队在 mandate 到期后正式开始阶段性撤离。",
+      "divergence": "国际社会对维和部队撤出后黎以边境安全真空及全面爆发冲突的风险表示担忧。",
+      "watchlist": "黎以边境安全态势、联合国安理会后续决议及区域军事动态",
+      "nextDate": "2027-01-20",
       "sources": [
         {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2026-12-31T21:01",
-          "framing": "南亚安全与反恐局势",
-          "claim": "巴基斯坦军方称俾路支省冲突导致45名武装分子和23名士兵身亡。",
-          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "聚焦维和任务终结对中东地缘缓冲机制的历史性影响",
+          "claim": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
         }
       ]
     }
