@@ -1,215 +1,483 @@
 {
-  "updatedAt": "2027-01-02 01:50",
+  "updatedAt": "2027-01-02 11:48",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
-  "mode": "ai-synthesized",
-  "scannedArticles": 106,
+  "mode": "rss-clustered",
+  "scannedArticles": 107,
   "stories": [
     {
-      "id": "event-trade-01",
-      "domain": "trade",
-      "date": "2027-01-01",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "美国将加拿大汽车及零部件关税提升至35%",
-      "consensus": "美国白宫宣布对加拿大汽车及零部件征收35%的高额关税，此举引发了双边贸易关系的急剧紧张。",
-      "divergence": "美方坚称此举是为了应对所谓的国家安全威胁，而加拿大总理马克·卡尼（Mark Carney）则强硬回击，指责该关税全面违背了现有的自由贸易协定。",
-      "watchlist": "美加双边贸易谈判进展、加拿大报复性关税措施、北美汽车供应链成本波动。",
-      "nextDate": "2027-01-10",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "聚焦美国官方将关税归咎于国家安全威胁的强硬立场。",
-          "claim": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        },
-        {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2027-01-01T08:37",
-          "framing": "突显加拿大方面的激烈反对与法律违规指控。",
-          "claim": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
-          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "event-climate-01",
-      "domain": "climate",
-      "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "数十年来最强厄尔尼诺现象将推高2027年全球食品与航运价格",
-      "consensus": "自1950年以来最强的厄尔尼诺现象预计将在2027年全面爆发，严重破坏全球农作物生产并扰乱传统货运航线。",
-      "divergence": "部分市场分析倾向于将其视为季节性供给冲击，而供应链专家则警告其将对全球通胀造成长期、结构性的输入压力。",
-      "watchlist": "主要农产区天气状况、全球集装箱运费指数、各国食品价格通胀数据。",
-      "nextDate": "2027-01-15",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "从宏观通货膨胀与供应链成本角度进行深度预警。",
-          "claim": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
-          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
-        }
-      ]
-    },
-    {
-      "id": "event-macro-01",
-      "domain": "macro",
-      "date": "2026-12-31",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "全球金融市场面临“无圣诞行情”与死亡交叉，2027年开局艰难",
-      "consensus": "投资者正以严峻的姿态迎接2027年首周交易，市场缺乏传统节假日上涨行情，并伴随技术层面的“死亡交叉”信号。",
-      "divergence": "悲观派认为这预示着流动性收紧与经济衰退风险加剧，而部分机构则认为这仅是年底正常的技术性调整与宏观明朗前的观望。",
-      "watchlist": "1月首周全球主要股指表现、美联储及各大央行货币政策动向。",
-      "nextDate": "2027-01-08",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "评估开年宏观交易情绪与技术指标风险。",
-          "claim": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
-          "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
-        }
-      ]
-    },
-    {
-      "id": "event-tech-01",
-      "domain": "tech",
-      "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "SPAC模式在科技与机器人制造领域强势回归",
-      "consensus": "特殊目的收购公司（SPAC）在经历前期沉寂后再度成为热门融资渠道，多家机器人制造企业排队通过该路径进军公开市场。",
-      "divergence": "支持者认为SPAC为硬件与硬科技初创企业提供了高效融资通道，监管及市场观察人士则担忧其可能带来估值泡沫与合规隐患。",
-      "watchlist": "2027年首批SPAC上市机器人生产商的二级市场表现及监管动态。",
-      "nextDate": "2027-01-20",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "type": "科技与产业",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "分析硬件及机器人赛道融资趋势的结构性转变。",
-          "claim": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
-          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
-        }
-      ]
-    },
-    {
-      "id": "event-geopolitics-01",
+      "id": "auto-2027-01-02-1",
       "domain": "geopolitics",
       "date": "2027-01-02",
       "divergenceLevel": "high",
       "divergenceScore": 92,
-      "title": "美以对伊朗发动大规模空袭并动用非核重型炸弹，伊朗及地区盟友强力报复",
-      "consensus": "美国与以色列对伊朗关键官员、设施及霍尔木兹海峡岛屿发动了密集空袭，美方甚至据报道投下了被称为“炸弹之母”的最强非核弹药，引发伊朗全国抗议并发起军事反击。",
-      "divergence": "美以官方及媒体将其定性为遏制地区威胁、打击防扩散的正当军事行动，而伊朗伊斯兰革命卫队（IRGC）及地区视角则强烈指责此举严重侵犯主权，并已将打击范围扩大至多个海湾国家的美国基地和雷达站，导致中东多国航班大面积中断。",
-      "watchlist": "霍尔木兹海峡航运安全、海湾国家局势升级风险、美国国会对白宫军事行动的反应。",
-      "nextDate": "2027-01-05",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 7 家独立信源交叉报道。核心动态：US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Sat, 02 Jan 2027",
-          "framing": "侧重报道美军动用最强非核武器打击伊朗的具体军事行动。",
-          "claim": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "US President Donald Trump accuses Tehran of assassination plots, and of developing chemical and biological weapons.",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
-          "date": "Sat, 02 Jan 2027",
-          "framing": "全面追踪伊朗军事誓言、民众抗议以及针对海湾地区美军目标的跨国反击。",
-          "claim": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
-          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-in-response-to-us-israel-strikes?traffic_source=rss"
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Iran's Supreme Leader Mojtaba Khamenei has ordered troops to continue fighting after the US and Israel resumed strikes.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck ",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Mojtaba Khamenei vowed revenge for his family and his country. Now he, too, has reportedly been killed — like his father and predecessor, Ali Khamenei — by US-Israeli attacks in Iran.",
+          "url": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes"
         },
         {
           "name": "CNBC World",
           "type": "国际财经",
-          "date": "Sat, 02 Jan 2027",
-          "framing": "警示伊朗报复行动对地区能源资产构成的威胁及航空交通中断影响。",
-          "claim": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+          "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
         }
       ]
     },
     {
-      "id": "event-geopolitics-02",
-      "domain": "geopolitics",
-      "date": "2027-01-01",
+      "id": "auto-2027-01-02-2",
+      "domain": "tech",
+      "date": "2027-01-02",
       "divergenceLevel": "high",
-      "divergenceScore": 80,
-      "title": "美国空袭古巴军事设施引发主权与无人机防御争议",
-      "consensus": "古巴哈瓦那向外界展示了近期遭受美军空袭后的破坏痕迹，美国情报评估与古巴官方就无人机用途各执一词。",
-      "divergence": "美方情报机构称古巴在受到威胁时可能迅速扩大其无人机战力，而古巴军方坚决辩称受袭军事大楼内存储的30架空中无人机和50架海军无人机均纯属“防御性质”，绝无进攻意图。",
-      "watchlist": "美古外交关系走向、国际社会对美军拉美军事行动的调停与表态。",
-      "nextDate": "2027-01-08",
+      "divergenceScore": 92,
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、CNBC World、TechCrunch 等 7 家独立信源交叉报道。核心动态：There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
       "sources": [
-        {
-          "name": "NPR World",
-          "type": "美国公共媒体",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "援引美国情报视角评估古巴潜在无人机扩展能力。",
-          "claim": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened.",
-          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
-        },
         {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "直接引述古巴军方负责人关于设施与无人机属于防御用途的声明。",
-          "claim": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "event-trade-02",
-      "domain": "trade",
-      "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 70,
-      "title": "日本加速推进稀土供应链自主化以应对地缘博弈",
-      "consensus": "面对北京在领土与安全议题上对东京采取的强硬立场，日本政府与产业界正加速构建国内独立的稀土供应链体系。",
-      "divergence": "日方经济安保评估认为摆脱单一供应依赖刻不容缓，而国际大宗商品分析则关注日本在技术、成本及长期产能替代上面临的现实壁垒。",
-      "watchlist": "日本稀土本土开采和提炼项目进展、中日双边经贸政策变化。",
-      "nextDate": "2027-01-25",
-      "sources": [
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
         {
-          "name": "DW World",
-          "type": "欧洲公共媒体",
-          "date": "2027-01-01T12:00",
-          "framing": "从地缘政治安全与供应链多元化角度分析日本战略突围动作。",
-          "claim": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic in",
-          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf"
-        }
-      ]
-    },
-    {
-      "id": "event-geopolitics-03",
-      "domain": "geopolitics",
-      "date": "2026-12-31",
-      "divergenceLevel": "high",
-      "divergenceScore": 78,
-      "title": "尼日尔军政府颁布大规模驱逐令，数万少数族裔阿拉伯人被迫逃离",
-      "consensus": "尼日尔 ruling junta 实施了严厉的驱逐令，导致数万名少数族裔马哈米德游牧阿拉伯人赶在年底前仓皇逃离国境。",
-      "divergence": "人权组织强烈谴责该驱逐令“非法”且极可能制造大规模无国籍人道主义危机，而尼日尔军政府则坚持将其作为国家安全与内部整肃的必要举措。",
-      "watchlist": "联合国及西非国家经济共同体（ECOWAS）对尼日尔人权状况的干预与制裁动向。",
-      "nextDate": "2027-01-12",
-      "sources": [
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+          "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss"
+        },
         {
           "name": "The Guardian World",
           "type": "国际主流媒体",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "聚焦人权组织对无国籍危机及军政府“非法”驱逐令的严厉谴责。",
-          "claim": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December ",
-          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Guardian review of data from church and rights groups reveals raids and arrests across the country China has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian gr",
+          "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Secretary of Defense Pete Hegseth said there will be no negotiation. Administration officials describe the renewed attacks as necessary for preventing potential threats.",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+          "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
+        },
+        {
+          "name": "TechCrunch",
+          "type": "科技与产业",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-3",
+      "domain": "geopolitics",
+      "date": "2027-01-02",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Cuba says drones targeted in US strikes were for defensive use",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、CNBC World 等 6 家独立信源交叉报道。核心动态：The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to ca",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.",
+          "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+          "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-4",
+      "domain": "geopolitics",
+      "date": "2027-01-02",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "consensus": "该事件已获 BBC World、Al Jazeera、The Guardian World、DW World、NPR World、CNBC World 等 6 家独立信源交叉报道。核心动态：As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "At least six people were killed and dozens injured after security forces allegedly opened fire.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Iran did not immediately confirm Trump's claim that its supreme leader, Mojtaba Khamenei, was killed in overnight strikes carried out by the U.S. and Israel.",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-5",
+      "domain": "geopolitics",
+      "date": "2027-01-02",
+      "divergenceLevel": "high",
+      "divergenceScore": 92,
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "consensus": "该事件已获 BBC World、The Guardian World、DW World、NPR World、CNBC World 等 5 家独立信源交叉报道。核心动态：BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since ",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+        },
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
+          "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
+          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-6",
+      "domain": "tech",
+      "date": "2027-01-02",
+      "divergenceLevel": "high",
+      "divergenceScore": 85,
+      "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World、CNBC World 等 3 家独立信源交叉报道。核心动态：Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+          "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”",
+          "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+          "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-7",
+      "domain": "tech",
+      "date": "2027-01-02",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "consensus": "该事件已获 BBC World、Al Jazeera 等 2 家独立信源交叉报道。核心动态：The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Regional analyst Rashid Al-Mohannadi speaks to Al Jazeera on Iran’s attacks on Gulf states.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-8",
+      "domain": "tech",
+      "date": "2027-01-02",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+      "consensus": "该事件已获 Al Jazeera、CNBC World 等 2 家独立信源交叉报道。核心动态：Iran has not confirmed the death.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Iran has not confirmed the death.",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-9",
+      "domain": "tech",
+      "date": "2027-01-02",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "White House dismisses claims Cuba poses a ‘small’ threat to US",
+      "consensus": "该事件已获 Al Jazeera、The Guardian World 等 2 家独立信源交叉报道。核心动态：White House spokesperson Mike Waltz said President Donald Trump acted against Cuba due to ‘drone and maritime threats’.",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "White House spokesperson Mike Waltz said President Donald Trump acted against Cuba due to ‘drone and maritime threats’.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/white-house-dismisses-claims-cuba-poses-a-small-threat-to-us?traffic_source=rss"
+        },
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for ",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        }
+      ]
+    },
+    {
+      "id": "auto-2027-01-02-10",
+      "domain": "geopolitics",
+      "date": "2027-01-02",
+      "divergenceLevel": "medium",
+      "divergenceScore": 75,
+      "title": "Woman rescued after six days under snow in Indian-administered Kashmir",
+      "consensus": "该事件已获 Al Jazeera、NPR World 等 2 家独立信源交叉报道。核心动态：A 35-year-old woman was rescued alive after spending six days trapped beneath snow in Gund Gul Sheikh village in Gurez,",
+      "divergence": "当前为自动聚合模式（AI 合成超时或暂不可用，下轮将自动重试），请在下方直接对照各家原文摘要。",
+      "watchlist": "建议点击各信源卡片核对一手原文更新。",
+      "nextDate": "下轮自动刷新",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "type": "中东与全球视角",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "A 35-year-old woman was rescued alive after spending six days trapped beneath snow in Gund Gul Sheikh village in Gurez,",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-woman-rescued-alive-six-days-after-gurez-avalanche?traffic_source=rss"
+        },
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
+          "date": "2027-01-02",
+          "framing": "一手报道对照",
+          "claim": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
         }
       ]
     }
