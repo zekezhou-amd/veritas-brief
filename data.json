@@ -1,199 +1,215 @@
 {
-  "updatedAt": "2027-01-01 13:32",
+  "updatedAt": "2027-01-02 01:50",
   "timezone": "PT (美西时间)",
   "edition": "早间版 07:00",
   "mode": "ai-synthesized",
-  "scannedArticles": 108,
+  "scannedArticles": 106,
   "stories": [
     {
-      "id": "VERITAS-2027-001",
+      "id": "event-trade-01",
       "domain": "trade",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "divergenceLevel": "high",
       "divergenceScore": 85,
-      "title": "美国将加拿大汽车关税提升至35%",
-      "consensus": "白宫以国家安全受加拿大政策破坏为由，宣布将对加汽车关税大幅提高至35%。",
-      "divergence": "贸易伙伴对美方单边加征关税的合理性提出强烈质疑，供应链成本预期将剧烈震荡。",
-      "watchlist": "加拿大政府的反制措施、汽车供应链价格波动及美加贸易谈判进展",
-      "nextDate": "2027-01-15",
+      "title": "美国将加拿大汽车及零部件关税提升至35%",
+      "consensus": "美国白宫宣布对加拿大汽车及零部件征收35%的高额关税，此举引发了双边贸易关系的急剧紧张。",
+      "divergence": "美方坚称此举是为了应对所谓的国家安全威胁，而加拿大总理马克·卡尼（Mark Carney）则强硬回击，指责该关税全面违背了现有的自由贸易协定。",
+      "watchlist": "美加双边贸易谈判进展、加拿大报复性关税措施、北美汽车供应链成本波动。",
+      "nextDate": "2027-01-10",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Thu, 31 Dec 2026",
-          "framing": "聚焦美国国家安全借口与关税落地细节",
-          "claim": "Trump hikes Canada auto tariffs to 35%",
+          "framing": "聚焦美国官方将关税归咎于国家安全威胁的强硬立场。",
+          "claim": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
           "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2027-002",
-      "domain": "trade",
-      "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 60,
-      "title": "日本寻求建立自主稀土供应链以打破中国主导地位",
-      "consensus": "面对中方在领土与安全议题上的强硬立场，日本正积极推进国内工业级稀土供应链建设。",
-      "divergence": "外界对于日本是否具备在短期内摆脱对华稀土依赖的技术与资本实力存在分歧。",
-      "watchlist": "日本稀土替代项目的资金落实、技术突破及中日外交摩擦演变",
-      "nextDate": "2027-02-01",
-      "sources": [
+        },
         {
           "name": "DW World",
           "type": "欧洲公共媒体",
-          "date": "2027-01-01T12:00",
-          "framing": "从地缘与供应链安全角度评估日本战略转向",
-          "claim": "Can Japan break China's grip on rare earths?",
-          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf"
+          "date": "2027-01-01T08:37",
+          "framing": "突显加拿大方面的激烈反对与法律违规指控。",
+          "claim": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf"
         }
       ]
     },
     {
-      "id": "VERITAS-2027-003",
+      "id": "event-climate-01",
+      "domain": "climate",
+      "date": "2027-01-01",
+      "divergenceLevel": "medium",
+      "divergenceScore": 65,
+      "title": "数十年来最强厄尔尼诺现象将推高2027年全球食品与航运价格",
+      "consensus": "自1950年以来最强的厄尔尼诺现象预计将在2027年全面爆发，严重破坏全球农作物生产并扰乱传统货运航线。",
+      "divergence": "部分市场分析倾向于将其视为季节性供给冲击，而供应链专家则警告其将对全球通胀造成长期、结构性的输入压力。",
+      "watchlist": "主要农产区天气状况、全球集装箱运费指数、各国食品价格通胀数据。",
+      "nextDate": "2027-01-15",
+      "sources": [
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "从宏观通货膨胀与供应链成本角度进行深度预警。",
+          "claim": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+        }
+      ]
+    },
+    {
+      "id": "event-macro-01",
       "domain": "macro",
       "date": "2026-12-31",
       "divergenceLevel": "medium",
-      "divergenceScore": 55,
-      "title": "全球金融市场迎艰难开局：缺乏“圣诞老人行情”叠加死叉压顶",
-      "consensus": "由于缺乏年末上涨行情并出现技术性死叉，2027年开局面临严峻的宏观经济与市场压力。",
-      "divergence": "分析师对美联储后续政策路径及实体经济衰退风险的悲观与乐观预期交织。",
-      "watchlist": "2027年首周全球股市表现、央行流动性释放及宏观经济数据",
+      "divergenceScore": 60,
+      "title": "全球金融市场面临“无圣诞行情”与死亡交叉，2027年开局艰难",
+      "consensus": "投资者正以严峻的姿态迎接2027年首周交易，市场缺乏传统节假日上涨行情，并伴随技术层面的“死亡交叉”信号。",
+      "divergence": "悲观派认为这预示着流动性收紧与经济衰退风险加剧，而部分机构则认为这仅是年底正常的技术性调整与宏观明朗前的观望。",
+      "watchlist": "1月首周全球主要股指表现、美联储及各大央行货币政策动向。",
       "nextDate": "2027-01-08",
       "sources": [
         {
           "name": "CNBC World",
           "type": "国际财经",
           "date": "Thu, 31 Dec 2026",
-          "framing": "强调市场技术面劣势与投资者对新年宏观不确定性的担忧",
-          "claim": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+          "framing": "评估开年宏观交易情绪与技术指标风险。",
+          "claim": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
           "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html"
         }
       ]
     },
     {
-      "id": "VERITAS-2027-004",
+      "id": "event-tech-01",
       "domain": "tech",
-      "date": "2026-12-31",
-      "divergenceLevel": "high",
-      "divergenceScore": 75,
-      "title": "人工智能展现颠覆性数学创新，专家直呼诡异",
-      "consensus": "AI系统开始自主推导并生成传统数学家感到陌生且奇异的全新数学概念与逻辑。",
-      "divergence": "学术界对AI生成的数学逻辑是具有真正创造性还是仅为算法概率拟合存在激烈争论。",
-      "watchlist": "数学界对AI新发现的同行评议、底层模型架构的演进",
-      "nextDate": "2027-02-15",
+      "date": "2027-01-01",
+      "divergenceLevel": "medium",
+      "divergenceScore": 55,
+      "title": "SPAC模式在科技与机器人制造领域强势回归",
+      "consensus": "特殊目的收购公司（SPAC）在经历前期沉寂后再度成为热门融资渠道，多家机器人制造企业排队通过该路径进军公开市场。",
+      "divergence": "支持者认为SPAC为硬件与硬科技初创企业提供了高效融资通道，监管及市场观察人士则担忧其可能带来估值泡沫与合规隐患。",
+      "watchlist": "2027年首批SPAC上市机器人生产商的二级市场表现及监管动态。",
+      "nextDate": "2027-01-20",
       "sources": [
         {
           "name": "TechCrunch",
           "type": "科技与产业",
-          "date": "Thu, 31 Dec 2026",
-          "framing": "聚焦前沿AI展现出的独立认知能力与行业震撼",
-          "claim": "AI is coming up with math that even experts find strange",
-          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2027-005",
-      "domain": "climate",
-      "date": "2027-01-01",
-      "divergenceLevel": "high",
-      "divergenceScore": 80,
-      "title": "史上最强厄尔尼诺现象预计将推高2027年全球航运与食品价格",
-      "consensus": "自1950年以来最强烈的厄尔尼诺现象将严重干扰农作物生产并打乱货运路线。",
-      "divergence": "各国对极端天气造成的通胀持续时间及全球供应链韧性的应对评估存在差异。",
-      "watchlist": "农业主产区气候变化、国际粮价指数及海运航线运费波动",
-      "nextDate": "2027-02-01",
-      "sources": [
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
           "date": "Fri, 01 Jan 2027",
-          "framing": "分析气候危机如何向宏观通胀和供应链成本传导",
-          "claim": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+          "framing": "分析硬件及机器人赛道融资趋势的结构性转变。",
+          "claim": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
         }
       ]
     },
     {
-      "id": "VERITAS-2027-006",
+      "id": "event-geopolitics-01",
       "domain": "geopolitics",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "divergenceLevel": "high",
-      "divergenceScore": 90,
-      "title": "美伊关系持续剑拔弩张：美酝酿对伊打击，英国撤离部分使馆人员",
-      "consensus": "美军正考虑对伊朗采取新的军事打击行动，英国已宣布临时撤出驻伊朗使馆部分外交人员。",
-      "divergence": "白宫官员公开表示“无迫在眉睫的行动”，但情报流出与盟友撤员动作暗示冲突一触即发。",
-      "watchlist": "霍尔木兹海峡局势、美国国家安全团队会议决议、伊朗官方反应",
+      "divergenceScore": 92,
+      "title": "美以对伊朗发动大规模空袭并动用非核重型炸弹，伊朗及地区盟友强力报复",
+      "consensus": "美国与以色列对伊朗关键官员、设施及霍尔木兹海峡岛屿发动了密集空袭，美方甚至据报道投下了被称为“炸弹之母”的最强非核弹药，引发伊朗全国抗议并发起军事反击。",
+      "divergence": "美以官方及媒体将其定性为遏制地区威胁、打击防扩散的正当军事行动，而伊朗伊斯兰革命卫队（IRGC）及地区视角则强烈指责此举严重侵犯主权，并已将打击范围扩大至多个海湾国家的美国基地和雷达站，导致中东多国航班大面积中断。",
+      "watchlist": "霍尔木兹海峡航运安全、海湾国家局势升级风险、美国国会对白宫军事行动的反应。",
       "nextDate": "2027-01-05",
       "sources": [
         {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "评估美伊地缘军事对峙及对油市与外交的冲击",
-          "claim": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-          "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
-        },
-        {
           "name": "BBC World",
           "type": "国际公共媒体",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "关注英国外交部人员撤离及美方官员表态的矛盾点",
-          "claim": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2027-007",
-      "domain": "geopolitics",
-      "date": "2027-01-01",
-      "divergenceLevel": "high",
-      "divergenceScore": 85,
-      "title": "美军对古巴军事目标实施空袭引发美国内部及国际社会交锋",
-      "consensus": "美国对古巴哈瓦那造船厂等军事设施发动空袭，引发古巴强烈谴责及劳尔·卡斯特罗的反击表态。",
-      "divergence": "美国内民主党人对袭击理由及古巴“进攻性无人机项目”威胁程度提出公开质疑，古巴坚称其设备纯属防御性质。",
-      "watchlist": "美古紧张关系升级、拉美地缘政治连锁反应、美国国会听证会",
-      "nextDate": "2027-01-10",
-      "sources": [
-        {
-          "name": "BBC World",
-          "type": "国际公共媒体",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "实地探访哈瓦那被炸毁的军事设施与造船厂",
-          "claim": "Inside Havana shipyard targeted by US strikes",
-          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+          "date": "Sat, 02 Jan 2027",
+          "framing": "侧重报道美军动用最强非核武器打击伊朗的具体军事行动。",
+          "claim": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "name": "CNBC World",
-          "type": "国际财经",
-          "date": "Fri, 01 Jan 2027",
-          "framing": "结合美情报披露评估古巴与尼加拉瓜对中国无人机系统的依赖",
-          "claim": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
-        }
-      ]
-    },
-    {
-      "id": "VERITAS-2027-008",
-      "domain": "geopolitics",
-      "date": "2027-01-01",
-      "divergenceLevel": "medium",
-      "divergenceScore": 65,
-      "title": "联合国驻黎巴嫩临时部队（UNIFIL）在使命结束后开始撤离",
-      "consensus": "自1978年起充当以色列与黎巴嫩缓冲区的联合国维和部队在 mandate 到期后正式开始阶段性撤离。",
-      "divergence": "国际社会对维和部队撤出后黎以边境安全真空及全面爆发冲突的风险表示担忧。",
-      "watchlist": "黎以边境安全态势、联合国安理会后续决议及区域军事动态",
-      "nextDate": "2027-01-20",
-      "sources": [
         {
           "name": "Al Jazeera",
           "type": "中东与全球视角",
+          "date": "Sat, 02 Jan 2027",
+          "framing": "全面追踪伊朗军事誓言、民众抗议以及针对海湾地区美军目标的跨国反击。",
+          "claim": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-in-response-to-us-israel-strikes?traffic_source=rss"
+        },
+        {
+          "name": "CNBC World",
+          "type": "国际财经",
+          "date": "Sat, 02 Jan 2027",
+          "framing": "警示伊朗报复行动对地区能源资产构成的威胁及航空交通中断影响。",
+          "claim": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        }
+      ]
+    },
+    {
+      "id": "event-geopolitics-02",
+      "domain": "geopolitics",
+      "date": "2027-01-01",
+      "divergenceLevel": "high",
+      "divergenceScore": 80,
+      "title": "美国空袭古巴军事设施引发主权与无人机防御争议",
+      "consensus": "古巴哈瓦那向外界展示了近期遭受美军空袭后的破坏痕迹，美国情报评估与古巴官方就无人机用途各执一词。",
+      "divergence": "美方情报机构称古巴在受到威胁时可能迅速扩大其无人机战力，而古巴军方坚决辩称受袭军事大楼内存储的30架空中无人机和50架海军无人机均纯属“防御性质”，绝无进攻意图。",
+      "watchlist": "美古外交关系走向、国际社会对美军拉美军事行动的调停与表态。",
+      "nextDate": "2027-01-08",
+      "sources": [
+        {
+          "name": "NPR World",
+          "type": "美国公共媒体",
           "date": "Fri, 01 Jan 2027",
-          "framing": "聚焦维和任务终结对中东地缘缓冲机制的历史性影响",
-          "claim": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+          "framing": "援引美国情报视角评估古巴潜在无人机扩展能力。",
+          "claim": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened.",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+        },
+        {
+          "name": "BBC World",
+          "type": "国际公共媒体",
+          "date": "Fri, 01 Jan 2027",
+          "framing": "直接引述古巴军方负责人关于设施与无人机属于防御用途的声明。",
+          "claim": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "event-trade-02",
+      "domain": "trade",
+      "date": "2027-01-01",
+      "divergenceLevel": "medium",
+      "divergenceScore": 70,
+      "title": "日本加速推进稀土供应链自主化以应对地缘博弈",
+      "consensus": "面对北京在领土与安全议题上对东京采取的强硬立场，日本政府与产业界正加速构建国内独立的稀土供应链体系。",
+      "divergence": "日方经济安保评估认为摆脱单一供应依赖刻不容缓，而国际大宗商品分析则关注日本在技术、成本及长期产能替代上面临的现实壁垒。",
+      "watchlist": "日本稀土本土开采和提炼项目进展、中日双边经贸政策变化。",
+      "nextDate": "2027-01-25",
+      "sources": [
+        {
+          "name": "DW World",
+          "type": "欧洲公共媒体",
+          "date": "2027-01-01T12:00",
+          "framing": "从地缘政治安全与供应链多元化角度分析日本战略突围动作。",
+          "claim": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic in",
+          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "id": "event-geopolitics-03",
+      "domain": "geopolitics",
+      "date": "2026-12-31",
+      "divergenceLevel": "high",
+      "divergenceScore": 78,
+      "title": "尼日尔军政府颁布大规模驱逐令，数万少数族裔阿拉伯人被迫逃离",
+      "consensus": "尼日尔 ruling junta 实施了严厉的驱逐令，导致数万名少数族裔马哈米德游牧阿拉伯人赶在年底前仓皇逃离国境。",
+      "divergence": "人权组织强烈谴责该驱逐令“非法”且极可能制造大规模无国籍人道主义危机，而尼日尔军政府则坚持将其作为国家安全与内部整肃的必要举措。",
+      "watchlist": "联合国及西非国家经济共同体（ECOWAS）对尼日尔人权状况的干预与制裁动向。",
+      "nextDate": "2027-01-12",
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "type": "国际主流媒体",
+          "date": "Thu, 31 Dec 2026",
+          "framing": "聚焦人权组织对无国籍危机及军政府“非法”驱逐令的严厉谴责。",
+          "claim": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December ",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
         }
       ]
     }
